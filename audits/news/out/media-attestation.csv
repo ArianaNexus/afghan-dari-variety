@@ -1,0 +1,831 @@
+﻿id,concept,subtype,status,afghan_form,iranian_form,afghan_news_afghan_form,afghan_news_iranian_form,afghan_news_iranian_share,iranian_news_afghan_form,iranian_news_iranian_form,iranian_news_afghan_share,pair_class,scored,upper_share_of_B_in_afghan_news,upper_share_of_A_in_iranian_news,amu_af,amu_ir,ariananews_af,ariananews_ir,azadi_af,azadi_ir,etilaatroz_af,etilaatroz_ir,hasht_e_subh_af,hasht_e_subh_ir,voa_dari_af,voa_dari_ir
+geo.america,America,V-NE,approved,امریکا,آمریکا,3775,21,0.0055,34,4065,0.0083,kept apart on both sides,yes,0.008,0.011,323,4,427,2,388,4,637,8,429,2,1571,1
+admin.report,report,V-LEX,approved,راپور,گزارش,0,3331,1.0,0,2863,0.0,form B is the majority in Afghan-audience news,no,1.0,0.001,0,797,0,327,0,511,0,648,0,560,0,488
+government_a.sector,sector,V-LEX,approved,سکتور,بخش,19,1705,0.989,0,1119,0.0,form B is the majority in Afghan-audience news,no,0.9928,0.0027,3,416,3,316,4,228,1,255,0,264,8,226
+admin.province,province,V-TERM,approved,ولایت | ولایات | ولایتی,استان | استانی,1703,1,0.0006,34,1711,0.0195,kept apart on both sides,yes,0.0028,0.0259,389,1,140,0,328,0,437,0,324,0,85,0
+administrati.area_locality_security_and_administrativ,"area, locality (security and administrative reporting)",V-LEX,approved,ساحه | ساحات,منطقه | محدوده,149,1530,0.9113,0,1244,0.0,form B is the majority in Afghan-audience news,no,0.9224,0.0024,22,249,12,195,11,191,42,311,40,280,22,304
+titles_and_l.participants,participants,V-REG,approved,اشتراک‌کنندگان | اشتراک کنندگان | اشتراک | اشتراک‌کننده‌گان,شرکت‌کنندگان | شرکت | شرکت‌کننده‌گان,206,1468,0.8769,17,1316,0.0128,form B is the majority in Afghan-audience news,no,0.8899,0.0191,34,183,47,179,53,148,17,347,16,175,39,436
+military_and.intelligence_service_activity,"intelligence (service, activity)",V-TERM,approved,استخبارات | استخباراتی,اطلاعات | اطلاعاتی,343,1308,0.7922,0,656,0.0,form B is the majority in Afghan-audience news,no,0.8086,0.0046,70,149,37,62,50,75,63,814,18,139,105,69
+government_a.plan,plan,V-LEX,approved,پلان | پلان‌گذاری | پلان‌ها,برنامه | طرح | برنامه‌ریزی,25,1598,0.9846,1,2116,0.0005,form B is the majority in Afghan-audience news,no,0.9893,0.0022,2,330,4,247,6,157,10,291,2,258,1,315
+administrati.municipal_district_of_a_city,municipal district of a city,V-TERM,approved,ناحیه | ناحیهٔ شهری,منطقه | منطقهٔ شهرداری,103,1482,0.935,33,1086,0.0295,form B is the majority in Afghan-audience news,no,0.9449,0.0392,11,247,12,194,13,186,38,296,25,259,4,300
+technology.cable,cable,V-TERM,approved,کیبل | کیبل‌ها,کابل,4,1576,0.9975,0,15,0.0,form B is the majority in Afghan-audience news,no,0.9991,0.181,0,426,1,183,1,227,1,305,0,398,1,37
+health.child_pediatric_and_legal_usage,child (pediatric and legal usage),V-LEX,approved,طفل | اطفال,کودک | کودکان,20,1469,0.9866,2,282,0.007,form B is the majority in Afghan-audience news,no,0.9911,0.022,2,429,5,113,2,230,5,271,4,219,2,207
+tech.company,company,V-LEX,approved,کمپنی,شرکت,10,1391,0.9929,0,1274,0.0,form B is the majority in Afghan-audience news,no,0.9961,0.0023,9,147,1,173,0,145,0,333,0,166,0,427
+government_a.information,information,V-LEX,approved,معلومات,اطلاعات,163,1225,0.8826,1,472,0.0021,form B is the majority in Afghan-audience news,no,0.8965,0.01,5,128,37,55,37,70,18,791,11,120,55,61
+admin.percent,percent,V-LEX,approved,فیصد,درصد,0,1350,1.0,0,1116,0.0,form B is the majority in Afghan-audience news,no,1.0,0.0027,0,609,0,205,0,122,0,142,0,79,0,193
+time_measure.metric_ton,metric ton,V-TERM,approved,متریک تن,تن,5,1222,0.9959,0,306,0.0,form B is the majority in Afghan-audience news,no,0.9984,0.0097,0,341,0,209,1,290,4,56,0,277,0,49
+titles_and_l.on_the_basis_of,on the basis of,V-REG,approved,به اساس | به‌اساس,بر اساس | به موجب | به استناد,20,1204,0.9837,0,965,0.0,form B is the majority in Afghan-audience news,no,0.9891,0.0031,6,341,0,220,4,261,0,67,0,35,10,280
+titles_and_l.press_statement,press statement,V-REG,approved,خبرنامه | اعلامیه | خبرنامه‌ای,اطلاعیه | بیانیه | اطلاعیه‌ای,690,438,0.3883,57,606,0.086,divided in Afghan-audience news,no,0.4128,0.106,46,114,86,25,120,34,196,106,95,54,147,105
+month.gregorian.12,December,V-CAL,cldr,دسمبر,دسامبر,831,178,0.1764,0,204,0.0,divided in Afghan-audience news (the twelve Gregorian month names pooled),no,0.1973,0.0146,0,0,0,0,0,0,0,0,0,0,0,0
+work.commerce,commerce,V-LEX,approved,تجارت | تجارتی,بازرگانی,981,23,0.0229,248,45,0.8464,form A is also in Iranian use,no,0.0323,0.88,109,19,311,2,142,0,96,0,94,2,229,0
+tech.program,program,V-LEX,approved,پروگرام,برنامه,0,993,1.0,0,1059,0.0,form B is the majority in Afghan-audience news,no,1.0,0.0028,0,236,0,170,0,118,0,137,0,157,0,175
+admin.responsible,responsible; official (hamza seat),V-ORTH,approved,مسوول | مسوولان | مسوولین | مسوولیت | مسؤول | مسؤولان | مسؤولین | مسؤولیت,مسئول | مسئولان | مسئولین | مسئولیت,436,553,0.5592,3,895,0.0033,form B is the majority in Afghan-audience news,no,0.5855,0.0086,139,59,18,98,17,106,1,286,123,0,138,4
+identity_and.resident_inhabitant,"resident, inhabitant",V-LEX,approved,باشنده | باشندگان | باشنده‌گان,ساکن | ساکنان | اهالی,891,81,0.0833,0,203,0.0,divided in Afghan-audience news,no,0.0994,0.0146,332,14,34,4,155,6,163,15,176,32,31,10
+government_a.department_unit_below_a_directorate,department (unit below a directorate),V-TERM,approved,آمریت,اداره,4,922,0.9957,0,201,0.0,form B is the majority in Afghan-audience news,no,0.9985,0.0148,0,196,0,97,0,126,2,194,2,95,0,214
+titles_and_l.as_in_the_capacity_of,"as, in the capacity of",V-REG,approved,به حیث | منحیث | به صفت,به عنوان,67,785,0.9214,0,605,0.0,form B is the majority in Afghan-audience news,no,0.936,0.0049,5,175,0,66,17,52,2,221,5,133,38,138
+month.solar.09,Solar Hijri month 9,V-CAL,cldr,قوس,آذر,849,0,0.0,0,1365,0.0,kept apart on both sides (the twelve Solar Hijri month names pooled),yes,0.0035,0.0022,0,0,0,0,0,0,0,0,0,0,0,0
+administrati.border,border,V-LEX,approved,سرحد | سرحدات | سرحدی,مرز | مرزی,30,776,0.9628,0,230,0.0,form B is the majority in Afghan-audience news,no,0.9731,0.0129,8,230,1,68,16,40,2,150,0,193,3,95
+health.health_adj,health (adjective),V-TERM,approved,صحی,بهداشتی,754,35,0.0444,0,102,0.0,kept apart on both sides,yes,0.0584,0.0289,167,21,101,0,150,0,136,9,120,5,80,0
+health.surgical_operation,surgical operation,V-TERM,approved,عملیات جراحی | عملیات,عمل جراحی | عمل,549,220,0.2861,799,230,0.7765,divided in Afghan-audience news,no,0.3141,0.7977,55,41,53,10,83,10,136,69,43,41,179,49
+government_a.development,development,V-TERM,approved,انکشاف | انکشافی,توسعه | توسعه‌ای,88,678,0.8851,0,716,0.0,form B is the majority in Afghan-audience news,no,0.9036,0.0042,4,123,29,179,15,32,17,146,0,140,23,58
+titles_and_l.holding_of_a_meeting_or_event,holding (of a meeting or event),V-REG,approved,تدویر | تدویر یافتن | دایر شدن,برگزاری | برگزار شد | برگزار,1,761,0.9987,0,804,0.0,form B is the majority in Afghan-audience news,no,0.9999,0.0037,0,172,0,155,0,65,0,117,1,92,0,160
+admin.district,district (second-level unit),V-TERM,approved,ولسوالی,شهرستان,744,5,0.0067,0,373,0.0,kept apart on both sides,yes,0.014,0.008,222,1,30,1,119,0,250,1,116,1,7,1
+finance_and_.expenditure_expenses,"expenditure, expenses",V-TERM,approved,مصارف | مصرف,هزینه | هزینه‌ها,204,537,0.7247,593,601,0.4966,form B is the majority in Afghan-audience news,no,0.7517,0.5209,52,169,17,52,37,47,37,98,29,118,32,53
+general_form.casualty_injured_iranian_usage,"casualty (injured, Iranian usage)",V-LEX,approved,زخمی,مصدوم | مصدومان,728,4,0.0055,139,29,0.8274,form A is also in Iranian use,no,0.0125,0.8737,77,0,37,0,133,0,244,4,82,0,155,0
+money.dollar,dollar,V-LEX,approved,دالر,دلار,686,3,0.0044,0,514,0.0,kept apart on both sides,yes,0.0112,0.0058,165,0,125,0,85,1,117,1,58,0,136,1
+month.gregorian.11,November,V-CAL,cldr,نومبر,نوامبر,462,209,0.3115,0,108,0.0,divided in Afghan-audience news (the twelve Gregorian month names pooled),no,0.3422,0.0274,0,0,0,0,0,0,0,0,0,0,0,0
+titles_and_l.by_means_of,by means of,V-REG,approved,ذریعه | ذریعهٔ,به‌وسیلهٔ | از طریق,0,666,1.0,0,421,0.0,form B is the majority in Afghan-audience news,no,1.0,0.0071,0,134,0,109,0,68,0,149,0,107,0,99
+finance_and_.commercial,commercial,V-LEX,approved,تجارتی,تجاری | بازرگانی,380,283,0.4268,1,445,0.0022,divided in Afghan-audience news,no,0.4594,0.0106,21,63,126,63,68,4,11,66,20,60,134,27
+edu.school,school,V-LEX,approved,مکتب | مکاتب,,662,0,0.0,20,0,1.0,no countable pair,no,0.0045,1.0,174,0,23,0,140,0,145,0,123,0,57,0
+government_a.policy,policy,V-LEX,approved,پالیسی | پالیسی‌ساز | پالیسی‌ها,سیاست | خط‌مشی | سیاست‌گذاری,37,604,0.9423,0,424,0.0,form B is the majority in Afghan-audience news,no,0.9567,0.007,9,120,9,73,4,34,6,144,1,149,8,84
+finance_and_.official_fee,(official) fee,V-LEX,approved,فیس,هزینه | تعرفه,20,620,0.9688,0,640,0.0,form B is the majority in Afghan-audience news,no,0.9792,0.0047,0,163,0,78,6,49,0,115,14,119,0,96
+immigration_.deportation,deportation,V-TERM,approved,اخراج اجباری | اخراج | دیپورت,رد مرز | طرد,564,51,0.0829,60,75,0.4444,divided in Afghan-audience news,no,0.1036,0.5189,248,3,77,0,37,2,97,7,65,7,40,32
+education.notebook,notebook,V-LEX,approved,کتابچه,دفتر | دفترچه,13,565,0.9775,0,222,0.0,form B is the majority in Afghan-audience news,no,0.9866,0.0134,1,113,1,55,1,75,8,156,2,77,0,89
+law_and_just.plaintiff_civil,plaintiff (civil),V-TERM,approved,مدعی,خواهان,272,280,0.5072,267,73,0.7853,form B is the majority in Afghan-audience news,no,0.5431,0.8214,46,72,16,44,23,29,79,29,79,39,29,67
+edu.university,university,V-LEX,approved,پوهنتون,دانشگاه,111,438,0.7978,0,686,0.0,form B is the majority in Afghan-audience news,no,0.8257,0.0044,4,193,28,2,71,0,0,89,0,136,8,18
+health.doctor,doctor (physician; title),V-LEX,approved,داکتر | داکتران,دکتر | پزشک | پزشکان,338,194,0.3647,0,175,0.0,divided in Afghan-audience news,no,0.4004,0.017,50,89,18,0,119,0,98,6,29,99,24,0
+government_a.registration_of_a_firm_a_vehicle_a_perso,"registration (of a firm, a vehicle, a person)",V-LEX,approved,راجستر | ثبت و راجستر,ثبت | ثبت‌نام,4,520,0.9924,0,497,0.0,form B is the majority in Afghan-audience news,no,0.9974,0.006,1,139,0,67,1,45,0,147,2,76,0,46
+government_a.regional,regional,V-LEX,approved,منطقوی,منطقه‌ای,2,511,0.9961,0,251,0.0,form B is the majority in Afghan-audience news,no,0.9993,0.0119,1,112,0,121,0,38,0,72,1,103,0,65
+government_a.control,control,V-LEX,approved,کنترول,کنترل,223,283,0.5593,0,382,0.0,form B is the majority in Afghan-audience news,no,0.5963,0.0078,15,24,23,3,46,17,0,136,1,98,138,5
+titles_and_l.instruction_directive_from_a_superior,"instruction, directive from a superior",V-REG,approved,هدایت | هدایت دادن,دستور | دستور دادن,55,435,0.8878,120,497,0.1945,form B is the majority in Afghan-audience news,no,0.9104,0.2226,2,79,4,34,4,41,16,148,17,75,12,58
+health.health_center,health center,V-TERM,approved,مرکز صحی | مراکز صحی,مرکز بهداشتی | مراکز بهداشتی | مرکز بهداشت | خانه بهداشت,486,0,0.0,0,8,0.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.0061,0.3123,338,0,21,0,33,0,47,0,32,0,15,0
+state_instit.national_legislature,national legislature,V-NE,approved,شورای ملی | پارلمان,مجلس شورای اسلامی | مجلس,341,129,0.2745,120,364,0.2479,divided in Afghan-audience news,no,0.3104,0.2824,79,47,32,7,60,5,52,19,32,9,86,42
+technology.drone_unmanned_aircraft,"drone, unmanned aircraft",V-TERM,approved,طیاره بی‌سرنشین | طیاره‌های بی‌سرنشین | هواپیمای بی‌سرنشین | درون,پهپاد | پهپادها,300,162,0.3506,21,318,0.0619,divided in Afghan-audience news,no,0.3889,0.088,6,19,10,0,59,0,22,76,15,66,188,1
+law_and_just.court_decision,court decision,V-TERM,approved,فیصله | فیصلهٔ محکمه,رأی | حکم | دادنامه,12,448,0.9739,1,498,0.002,form B is the majority in Afghan-audience news,no,0.9849,0.0095,1,76,2,32,1,57,7,128,1,19,0,136
+government_a.civilian,civilian,V-LEX,approved,ملکی | افراد ملکی,غیرنظامی | غیرنظامیان,58,391,0.8708,33,156,0.1746,form B is the majority in Afghan-audience news,no,0.8961,0.2264,4,120,5,26,16,27,20,83,4,43,9,92
+finance_and_.state_revenue,(state) revenue,V-TERM,approved,عواید | عاید,درآمد | درآمدها,72,366,0.8356,0,296,0.0,form B is the majority in Afghan-audience news,no,0.8641,0.0101,11,140,17,22,6,29,11,85,16,47,11,43
+time_measure.current_year_month_week,"current (year, month, week)",V-REG,approved,سال روان | ماه روان | هفته روان,سال جاری | ماه جاری,91,331,0.7844,0,214,0.0,form B is the majority in Afghan-audience news,no,0.8169,0.0139,29,46,4,53,11,75,0,83,15,23,32,51
+mil.army,army,V-LEX,approved,اردوی ملی,ارتش,4,413,0.9904,0,558,0.0,form B is the majority in Afghan-audience news,no,0.9967,0.0054,0,81,0,4,1,23,1,201,1,103,1,1
+law.court,court,V-TERM,approved,محکمه | محاکم,دادگاه,250,164,0.3961,2,190,0.0104,divided in Afghan-audience news,no,0.4373,0.0324,10,99,42,0,26,3,56,45,6,17,110,0
+transport.car,car,V-LEX,approved,موتر,خودرو | اتومبیل,409,0,0.0,0,382,0.0,kept apart on both sides,yes,0.0073,0.0078,52,0,20,0,52,0,142,0,90,0,53,0
+transport.car_machine,car (everyday Iranian word),V-LEX,approved,موتر,,409,0,0.0,0,0,,no countable pair,no,0.0073,1.0,52,0,20,0,52,0,142,0,90,0,53,0
+government_a.statistics,statistics,V-TERM,approved,احصائیه | احصاییه | احصائیه‌ها,آمار,17,390,0.9582,0,269,0.0,form B is the majority in Afghan-audience news,no,0.9732,0.0111,1,119,2,38,1,48,4,100,9,29,0,56
+military_and.commander,commander,V-LEX,approved,قوماندان | قومندان | قوماندانی,فرمانده | فرماندهی,49,358,0.8796,0,434,0.0,form B is the majority in Afghan-audience news,no,0.9052,0.0069,1,28,15,1,4,20,5,209,4,23,20,77
+titles_and_l.prime_minister_of_a_foreign_government,prime minister (of a foreign government),V-TERM,approved,صدراعظم,نخست‌وزیر,226,180,0.4433,7,544,0.0127,divided in Afghan-audience news,no,0.4853,0.0237,3,40,59,5,63,0,3,75,0,60,98,0
+geo.germany,Germany,V-NE,approved,جرمنی,آلمان,53,350,0.8685,0,118,0.0,form B is the majority in Afghan-audience news,no,0.8953,0.0251,0,119,0,69,53,10,0,33,0,45,0,74
+government_a.directorate_main_division_of_a_ministry,directorate (main division of a ministry),V-TERM,approved,ریاست | ریاست عمومی,اداره کل,386,2,0.0052,151,94,0.6163,form A is also in Iranian use,no,0.0161,0.6682,73,2,44,0,49,0,83,0,63,0,74,0
+health.treatment,treatment,V-TERM,approved,تداوی,درمان,52,335,0.8656,0,194,0.0,form B is the majority in Afghan-audience news,no,0.8933,0.0153,2,122,15,15,11,37,6,79,2,48,16,34
+immigration_.diplomat_diplomatic,"diplomat, diplomatic",V-LEX,approved,دیپلومات | دیپلوماتیک | دیپلوماسی,دیپلمات | دیپلماتیک | دیپلماسی,132,255,0.6589,0,273,0.0,form B is the majority in Afghan-audience news,no,0.6988,0.0109,31,87,56,27,36,10,0,56,4,74,5,1
+identity_and.documents_papers_for_an_application,"documents, papers (for an application)",V-TERM,approved,اسناد | اسناد تحصیلی,مدارک | مدارک تحصیلی,330,50,0.1316,160,44,0.7843,divided in Afghan-audience news,no,0.1636,0.8308,61,8,34,1,25,5,112,20,54,9,44,7
+titles_and_l.ceremony_official_gathering,"ceremony, official gathering",V-REG,approved,محفل | طی محفلی | محفلی,مراسم | آیین | مراسمی | طی مراسمی,30,350,0.9211,2,341,0.0058,form B is the majority in Afghan-audience news,no,0.9426,0.0182,14,50,0,70,3,39,1,62,12,64,0,65
+law_and_just.prison,prison,V-TERM,approved,محبس | محابس | محبوس,زندان | زندانی,3,376,0.9921,61,586,0.0943,form B is the majority in Afghan-audience news,no,0.9978,0.1154,0,62,0,18,1,45,1,87,1,105,0,59
+admin.police,police,V-LEX,approved,پولیس,پلیس,372,3,0.008,0,309,0.0,kept apart on both sides,yes,0.0205,0.0096,46,0,39,0,55,0,119,0,55,3,58,0
+health.health_noun,health (public health),V-TERM,approved,صحت عامه | صحت,بهداشت عمومی | بهداشت | سلامت عمومی | سلامت همگانی,347,26,0.0697,24,105,0.186,divided in Afghan-audience news,no,0.0954,0.2515,89,17,57,0,54,1,56,4,29,3,62,1
+education.educational_adjective,educational (adjective),V-LEX,approved,تعلیمی,آموزشی,37,334,0.9003,0,281,0.0,form B is the majority in Afghan-audience news,no,0.9247,0.0106,2,81,9,30,8,48,12,67,5,73,1,35
+health.hospital,hospital,V-LEX,approved,شفاخانه,بیمارستان,367,2,0.0054,0,167,0.0,kept apart on both sides,yes,0.017,0.0178,64,1,20,0,61,0,117,1,61,0,44,0
+finance_and_.payment_by_the_state,payment (by the state),V-TERM,approved,تادیه | تادیات | تأدیه,پرداخت,0,369,1.0,2,358,0.0056,form B is the majority in Afghan-audience news,no,1.0,0.0174,0,53,0,18,0,27,0,108,0,131,0,32
+month.gregorian.10,October,V-CAL,cldr,اکتوبر,اکتبر,311,57,0.1549,0,124,0.0,divided in Afghan-audience news (the twelve Gregorian month names pooled),no,0.1893,0.0239,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.CU,Cuba,V-NE,cldr,کیوبا,کوبا,161,206,0.5613,0,755,0.0,form B is the majority in Afghan-audience news,no,0.6048,0.004,16,7,24,0,42,3,0,125,37,71,42,0
+government_a.construction_of_public_works,construction (of public works),V-TERM,approved,اعمار | اعمار مجدد,احداث | ساخت,26,340,0.929,0,414,0.0,form B is the majority in Afghan-audience news,no,0.9497,0.0072,2,57,8,49,1,49,7,78,8,53,0,54
+law_and_just.defendant_civil,defendant (civil),V-TERM,approved,مدعی‌علیه | مدعی علیه,خوانده,0,357,1.0,0,71,0.0,form B is the majority in Afghan-audience news,no,1.0,0.0413,0,47,0,53,0,57,0,56,0,65,0,79
+government_a.secretary_general,secretary-general,V-TERM,approved,سرمنشی | منشی عمومی,دبیرکل | دبیر کل,171,184,0.5183,0,76,0.0,form B is the majority in Afghan-audience news,no,0.5631,0.0387,1,77,46,1,43,0,2,61,2,45,77,0
+tech.technology,technology,V-LEX,approved,تکنالوژی,فناوری | تکنولوژی | فن‌آوری,131,191,0.5932,0,336,0.0,form B is the majority in Afghan-audience news,no,0.639,0.0089,1,27,20,1,8,6,1,93,3,46,98,18
+month.gregorian.08,August,V-CAL,cldr,اگست,اوت,316,0,0.0,0,23,0.0,divided in Afghan-audience news (the twelve Gregorian month names pooled),no,0.0094,0.1221,0,0,0,0,0,0,0,0,0,0,0,0
+government_a.population,population,V-LEX,approved,نفوس,جمعیت,19,290,0.9385,1,217,0.0046,form B is the majority in Afghan-audience news,no,0.9594,0.0216,6,61,0,48,8,22,1,61,3,60,1,38
+government_a.head_of_a_directorate,head of a directorate,V-TERM,approved,رئیس | رئیس عمومی,مدیرکل | مدیر کل,287,17,0.0559,1116,191,0.8539,divided in Afghan-audience news,no,0.0827,0.8697,13,5,118,1,147,1,9,7,0,3,0,0
+law_and_just.sanctions,sanctions,V-TERM,approved,تعزیرات,تحریم | تحریم‌ها,4,297,0.9867,13,442,0.0286,form B is the majority in Afghan-audience news,no,0.9954,0.045,1,33,0,33,0,68,0,30,0,15,3,118
+month.solar.10,Solar Hijri month 10,V-CAL,cldr,جدی,دی,294,0,0.0,0,1039,0.0,kept apart on both sides (the twelve Solar Hijri month names pooled),yes,0.0101,0.0029,0,0,0,0,0,0,0,0,0,0,0,0
+month.gregorian.09,September,V-CAL,cldr,سپتمبر,سپتامبر,148,144,0.4932,0,47,0.0,divided in Afghan-audience news (the twelve Gregorian month names pooled),no,0.5429,0.0618,0,0,0,0,0,0,0,0,0,0,0,0
+health.clinic,clinic,V-LEX,approved,کلینیک,درمانگاه,288,0,0.0,14,3,0.8235,form A is also in Iranian use,no,0.0103,0.9501,251,0,4,0,8,0,18,0,6,0,1,0
+finance_and_.goods_in_trade_and_customs,goods (in trade and customs),V-TERM,approved,اموال | اموال تجارتی | اجناس,کالا | کالاها,65,222,0.7735,50,255,0.1639,form B is the majority in Afghan-audience news,no,0.8137,0.2029,25,33,8,49,2,15,11,56,17,41,2,28
+government_a.professional_adjective,professional (adjective),V-LEX,approved,مسلکی,حرفه‌ای | تخصصی,93,192,0.6737,0,343,0.0,form B is the majority in Afghan-audience news,no,0.7196,0.0087,14,47,19,20,23,18,20,50,14,50,3,7
+general_form.was_held_meeting_event,"was held (meeting, event)",V-REG,approved,دایر گردید | دایر شد,برگزار شد | برگزار گردید | برگزار شده,0,283,1.0,0,193,0.0,form B is the majority in Afghan-audience news,no,1.0,0.0154,0,72,0,73,0,21,0,45,0,23,0,49
+military_and.command_headquarters,"command, headquarters",V-LEX,approved,قوماندانی | قومندانی,فرماندهی,23,244,0.9139,0,186,0.0,form B is the majority in Afghan-audience news,no,0.9404,0.016,0,13,9,0,4,13,0,153,0,17,10,48
+education.agriculture,agriculture,V-TERM,approved,زراعت | زراعتی,کشاورزی,196,69,0.2604,1,226,0.0044,divided in Afghan-audience news,no,0.3085,0.0207,32,46,59,0,32,0,21,9,26,14,26,0
+military_and.drone,drone,V-LEX,approved,طیارهٔ بی‌پیلوت | طیاره بی‌پیلوت | هواپیمای بدون سرنشین | درون,پهپاد,133,129,0.4924,21,253,0.0766,divided in Afghan-audience news,no,0.5449,0.1085,5,5,2,0,13,0,22,67,15,56,76,1
+law_and_just.case_matter_as_handled_by_police_prosecu,"case, matter (as handled by police, prosecutors, courts)",V-TERM,approved,قضیه | قضایا,پرونده,47,212,0.8185,4,524,0.0076,form B is the majority in Afghan-audience news,no,0.857,0.0173,10,73,2,12,1,9,10,76,2,27,22,15
+geo.cldr.TJ,Tajikistan,V-NE,cldr,تاجکستان,تاجیکستان,16,232,0.9355,0,1,0.0,form B is the majority in Afghan-audience news,no,0.9591,0.95,0,50,13,9,3,18,0,43,0,99,0,13
+administrati.land_border_crossing_point,land border crossing point,V-TERM,approved,بندر | بنادر,پایانهٔ مرزی | گذرگاه مرزی,226,22,0.0887,277,4,0.9858,divided in Afghan-audience news,no,0.1242,0.9951,10,5,43,2,30,2,44,5,26,4,73,4
+everyday.rent_housing,rent (housing),V-LEX,approved,کرایه,اجاره,219,29,0.1169,27,32,0.4576,divided in Afghan-audience news,no,0.156,0.5725,63,3,1,1,12,0,90,18,40,6,13,1
+health.medical_medicine_field,medical; medicine (field),V-TERM,approved,طبی | طب,پزشکی,163,84,0.3401,8,253,0.0307,divided in Afghan-audience news,no,0.3929,0.0546,29,36,23,0,46,0,37,30,7,18,21,0
+work.crops_yield,"crops, yield",V-LEX,approved,حاصلات,محصولات,30,217,0.8785,0,297,0.0,form B is the majority in Afghan-audience news,no,0.9112,0.01,13,62,3,46,1,17,2,23,10,27,1,42
+government_a.article_of_the_constitution,article of the constitution,V-TERM,approved,ماده,,241,0,0.0,156,0,1.0,no countable pair,no,0.0124,1.0,77,0,9,0,12,0,63,0,62,0,18,0
+health.medicine,medicine (drug),V-LEX,approved,دوا,دارو,81,152,0.6524,3,230,0.0129,form B is the majority in Afghan-audience news,no,0.7041,0.0329,5,71,7,2,42,12,1,24,23,42,3,1
+month.gregorian.01,January,V-CAL,cldr,جنوری,ژانویه,228,0,0.0,0,102,0.0,divided in Afghan-audience news (the twelve Gregorian month names pooled),no,0.0131,0.0289,0,0,0,0,0,0,0,0,0,0,0,0
+health.polio,polio,V-TERM,approved,پولیو,فلج اطفال,197,30,0.1322,0,0,,divided in Afghan-audience news,no,0.175,1.0,39,1,24,6,45,2,37,1,35,20,17,0
+law.case_file,case file,V-TERM,approved,دوسیه,پرونده,13,212,0.9422,0,524,0.0,form B is the majority in Afghan-audience news,no,0.9655,0.0057,0,73,0,12,5,9,0,76,0,27,8,15
+administrati.urban_police_district_and_its_station,urban police district and its station,V-INST,approved,حوزه | حوزهٔ امنیتی | حوزهٔ پولیس,کلانتری,220,0,0.0,718,8,0.989,form A is also in Iranian use,no,0.0135,0.9945,25,0,11,0,17,0,65,0,73,0,29,0
+elections_an.campaign,campaign,V-LEX,approved,کمپاین | کمپاین انتخاباتی,کارزار | کمپین | پویش,64,155,0.7078,0,154,0.0,form B is the majority in Afghan-audience news,no,0.7583,0.0193,3,34,8,17,30,16,0,32,4,12,19,44
+military_and.army_corps,army corps,V-TERM,approved,قول اردو | قول‌اردو,سپاه | قرارگاه,0,219,1.0,0,478,0.0,form B is the majority in Afghan-audience news,no,1.0,0.0062,0,11,0,2,0,14,0,96,0,47,0,49
+general_form.congress_united_states,Congress (United States),V-NE,approved,کانگرس,کنگره,178,40,0.1835,0,171,0.0,divided in Afghan-audience news,no,0.2321,0.0174,14,2,19,0,9,1,0,35,2,2,134,0
+titles_and_l.head_of_the_de_facto_cabinet_since_septe,head of the de facto cabinet (since September 2021),V-INST,approved,رئیس‌الوزرا | رئیس الوزراء | ریاست‌الوزرا,نخست‌وزیر,35,180,0.8372,0,544,0.0,form B is the majority in Afghan-audience news,no,0.8773,0.0055,0,40,35,5,0,0,0,75,0,60,0,0
+tech.factory,factory,V-LEX,approved,فابریکه,کارخانه,39,171,0.8143,0,137,0.0,form B is the majority in Afghan-audience news,no,0.8573,0.0216,1,55,13,15,14,23,0,39,1,16,10,23
+military_and.terrorism,terrorism,V-LEX,approved,تروریزم,تروریسم,128,82,0.3905,0,86,0.0,divided in Afghan-audience news,no,0.4491,0.0342,36,10,28,0,18,6,6,53,2,13,38,0
+government_a.accountability,accountability,V-TERM,approved,حسابدهی | حساب‌دهی,پاسخگویی | پاسخ‌گویی,3,206,0.9856,0,116,0.0,form B is the majority in Afghan-audience news,no,0.9961,0.0255,0,74,0,7,2,13,0,60,1,36,0,16
+identity_and.licence_permit,"licence, permit",V-TERM,approved,جواز | جواز فعالیت | جوازنامه,مجوز | پروانه,117,91,0.4375,1,280,0.0036,divided in Afghan-audience news,no,0.4969,0.0168,23,16,23,4,8,7,22,21,38,22,3,21
+education.enrollment_admission,"enrollment, admission",V-TERM,approved,شمولیت,ثبت‌نام | پذیرش,5,203,0.976,0,157,0.0,form B is the majority in Afghan-audience news,no,0.9905,0.0189,0,35,0,24,0,12,0,62,5,48,0,22
+technology.technical,technical,V-TERM,approved,تخنیکی | تخنیک,فنی,117,91,0.4375,0,201,0.0,divided in Afghan-audience news,no,0.4969,0.0148,8,47,38,9,9,2,39,24,8,6,15,3
+government_a.government_building,(government) building,V-LEX,approved,تعمیر | تعمیرها,ساختمان | ساختمان‌ها,0,207,1.0,0,199,0.0,form B is the majority in Afghan-audience news,no,1.0,0.0149,0,23,0,29,0,33,0,38,0,42,0,42
+health.curative,curative,V-TERM,approved,معالجوی,درمانی,1,206,0.9952,0,180,0.0,form B is the majority in Afghan-audience news,no,0.9998,0.0165,1,80,0,13,0,11,0,42,0,43,0,17
+education.school_subject,school subject,V-TERM,approved,مضمون | مضامین,درس | ماده درسی,34,168,0.8317,9,44,0.1698,form B is the majority in Afghan-audience news,no,0.8736,0.2776,13,42,0,1,5,33,11,37,5,52,0,3
+technology.video,video,V-LEX,approved,ویدیو | ویدیوی | ویدیویی,ویدئو | ویدئوی | ویدئویی,192,5,0.0254,66,96,0.4074,form A is also in Iranian use,no,0.0526,0.4749,20,0,9,0,29,5,57,0,39,0,38,0
+transport.airplane,airplane,V-LEX,approved,طیاره,هواپیما,158,36,0.1856,0,91,0.0,divided in Afghan-audience news,no,0.2376,0.0324,0,9,18,0,22,0,31,17,0,9,87,1
+geo.cldr.BD,Bangladesh,V-NE,cldr,بنگله‌دیش | بنگلادیش,بنگلادش,153,40,0.2073,0,7,0.0,divided in Afghan-audience news,no,0.2611,0.3482,33,4,48,0,15,0,0,34,18,2,39,0
+state_instit.ministry_of_defence,Ministry of Defence,V-NE,approved,وزارت دفاع ملی,وزارت دفاع و پشتیبانی نیروهای مسلح | وزارت دفاع,2,187,0.9894,1,87,0.0114,form B is the majority in Afghan-audience news,no,0.9981,0.0528,0,11,2,31,0,24,0,42,0,19,0,60
+transport.steering_wheel,steering wheel,V-LEX,approved,اشترنگ,فرمان,0,187,1.0,0,65,0.0,form B is the majority in Afghan-audience news,no,1.0,0.045,0,58,0,8,0,12,0,45,0,37,0,27
+general_form.white_house,White House,V-NE,approved,قصر سفید,کاخ سفید,144,40,0.2174,0,104,0.0,divided in Afghan-audience news,no,0.2734,0.0284,1,8,10,0,14,0,0,22,0,10,119,0
+mil.soldier,soldier,V-LEX,approved,عسکر | عساکر,سرباز | سربازان,8,168,0.9545,0,41,0.0,form B is the majority in Afghan-audience news,no,0.9772,0.0705,1,10,0,6,3,30,4,47,0,7,0,68
+work.merchant,merchant,V-LEX,approved,تاجر | تاجران | تجار,بازرگان | بازرگانان,108,59,0.3533,18,7,0.72,divided in Afghan-audience news,no,0.4187,0.8605,6,24,46,1,33,6,8,5,11,23,4,0
+admin.governor,provincial governor,V-TERM,approved,والی,استاندار,162,0,0.0,2,111,0.0177,kept apart on both sides,yes,0.0183,0.0547,43,0,22,0,5,0,53,0,27,0,12,0
+state_instit.upper_house_of_the_afghan_parliament,upper house of the Afghan parliament,V-NE,approved,مشرانو جرگه | مشرانو‌جرگه,مجلس سنا | سنا,0,161,1.0,0,107,0.0,form B is the majority in Afghan-audience news,no,1.0,0.0276,0,23,0,22,0,7,0,25,0,4,0,80
+government_a.amendment,amendment,V-TERM,approved,تعدیل | تعدیلات,اصلاح | اصلاحیه | بازنگری,16,142,0.8987,28,231,0.1081,form B is the majority in Afghan-audience news,no,0.9354,0.1452,9,17,0,15,1,5,1,52,3,38,2,15
+military_and.mine_explosive,mine (explosive),V-LEX,approved,ماین | ماین‌پاکی | ماین‌ها,مین‌روبی | مین‌ها | مین‌زدایی,158,0,0.0,0,7,0.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.0188,0.3482,9,0,4,0,26,0,57,0,42,0,20,0
+admin.village,village,V-LEX,approved,قریه,روستا,41,112,0.732,0,99,0.0,form B is the majority in Afghan-audience news,no,0.7904,0.0298,8,25,6,3,14,6,2,53,8,22,3,3
+finance_and_.import,import,V-TERM,approved,تورید | توریدی,واردات,0,152,1.0,0,192,0.0,form B is the majority in Afghan-audience news,no,1.0,0.0155,0,29,0,34,0,33,0,14,0,30,0,12
+titles_and_l.for_the_purpose_of_official_prose,for the purpose of (official prose),V-REG,approved,غرض,جهت | به منظور,1,147,0.9932,0,138,0.0,form B is the majority in Afghan-audience news,no,0.9997,0.0215,0,15,0,22,0,16,1,36,0,16,0,42
+general_form.mechanism,mechanism,V-LEX,approved,میکانیزم | میکانیزم‌ها,مکانیسم | سازوکار | مکانیزم,25,123,0.8311,0,158,0.0,form B is the majority in Afghan-audience news,no,0.8798,0.0188,6,28,7,6,1,6,0,53,0,26,11,4
+everyday.door,door,V-LEX,approved,دروازه | دروازه‌ها,درب,143,4,0.0272,82,18,0.82,form A is also in Iranian use,no,0.0612,0.8803,17,3,25,0,16,0,29,1,41,0,15,0
+state_instit.ministry_of_interior,Ministry of Interior,V-NE,approved,وزارت امور داخله | وزارت داخله,وزارت کشور,143,3,0.0205,0,55,0.0,kept apart on both sides,yes,0.0522,0.053,28,2,25,1,15,0,55,0,11,0,9,0
+health.vaccine,vaccine,V-LEX,approved,واکسین,واکسن,139,6,0.0414,0,32,0.0,kept apart on both sides,yes,0.08,0.0894,37,2,3,1,34,0,15,3,28,0,22,0
+state_instit.ministry_of_justice,Ministry of Justice,V-NE,approved,وزارت عدلیه,وزارت دادگستری | وزیر دادگستری,143,2,0.0138,0,27,0.0,kept apart on both sides,no,0.0428,0.105,20,0,6,0,7,0,59,2,17,0,34,0
+admin.salary,salary,V-LEX,approved,معاش | معاشات,حقوق ماهانه | حقوق و دستمزد | دستمزد,120,22,0.1549,2,49,0.0392,divided in Afghan-audience news,no,0.2138,0.1183,11,3,2,3,18,0,44,8,31,1,14,7
+general_form.survey,survey,V-TERM,approved,سروی | سروی‌ها,نظرسنجی | پیمایش,32,110,0.7746,0,50,0.0,form B is the majority in Afghan-audience news,no,0.8311,0.0582,8,63,2,10,4,19,12,7,2,0,4,11
+immigration_.returnees,returnees,V-TERM,approved,عودت‌کنندگان | عودت کنندگان | عودت‌کننده‌گان | عودت,بازگشت‌کنندگان | بازگشتگان,32,109,0.773,0,0,,form B is the majority in Afghan-audience news,no,0.8299,1.0,2,38,12,27,2,4,0,20,2,1,14,19
+titles_and_l.official_letter,official letter,V-REG,approved,مکتوب | مکاتیب,نامه | نامهٔ اداری,16,125,0.8865,19,122,0.1348,form B is the majority in Afghan-audience news,no,0.9275,0.1914,2,27,1,11,0,10,5,36,8,20,0,21
+government_a.removal_from_office,removal from office,V-TERM,approved,سبکدوشی | سبکدوش | برطرف,برکناری | برکنار | عزل,39,102,0.7234,77,28,0.7333,form B is the majority in Afghan-audience news,no,0.7849,0.8034,5,26,4,9,7,7,3,27,11,20,9,13
+education.conference_gathering,"conference, gathering",V-LEX,approved,کنفرانس | گردهمایی,همایش,121,18,0.1295,55,93,0.3716,divided in Afghan-audience news,no,0.186,0.4419,11,1,37,5,2,0,18,0,14,12,39,0
+identity_and.son_of_in_documents_and_reports,son of (in documents and reports),V-REG,approved,ولد | بنت,,135,0,0.0,5,0,1.0,no countable pair,no,0.0219,1.0,45,0,4,0,32,0,29,0,18,0,7,0
+finance_and_.profit,profit,V-TERM,approved,مفاد | مفاد خالص,سود | سود خالص,15,119,0.8881,23,73,0.2396,form B is the majority in Afghan-audience news,no,0.9297,0.322,3,17,0,16,1,10,2,46,4,16,5,14
+health.infected_afflicted,"infected, afflicted",V-TERM,approved,مصاب | مصابین | مصابان,مبتلا | مبتلایان,1,132,0.9925,0,80,0.0,form B is the majority in Afghan-audience news,no,0.9996,0.0368,0,41,0,10,1,20,0,18,0,14,0,29
+geo.cldr.JP,Japan,V-NE,cldr,جاپان,ژاپن,132,0,0.0,0,42,0.0,kept apart on both sides,yes,0.0224,0.0688,8,0,9,0,3,0,45,0,25,0,42,0
+transport.street,street,V-LEX,approved,سرک,خیابان,74,58,0.4394,0,202,0.0,divided in Afghan-audience news,no,0.5147,0.0147,22,7,3,1,14,2,15,31,19,16,1,1
+state_instit.lower_house_of_the_afghan_parliament,lower house of the Afghan parliament,V-NE,approved,ولسی جرگه | ولسی‌جرگه,مجلس نمایندگان,6,126,0.9545,0,81,0.0,form B is the majority in Afghan-audience news,no,0.98,0.0363,0,15,0,7,2,9,4,27,0,0,0,68
+law_and_just.justice_and_judicial_bodies,justice and judicial (bodies),V-TERM,approved,عدلی و قضایی | عدلی و قضائی | نهادهای عدلی و قضایی,قضایی | دستگاه قضایی,10,121,0.9237,0,394,0.0,form B is the majority in Afghan-audience news,no,0.958,0.0076,1,37,2,8,0,15,4,27,3,16,0,18
+finance_and_.financing_funding,"financing, funding",V-TERM,approved,تمویل | تمویل‌کننده,تأمین مالی,73,55,0.4297,0,97,0.0,divided in Afghan-audience news,no,0.5062,0.0304,28,22,10,5,8,2,19,7,1,3,7,16
+admin.visa,visa,V-LEX,approved,ویزه,ویزا | روادید,73,53,0.4206,0,32,0.0,divided in Afghan-audience news,no,0.4978,0.0894,11,8,24,0,18,3,0,27,1,15,19,0
+geo.australia,Australia,V-NE,approved,آسترالیا,استرالیا,41,82,0.6667,0,39,0.0,form B is the majority in Afghan-audience news,no,0.737,0.0739,1,16,0,17,0,21,0,25,0,2,40,1
+general_form.in_connection_with_regarding,"in connection with, regarding",V-REG,approved,در پیوند به | در رابطه به | در ارتباط به,در رابطه با | در پیوند با | در ارتباط با,59,63,0.5164,0,97,0.0,form B is the majority in Afghan-audience news,no,0.594,0.0304,10,13,4,0,4,4,6,13,12,16,23,17
+law_and_just.official_actions_proceedings,"official actions, proceedings",V-TERM,approved,اجراآت,عملکرد,1,120,0.9917,0,348,0.0,form B is the majority in Afghan-audience news,no,0.9996,0.0086,0,30,0,23,1,7,0,21,0,14,0,25
+finance_and_.interest_on_loans_and_deposits,interest (on loans and deposits),V-TERM,approved,تکتانه,سود,0,119,1.0,0,73,0.0,form B is the majority in Afghan-audience news,no,1.0,0.0402,0,17,0,16,0,10,0,46,0,16,0,14
+time_measure.flood,flood,V-LEX,approved,سیلاب | سیلاب‌ها,سیل,105,12,0.1026,21,80,0.2079,divided in Afghan-audience news,no,0.1609,0.2854,10,0,28,0,27,0,21,10,9,2,10,0
+time_measure.jerib_land_unit_2_000_m,"jerib (land unit, 2,000 m²)",V-INST,approved,جریب,هکتار,60,57,0.4872,1,40,0.0244,divided in Afghan-audience news,no,0.567,0.1106,3,17,4,17,9,3,42,14,2,2,0,4
+government_a.deputy_ministry_division_headed_by_a_dep,deputy ministry (division headed by a deputy minister),V-TERM,approved,معینیت,معاونت,19,97,0.8362,0,65,0.0,form B is the majority in Afghan-audience news,no,0.89,0.045,0,23,1,10,1,19,17,26,0,8,0,11
+education.institute,institute,V-TERM,approved,انستیتوت,انستیتو | پژوهشکده | مؤسسه,63,51,0.4474,0,86,0.0,divided in Afghan-audience news,no,0.5287,0.0342,19,12,10,7,17,9,8,22,5,0,4,1
+transport.classifier_for_vehicles,classifier for vehicles,V-REG,approved,عراده,دستگاه,8,106,0.9298,1,633,0.0016,form B is the majority in Afghan-audience news,no,0.9646,0.0075,3,10,0,7,0,8,2,29,2,28,1,24
+technology.digital,digital,V-TERM,approved,دیجیتل | دیجیتلی,دیجیتال | دیجیتالی,28,85,0.7522,0,81,0.0,form B is the majority in Afghan-audience news,no,0.8178,0.0363,0,9,9,1,3,7,0,12,0,48,16,8
+month.gregorian.02,February,V-CAL,cldr,فبروری,فوریه,112,0,0.0,0,59,0.0,divided in Afghan-audience news (the twelve Gregorian month names pooled),no,0.0264,0.0495,0,0,0,0,0,0,0,0,0,0,0,0
+month.gregorian.07,July,V-CAL,cldr,جولای,ژوئیه,112,0,0.0,0,30,0.0,divided in Afghan-audience news (the twelve Gregorian month names pooled),no,0.0264,0.095,0,0,0,0,0,0,0,0,0,0,0,0
+month.gregorian.06,June,V-CAL,cldr,جون,ژوئن,110,1,0.009,0,39,0.0,divided in Afghan-audience news (the twelve Gregorian month names pooled),no,0.042,0.0739,0,0,0,0,0,0,0,0,0,0,0,0
+health.patient,patient,V-LEX,approved,مریض,بیمار,31,77,0.713,0,25,0.0,form B is the majority in Afghan-audience news,no,0.7841,0.1129,4,16,6,5,15,6,0,19,4,19,2,12
+work.farmer,farmer,V-LEX,approved,دهقان | دهقانان | دهاقین,کشاورز | کشاورزان,67,40,0.3738,3,50,0.0566,divided in Afghan-audience news,no,0.4574,0.1398,7,34,25,0,5,1,19,1,3,4,8,0
+geo.cldr.ZW,Zimbabwe,V-NE,cldr,زیمبابوی,زیمبابوه,96,7,0.068,0,0,,divided in Afghan-audience news,no,0.1239,1.0,33,0,63,4,0,0,0,3,0,0,0,0
+tech.telephone,telephone,V-LEX,approved,تیلفون | تیلیفون | تلیفون | تلفون | تیلفونی | تلیفونی,تلفن | تلفنی,37,66,0.6408,0,127,0.0,form B is the majority in Afghan-audience news,no,0.7195,0.0233,1,12,5,0,3,0,1,18,1,36,26,0
+health.health_worker,health worker,V-TERM,approved,کارمند صحی | کارمندان صحی | کارکنان صحی,کارمند بهداشتی | کارکنان بهداشتی | بهورز,103,0,0.0,0,0,,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.0287,1.0,17,0,8,0,35,0,16,0,16,0,11,0
+transport.transport_word,transport (word),V-TERM,approved,ترانسپورت,ترابری | حمل‌ونقل,48,55,0.534,0,189,0.0,form B is the majority in Afghan-audience news,no,0.6181,0.0157,4,15,14,13,7,2,8,8,5,12,10,5
+transport.highway,highway,V-TERM,approved,شاهراه | شاهراه‌ها,بزرگراه | آزادراه | اتوبان,102,0,0.0,0,52,0.0,kept apart on both sides,yes,0.0289,0.056,4,0,1,0,19,0,50,0,25,0,3,0
+technology.online,online,V-TERM,approved,آنلاین,برخط,101,0,0.0,429,6,0.9862,form A is also in Iranian use,no,0.0292,0.994,29,0,4,0,10,0,7,0,29,0,22,0
+month.gregorian.04,April,V-CAL,cldr,اپریل,آوریل,98,0,0.0,0,28,0.0,divided in Afghan-audience news (the twelve Gregorian month names pooled),no,0.0301,0.1015,0,0,0,0,0,0,0,0,0,0,0,0
+state_instit.un_high_commissioner_for_refugees,UN High Commissioner for Refugees,V-NE,approved,کمیشنری عالی سازمان ملل متحد در امور پناهندگان | کمیشنری,کمیساریای عالی سازمان ملل متحد در امور پناهندگان | کمیساریا,65,33,0.3367,0,12,0.0,divided in Afghan-audience news,no,0.4234,0.2209,27,6,8,7,16,1,0,12,0,7,14,0
+geo.cldr.CH,Switzerland,V-NE,cldr,سویس,سوئیس,70,27,0.2784,0,20,0.0,divided in Afghan-audience news,no,0.3629,0.1391,41,0,4,16,0,0,0,11,14,0,11,0
+technology.solar_panel_power,"solar (panel, power)",V-TERM,approved,سولر | سولری | برق آفتابی,خورشیدی,5,92,0.9485,0,64,0.0,form B is the majority in Afghan-audience news,no,0.9795,0.0457,2,18,3,5,0,16,0,34,0,17,0,2
+time_measure.gram,gram,V-TERM,approved,گرام,گرم,3,93,0.9688,0,99,0.0,form B is the majority in Afghan-audience news,no,0.9914,0.0298,3,15,0,2,0,28,0,15,0,26,0,7
+month.gregorian.03,March,V-CAL,cldr,مارچ,مارس,95,0,0.0,1,45,0.0217,divided in Afghan-audience news (the twelve Gregorian month names pooled),no,0.031,0.099,0,0,0,0,0,0,0,0,0,0,0,0
+every.shop,shop,V-LEX,approved,دکان,مغازه,91,4,0.0421,1,10,0.0909,form A is also in Iranian use,no,0.0938,0.3644,37,0,0,0,6,0,12,0,33,2,3,2
+transport.airport,airport,V-LEX,approved,میدان هوایی,فرودگاه,84,9,0.0968,0,110,0.0,divided in Afghan-audience news,no,0.1628,0.0269,10,3,16,0,8,0,31,1,3,5,16,0
+state_instit.ministry_of_public_health,Ministry of Public Health,V-NE,approved,وزارت صحت عامه,وزارت بهداشت، درمان و آموزش پزشکی | وزارت بهداشت,92,0,0.0,0,83,0.0,kept apart on both sides,yes,0.032,0.0354,14,0,16,0,24,0,29,0,5,0,4,0
+law.prosecutor,prosecutor,V-TERM,approved,څارنوال | سارنوال,دادستان,9,82,0.9011,0,51,0.0,form B is the majority in Afghan-audience news,no,0.9474,0.057,0,54,2,0,0,0,0,7,0,21,7,0
+government_a.deputy_minister,deputy minister,V-TERM,approved,معین | معین وزارت,معاون وزیر,71,18,0.2022,14,38,0.2692,divided in Afghan-audience news,no,0.285,0.3885,14,5,18,0,4,1,29,6,5,4,1,2
+law_and_just.search_of_persons_houses_vehicles,"search (of persons, houses, vehicles)",V-TERM,approved,تلاشی,بازرسی | تفتیش,54,35,0.3933,28,118,0.1918,divided in Afghan-audience news,no,0.4858,0.2534,8,7,4,0,4,5,14,6,18,4,6,13
+transport.road_traffic_accident,road traffic accident,V-TERM,approved,حادثه ترافیکی | رویداد ترافیکی | حوادث ترافیکی | واقعه ترافیکی,سانحه رانندگی | حادثه رانندگی | تصادف,75,14,0.1573,1,12,0.0769,divided in Afghan-audience news,no,0.2349,0.3163,1,0,2,0,3,0,52,14,13,0,4,0
+time_measure.snowfall,snowfall,V-LEX,approved,برف‌باری,بارش برف,52,37,0.4157,0,43,0.0,divided in Afghan-audience news,no,0.5084,0.0673,4,7,4,3,17,7,10,10,16,10,1,0
+education.higher_education,higher education,V-TERM,approved,تحصیلات عالی,آموزش عالی,78,10,0.1136,1,23,0.0417,divided in Afghan-audience news,no,0.1851,0.1829,33,8,5,0,18,0,10,0,5,1,7,1
+geo.cldr.ES,Spain,V-NE,cldr,هسپانیه,اسپانیا,0,86,1.0,0,25,0.0,form B is the majority in Afghan-audience news,no,1.0,0.1129,0,29,0,7,0,5,0,17,0,1,0,27
+state_instit.ministry_of_finance,Ministry of Finance,V-NE,approved,وزارت مالیه,وزارت امور اقتصادی و دارایی | وزارت اقتصاد,78,7,0.0824,0,7,0.0,divided in Afghan-audience news,no,0.1491,0.3482,1,1,13,2,2,1,9,3,5,0,48,0
+government_a.public_holiday,public holiday,V-TERM,approved,رخصتی عمومی | رخصتی,تعطیل رسمی | تعطیلی,27,56,0.6747,0,245,0.0,form B is the majority in Afghan-audience news,no,0.7595,0.0122,0,5,1,1,10,13,3,10,4,7,9,20
+state_instit.council_of_ministers,council of ministers,V-NE,approved,شورای وزیران | کابینه,هیئت وزیران | هیئت دولت,81,2,0.0241,61,40,0.604,form A is also in Iranian use,no,0.0739,0.6858,11,1,12,0,6,1,23,0,7,0,22,0
+elections_an.voting_polling,"voting, polling",V-TERM,approved,رأی‌دهی | رای‌دهی | رأی دهی,رأی‌گیری | اخذ رأی,15,68,0.8193,0,40,0.0,form B is the majority in Afghan-audience news,no,0.8852,0.0722,0,7,9,10,0,7,0,12,0,0,6,32
+law_and_just.arrest,arrest,V-TERM,approved,گرفتاری | گرفتار,دستگیری | دستگیر,53,30,0.3614,49,84,0.3684,divided in Afghan-audience news,no,0.457,0.4427,2,2,0,0,2,13,35,5,12,3,2,7
+military_and.checkpoint_security_outpost,"checkpoint, security outpost",V-LEX,approved,پوسته | پوستهٔ امنیتی,پاسگاه | ایست بازرسی,36,46,0.561,15,15,0.5,form B is the majority in Afghan-audience news,no,0.6544,0.6611,3,12,3,1,17,0,8,26,2,7,3,0
+admin.municipality,municipality,V-TERM,approved,شاروالی | ښاروالی,شهرداری,43,38,0.4691,0,255,0.0,divided in Afghan-audience news,no,0.5662,0.0117,0,4,2,0,16,0,13,16,12,18,0,0
+titles_and_l.the_aforementioned,the aforementioned,V-REG,approved,متذکره | موصوف,مذکور | نام‌برده | یادشده,1,79,0.9875,0,74,0.0,form B is the majority in Afghan-audience news,no,0.9994,0.0397,0,16,0,9,0,9,1,27,0,14,0,4
+government_a.procedure_operating_instruction,"procedure, operating instruction",V-TERM,approved,طرزالعمل | طرز العمل,دستورالعمل | شیوه‌نامه,36,43,0.5443,0,61,0.0,form B is the majority in Afghan-audience news,no,0.6403,0.0479,4,10,1,2,7,8,4,8,19,9,1,6
+geo.cldr.PL,Poland,V-NE,cldr,پولند,لهستان,78,0,0.0,0,34,0.0,kept apart on both sides,yes,0.0377,0.0843,7,0,2,0,7,0,0,0,9,0,53,0
+military_and.armed_forces,armed forces,V-TERM,approved,قوای مسلح,نیروهای مسلح,9,69,0.8846,0,163,0.0,form B is the majority in Afghan-audience news,no,0.9385,0.0182,0,4,0,7,0,3,1,24,0,14,8,17
+every.holiday_leave,leave (time off),V-LEX,approved,رخصتی,مرخصی | تعطیلات,27,50,0.6494,0,96,0.0,form B is the majority in Afghan-audience news,no,0.7397,0.0307,0,0,1,1,10,6,3,5,4,6,9,32
+government_a.governance,governance,V-TERM,approved,حکومتداری | حکومت‌داری,حکمرانی,57,20,0.2597,2,58,0.0333,divided in Afghan-audience news,no,0.3546,0.1012,27,1,5,0,6,0,11,8,4,11,4,0
+state_instit.international_criminal_court,International Criminal Court,V-NE,approved,محکمهٔ جزایی بین‌المللی | محکمهٔ بین‌المللی جزایی | دادگاه کیفری بین‌المللی,دیوان کیفری بین‌المللی | دیوان بین‌المللی کیفری,66,11,0.1429,0,1,0.0,divided in Afghan-audience news,no,0.2254,0.95,56,8,0,0,2,1,6,1,0,1,2,0
+education.science_subject_faculty,"science (subject, faculty)",V-TERM,approved,ساینس,علوم پایه | علوم,3,74,0.961,2,142,0.0139,form B is the majority in Afghan-audience news,no,0.9893,0.0431,2,24,0,6,1,13,0,11,0,16,0,4
+health.midwife,midwife,V-LEX,approved,قابله,,76,0,0.0,0,0,,no countable pair,no,0.0387,1.0,22,0,0,0,35,0,14,0,4,0,1,0
+finance_and_.tax,tax,V-TERM,approved,مالیه | مالیات,مالیات,76,0,0.0,0,0,,no countable pair,no,0.0387,1.0,6,0,14,0,1,0,4,0,2,0,49,0
+geo.cldr.MY,Malaysia,V-NE,cldr,مالیزیا,مالزی,72,2,0.027,0,8,0.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.0826,0.3123,2,0,19,0,0,0,43,0,0,2,8,0
+health.childbirth_delivery,"childbirth, delivery",V-TERM,approved,ولادت,زایمان,11,63,0.8514,3,6,0.3333,form B is the majority in Afghan-audience news,no,0.9143,0.6551,3,2,0,1,4,2,2,18,2,39,0,1
+state_instit.central_bank,central bank,V-NE,approved,د افغانستان بانک | بانک مرکزی افغانستان,بانک مرکزی جمهوری اسلامی ایران | بانک مرکزی,26,46,0.6389,0,138,0.0,form B is the majority in Afghan-audience news,no,0.7332,0.0215,5,16,11,3,7,6,3,9,0,3,0,9
+general_form.sector,sector,V-LEX,approved,سکتور | سکتورها | سکتور خصوصی,بخش خصوصی,46,26,0.3611,0,98,0.0,divided in Afghan-audience news,no,0.4643,0.0301,6,7,16,7,10,2,5,5,0,2,9,3
+admin.national_id,national identity document,V-INST,approved,تذکره,شناسنامه | کارت ملی,67,4,0.0563,0,27,0.0,divided in Afghan-audience news,no,0.1243,0.105,3,2,1,0,6,0,8,0,49,2,0,0
+identity_and.citizenship_identity_document_full_offic,citizenship identity document (full official name),V-INST,approved,تذکرهٔ تابعیت | تذکره تابعیت | تذکره,شناسنامه | کارت ملی,67,4,0.0563,0,27,0.0,divided in Afghan-audience news,no,0.1243,0.105,3,2,1,0,6,0,8,0,49,2,0,0
+geo.cldr.KR,South Korea,V-NE,cldr,کوریای جنوبی,کرهٔ جنوبی,68,1,0.0145,0,67,0.0,kept apart on both sides,yes,0.0669,0.0437,2,0,2,0,2,0,10,0,26,1,26,0
+military_and.chief_of_the_general_staff,chief of the general staff,V-TERM,approved,لوی درستیز | لوی‌درستیز | لوی درستیز قوای مسلح,رئیس ستاد کل نیروهای مسلح | رئیس ستاد مشترک ارتش,69,0,0.0,0,6,0.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.0425,0.393,0,0,18,0,20,0,0,0,0,0,31,0
+edu.student_school,school student,V-LEX,approved,متعلم,دانش‌آموز,1,67,0.9853,0,21,0.0,form B is the majority in Afghan-audience news,no,0.9992,0.1329,0,24,1,0,0,14,0,25,0,3,0,1
+tech.internet,internet,V-LEX,approved,انترنت | انترنیت,اینترنت,43,25,0.3676,0,64,0.0,divided in Afghan-audience news,no,0.4742,0.0457,18,3,3,0,4,4,0,16,12,1,6,1
+transport.vehicles_formal_collective,vehicles (formal collective),V-TERM,approved,وسایط نقلیه | وسایط | واسطه نقلیه | واسطه,وسایل نقلیه | وسیله نقلیه,62,6,0.0882,63,36,0.6364,divided in Afghan-audience news,no,0.1667,0.717,6,1,4,0,5,1,18,0,22,3,7,1
+admin.passport,passport,V-LEX,approved,پاسپورت,گذرنامه,55,12,0.1791,2,27,0.069,divided in Afghan-audience news,no,0.274,0.2016,5,10,3,0,24,0,14,1,1,1,8,0
+titles_and_l.to_assign_to_task,"to assign, to task",V-REG,approved,توظیف | توظیف شدن,مأمور | موظف,1,66,0.9851,0,113,0.0,form B is the majority in Afghan-audience news,no,0.9992,0.0262,0,8,1,6,0,5,0,28,0,4,0,15
+government_a.chief_executive_of_a_company_or_agency,chief executive of a company or agency,V-TERM,approved,رئیس اجرایی | رئیس اجرائیوی | رئیس عامل | رئیس عمومی,مدیرعامل | مدیر عامل,38,28,0.4242,0,160,0.0,divided in Afghan-audience news,no,0.5329,0.0185,3,2,31,1,4,2,0,16,0,0,0,7
+health.awareness_raising_health_messaging,awareness raising (health messaging),V-TERM,approved,آگاهی‌دهی,اطلاع‌رسانی | آگاه‌سازی | فرهنگ‌سازی,40,26,0.3939,0,125,0.0,divided in Afghan-audience news,no,0.5026,0.0237,6,3,13,3,5,0,3,11,13,9,0,0
+geo.cldr.DK,Denmark,V-NE,cldr,دنمارک,دانمارک,43,21,0.3281,0,13,0.0,divided in Afghan-audience news,no,0.4371,0.2058,9,1,11,0,6,0,0,16,8,3,9,1
+everyday.repair,repair,V-LEX,approved,ترمیم,تعمیر | تعمیرات,62,2,0.0312,9,7,0.5625,form A is also in Iranian use,no,0.0951,0.7733,12,0,7,0,2,0,26,0,4,0,11,2
+edu.student_univ,university student,V-LEX,approved,محصل,دانشجو,23,40,0.6349,0,41,0.0,form B is the majority in Afghan-audience news,no,0.736,0.0705,4,5,7,0,9,0,0,4,1,30,2,1
+immigration_.internally_displaced_persons,internally displaced persons,V-TERM,approved,بیجاشدگان | بی‌جاشدگان | بیجاشدگان داخلی | بی‌جاشده | بی‌جاشده‌گان,آوارگان | آوارگان داخلی | آواره,22,41,0.6508,0,21,0.0,form B is the majority in Afghan-audience news,no,0.7504,0.1329,3,6,7,2,2,1,0,19,4,6,6,7
+geo.cldr.KP,North Korea,V-NE,cldr,کوریای شمالی,کرهٔ شمالی,61,1,0.0161,0,15,0.0,kept apart on both sides,no,0.0742,0.181,1,0,15,0,0,0,9,1,17,0,19,0
+finance_and_.customs_duty,customs duty,V-TERM,approved,محصول گمرکی | محصول,حقوق ورودی | حقوق گمرکی | عوارض گمرکی,62,0,0.0,162,2,0.9878,form A is also in Iranian use,no,0.0472,0.9978,15,0,12,0,3,0,11,0,18,0,3,0
+military_and.traffic_police,traffic police,V-TERM,approved,پولیس ترافیک | ترافیک | ریاست ترافیک,پلیس راهور | راهنمایی و رانندگی,61,0,0.0,47,52,0.4747,form A is also in Iranian use,no,0.0479,0.5621,3,0,2,0,6,0,9,0,27,0,14,0
+month.solar.08,Solar Hijri month 8,V-CAL,cldr,عقرب,آبان,60,0,0.0,0,146,0.0,kept apart on both sides (the twelve Solar Hijri month names pooled),yes,0.0487,0.0203,0,0,0,0,0,0,0,0,0,0,0,0
+admin.number,number (as in ID number),V-LEX,approved,نمبر,شماره,0,60,1.0,0,96,0.0,form B is the majority in Afghan-audience news,no,1.0,0.0307,0,9,0,3,0,5,0,15,0,18,0,10
+military_and.military_or_police_unit,(military or police) unit,V-TERM,approved,قطعه | قطعات,,60,0,0.0,61,0,1.0,no countable pair,no,0.0487,1.0,6,0,2,0,7,0,31,0,8,0,6,0
+state_instit.false_friend_ministry_of_information_aga,false friend: 'Ministry of Information' against Iran's Ministry of Intelligence,V-NE,approved,وزارت اطلاعات و فرهنگ,وزارت اطلاعات,23,37,0.6167,0,7,0.0,form B is the majority in Afghan-audience news,no,0.7219,0.3482,10,17,6,0,3,2,4,13,0,2,0,3
+health.hospital_bed_capacity_unit,hospital bed (capacity unit),V-TERM,approved,بستر,تختخوابی | تخت‌خوابی | تخت,54,4,0.069,64,29,0.6882,divided in Afghan-audience news,no,0.1509,0.7671,5,1,7,1,5,0,10,0,24,2,3,0
+transport.bus_collocations,bus (collocations),V-LEX,approved,بس | ملی‌بس | بس‌های شهری,اتوبوس,54,3,0.0526,7,184,0.0366,divided in Afghan-audience news,no,0.1304,0.0677,1,0,16,0,13,0,4,3,6,0,14,0
+health.pregnant_pregnancy,pregnant; pregnancy,V-TERM,approved,حامله | حامله‌دار | حاملگی,باردار | بارداری,10,46,0.8214,0,36,0.0,form B is the majority in Afghan-audience news,no,0.8998,0.0798,0,11,2,0,5,5,1,15,0,11,2,4
+education.curriculum,curriculum,V-TERM,approved,نصاب تعلیمی | نصاب درسی | نصاب آموزشی | نصاب,برنامه درسی,54,2,0.0357,6,0,1.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.1082,1.0,14,0,6,0,3,0,17,1,13,1,1,0
+education.workshop_training_event,workshop (training event),V-LEX,approved,ورکشاپ,کارگاه آموزشی | کارگاه,2,53,0.9636,0,29,0.0,form B is the majority in Afghan-audience news,no,0.9935,0.0981,0,46,0,1,0,0,0,2,0,3,2,1
+finance_and_.loan,loan,V-TERM,approved,قرضه | قرضه‌ها | قروض,وام | تسهیلات,14,40,0.7407,1,151,0.0066,form B is the majority in Afghan-audience news,no,0.8359,0.0308,0,3,4,16,1,4,1,5,0,10,8,2
+everyday.tent,tent,V-LEX,approved,خیمه | خیمه‌ها,چادر | چادرها,52,2,0.037,3,2,0.6,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.112,0.9236,9,2,2,0,20,0,10,0,4,0,7,0
+time_measure.kilogram,kilogram,V-TERM,approved,کیلوگرام,کیلوگرم,44,10,0.1852,0,55,0.0,divided in Afghan-audience news,no,0.2938,0.053,20,0,9,0,3,0,1,9,8,1,3,0
+law_and_just.trial_court_proceedings,"trial, court proceedings",V-TERM,approved,محاکمه | محاکمهٔ عادلانه,دادرسی | دادرسی عادلانه,49,4,0.0755,58,33,0.6374,divided in Afghan-audience news,no,0.1644,0.7214,4,0,6,0,4,0,11,3,8,1,16,0
+geo.cldr.PE,Peru,V-NE,cldr,پیرو,پرو,38,14,0.2692,21,5,0.8077,divided in Afghan-audience news,no,0.3885,0.921,11,0,4,0,1,0,13,14,7,0,2,0
+transport.driver,driver,V-LEX,approved,دریور,راننده,0,52,1.0,0,33,0.0,form B is the majority in Afghan-audience news,no,1.0,0.0868,0,17,0,1,0,5,0,20,0,2,0,7
+education.journalism_field_of_study,journalism (field of study),V-TERM,approved,ژورنالیزم,روزنامه‌نگاری,2,50,0.9615,0,10,0.0,form B is the majority in Afghan-audience news,no,0.9931,0.2589,2,5,0,0,0,3,0,3,0,36,0,3
+everyday.floor_storey,"floor, storey",V-LEX,approved,منزل | منزله,طبقه,19,33,0.6346,49,22,0.6901,form B is the majority in Afghan-audience news,no,0.7458,0.78,2,2,0,3,1,0,5,15,4,10,7,3
+education.graduate_person,graduate (person),V-TERM,approved,فارغ | فارغان | فارغ‌التحصیل | فارغ‌التحصیلان,دانش‌آموخته | دانش‌آموختگان,43,8,0.1569,16,20,0.4444,divided in Afghan-audience news,no,0.2653,0.5939,8,3,3,0,7,0,12,1,12,4,1,0
+transport.traffic_adjective,traffic (adjective),V-TERM,approved,ترافیکی,رانندگی,41,10,0.1961,15,28,0.3488,divided in Afghan-audience news,no,0.3099,0.4852,4,0,1,0,4,1,13,8,18,0,1,1
+finance_and_.contractor,contractor,V-TERM,approved,قراردادی | قراردادی‌ها | شرکت قراردادی | قراردادکننده,پیمانکار | پیمانکاران,46,3,0.0612,18,27,0.4,divided in Afghan-audience news,no,0.1507,0.5335,2,0,5,0,6,0,3,3,23,0,7,0
+health.prevention,prevention,V-TERM,approved,وقایه | وقایوی,پیشگیری | پیشگیرانه,3,46,0.9388,0,117,0.0,form B is the majority in Afghan-audience news,no,0.9831,0.0253,0,11,0,7,0,2,0,5,0,7,3,14
+state_instit.state_intelligence_service,state intelligence service,V-NE,approved,ریاست عمومی استخبارات | ریاست عمومی امنیت ملی (تا اسد ۱۴۰۰),وزارت اطلاعات,11,37,0.7708,0,7,0.0,form B is the majority in Afghan-audience news,no,0.8658,0.3482,8,17,2,0,0,2,0,13,1,2,0,3
+government_a.strategy,strategy,V-LEX,approved,استراتیژی | ستراتیژی,راهبرد | استراتژی,11,36,0.766,0,91,0.0,form B is the majority in Afghan-audience news,no,0.8628,0.0324,1,5,0,4,1,3,0,6,0,14,9,4
+military_and.military_rank,military rank,V-TERM,approved,رتبه | رتب,درجه,14,33,0.7021,73,283,0.2051,form B is the majority in Afghan-audience news,no,0.8101,0.2434,1,4,6,6,1,5,4,10,1,5,1,3
+state_instit.official_gazette,Official Gazette,V-NE,approved,جریدهٔ رسمی | جریده رسمی | جریدۀ رسمی,روزنامهٔ رسمی | روزنامه رسمی,42,4,0.087,0,2,0.0,divided in Afghan-audience news,no,0.188,0.7764,12,0,6,2,15,2,3,0,3,0,3,0
+government_a.draft_of_a_law_or_document,draft (of a law or document),V-TERM,approved,مسوده | مسودهٔ قانون,پیش‌نویس,29,17,0.3696,0,14,0.0,divided in Afghan-audience news,no,0.5013,0.1926,21,3,2,0,0,0,2,5,4,4,0,5
+health.crimean_congo_haemorrhagic_fever,Crimean-Congo haemorrhagic fever,V-TERM,approved,کانگو | تب کانگو,کنگو | تب کریمه کنگو | تب کنگو,35,11,0.2391,0,9,0.0,divided in Afghan-audience news,no,0.3646,0.2831,0,0,2,0,2,0,0,8,3,3,28,0
+geo.cldr.ID,Indonesia,V-NE,cldr,اندونیزیا,اندونزی,45,0,0.0,0,18,0.0,kept apart on both sides,no,0.0644,0.1533,1,0,15,0,1,0,23,0,1,0,4,0
+military_and.air_force,air force,V-TERM,approved,قوای هوایی | قوای هوائی,نیروی هوایی,7,38,0.8444,0,80,0.0,form B is the majority in Afghan-audience news,no,0.9246,0.0368,0,0,1,3,0,4,0,17,0,1,6,13
+education.private_tutoring_institute,private tutoring institute,V-TERM,approved,مرکز آموزشی | کورس,آموزشگاه,41,4,0.0889,7,20,0.2593,divided in Afghan-audience news,no,0.192,0.4323,4,3,1,0,22,0,2,1,10,0,2,0
+everyday.clean,clean,V-LEX,approved,پاک,تمیز,41,4,0.0889,49,6,0.8909,divided in Afghan-audience news,no,0.192,0.9514,8,0,7,0,11,0,9,3,1,1,5,0
+work.pilot,pilot,V-LEX,approved,پیلوت | پیلوتان,خلبان | خلبانان,23,21,0.4773,0,14,0.0,divided in Afghan-audience news,no,0.6106,0.1926,0,1,0,0,7,0,0,19,0,1,16,0
+geo.cldr.SG,Singapore,V-NE,cldr,سینگاپور,سنگاپور,1,42,0.9767,0,4,0.0,form B is the majority in Afghan-audience news,no,0.9988,0.5271,0,1,0,2,0,1,0,19,0,2,1,17
+law_and_just.division_chamber_of_a_court,division (chamber) of a court,V-TERM,approved,دیوان | دیوان جزا,شعبه,14,29,0.6744,9,85,0.0957,form B is the majority in Afghan-audience news,no,0.7912,0.1611,6,12,0,1,0,2,2,3,6,3,0,8
+education.education_sector_schooling,education (sector; schooling),V-TERM,approved,معارف | تعلیم و تربیه,آموزش و پرورش,41,2,0.0465,32,57,0.3596,form A is also in Iranian use,no,0.1393,0.4515,12,1,1,0,4,1,17,0,5,0,2,0
+education.course_short_training,course (short training),V-LEX,approved,کورس | کورس‌ها,دوره آموزشی,37,5,0.119,3,5,0.375,divided in Afghan-audience news,no,0.2342,0.7108,1,3,0,1,23,0,2,0,11,0,0,1
+education.chemical_adjective,chemical (adjective),V-TERM,approved,کیمیاوی | کیمیایی,شیمیایی,34,8,0.1905,12,81,0.129,divided in Afghan-audience news,no,0.3175,0.2007,5,0,4,0,4,0,1,6,8,2,12,0
+general_form.process,process,V-LEX,approved,پروسه,فرایند | فرآیند,6,36,0.8571,1,182,0.0055,form B is the majority in Afghan-audience news,no,0.9359,0.0257,1,1,0,0,0,1,5,20,0,12,0,2
+geo.cldr.NL,Netherlands,V-NE,cldr,هالند,هلند,41,0,0.0,0,19,0.0,kept apart on both sides,no,0.0705,0.1459,2,0,6,0,4,0,12,0,0,0,17,0
+titles_and_l.clerical_title,clerical title,V-REG,approved,مولوی | شیخ‌الحدیث مولوی,حجت‌الاسلام | حجت‌الاسلام والمسلمین,41,0,0.0,5,99,0.0481,kept apart on both sides,yes,0.0705,0.0984,6,0,4,0,3,0,21,0,7,0,0,0
+state_instit.national_security_council,national security council,V-NE,approved,شورای امنیت ملی | مشاور امنیت ملی,شورای عالی امنیت ملی | دبیر شورای عالی امنیت ملی,29,12,0.2927,31,32,0.4921,divided in Afghan-audience news,no,0.4307,0.6021,5,0,0,2,3,0,6,5,4,0,11,5
+geo.cldr.VE,Venezuela,V-NE,cldr,ونزویلا,ونزوئلا,33,7,0.175,0,73,0.0,divided in Afghan-audience news,no,0.3037,0.0402,1,0,0,0,0,0,0,6,4,1,28,0
+law_and_just.criminal_adjective,criminal (adjective),V-TERM,approved,جزایی | جزائی,کیفری,10,30,0.75,0,43,0.0,form B is the majority in Afghan-audience news,no,0.8576,0.0673,4,17,0,0,0,0,4,10,0,2,2,1
+general_form.volunteer_voluntary,volunteer; voluntary,V-LEX,approved,رضاکار | رضاکاران | رضاکارانه,داوطلبانه | داوطلب,1,39,0.975,0,20,0.0,form B is the majority in Afghan-audience news,no,0.9987,0.1391,0,14,0,6,1,5,0,4,0,2,0,8
+tech.computer,computer,V-LEX,approved,کمپیوتر,کامپیوتر | رایانه,34,5,0.1282,0,50,0.0,divided in Afghan-audience news,no,0.2509,0.0582,1,2,1,0,6,0,12,3,2,0,12,0
+transport.airline,airline,V-TERM,approved,شرکت هوایی | شرکت‌های هوایی,شرکت هواپیمایی | هواپیمایی,29,10,0.2564,0,58,0.0,divided in Afghan-audience news,no,0.396,0.0503,3,0,8,0,6,0,0,5,1,1,11,4
+geo.cldr.FI,Finland,V-NE,cldr,فنلند,فنلاند,38,0,0.0,0,59,0.0,kept apart on both sides,yes,0.0758,0.0495,0,0,3,0,1,0,4,0,5,0,25,0
+immigration_.commissioner,commissioner,V-LEX,approved,کمیشنر | کمیشنران,کمیسر,28,10,0.2632,0,18,0.0,divided in Afghan-audience news,no,0.4054,0.1533,5,1,4,0,2,0,1,9,1,0,15,0
+finance_and_.state_owned_enterprise,state-owned enterprise,V-TERM,approved,تصدی | تصدی‌های دولتی,شرکت دولتی,13,25,0.6579,29,5,0.8529,form B is the majority in Afghan-audience news,no,0.7844,0.9402,4,2,0,7,2,3,0,3,0,2,7,8
+finance_and_.audit_inspection,"audit, inspection",V-TERM,approved,تفتیش | مفتش | تفتیش داخلی,حسابرسی | بازرسی,2,36,0.9474,0,154,0.0,form B is the majority in Afghan-audience news,no,0.9906,0.0193,0,7,0,0,0,5,0,6,1,5,1,13
+transport.helicopter,helicopter,V-TERM,approved,هلیکوپتر | چرخبال | هلی‌کوپتر,بالگرد | هلی‌کوپتر,34,4,0.1053,2,6,0.25,divided in Afghan-audience news,no,0.2249,0.5997,0,0,0,0,0,0,34,2,0,2,0,0
+work.livestock_animals,livestock (animals),V-LEX,approved,مواشی,دام | دام‌ها | احشام,26,11,0.2973,0,39,0.0,divided in Afghan-audience news,no,0.4438,0.0739,0,1,4,0,7,1,5,6,10,3,0,0
+health.toilet,toilet (bathroom),V-LEX,approved,تشناب,دستشویی,36,0,0.0,0,0,,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.0798,1.0,3,0,1,0,24,0,1,0,5,0,2,0
+law_and_just.pre_trial_detention,pre-trial detention,V-TERM,approved,توقیف | توقیف‌شدگان,بازداشت موقت,35,1,0.0278,53,8,0.8689,form A is also in Iranian use,no,0.1251,0.933,20,0,0,0,4,0,3,1,2,0,6,0
+military_and.criminal_investigation_police,criminal investigation police,V-NE,approved,مبارزه با جرایم جنایی | جنایی | آمریت جنایی,پلیس آگاهی,36,0,0.0,21,32,0.3962,form A is also in Iranian use,no,0.0798,0.5185,5,0,6,0,0,0,9,0,9,0,7,0
+government_a.appointment_to_a_post,appointment to a post,V-TERM,approved,تقرر | مقرر گردید | مقرر شد,انتصاب | منصوب شد,4,32,0.8889,11,43,0.2037,form B is the majority in Afghan-audience news,no,0.9611,0.3146,0,12,0,0,0,0,4,8,0,2,0,10
+technology.post_office_postal_service,post office; postal service,V-TERM,approved,پسته‌خانه | پسته,اداره پست | پست,1,35,0.9722,7,58,0.1077,form B is the majority in Afghan-audience news,no,0.9986,0.1928,0,1,0,4,1,2,0,7,0,6,0,15
+work.livestock_raising,livestock raising,V-TERM,approved,مالداری | مالدار | مالداران,دامداری | دامپروری | دامدار,24,12,0.3333,1,10,0.0909,divided in Afghan-audience news,no,0.4834,0.3644,6,3,9,0,5,1,1,1,2,7,1,0
+geo.cldr.LY,Libya,V-NE,cldr,لیبیا,لیبی,34,1,0.0286,1,5,0.1667,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.1285,0.5818,0,1,13,0,0,0,0,0,0,0,21,0
+admin.form,form (document),V-LEX,approved,فورم | فورمه,فرم,29,6,0.1714,0,14,0.0,divided in Afghan-audience news,no,0.3106,0.1926,2,0,3,0,11,0,2,1,10,5,1,0
+tech.mobile,mobile phone,V-LEX,approved,مبایل | تلیفون همراه,تلفن همراه | گوشی,2,33,0.9429,0,58,0.0,form B is the majority in Afghan-audience news,no,0.9898,0.0503,0,2,1,0,1,3,0,9,0,19,0,0
+titles_and_l.addressed_to_of_a_letter_or_petition,addressed to (of a letter or petition),V-REG,approved,عنوانی,خطاب به,6,29,0.8286,5,58,0.0794,form B is the majority in Afghan-audience news,no,0.9226,0.1597,2,7,0,3,0,2,2,8,2,2,0,7
+geo.cldr.AR,Argentina,V-NE,cldr,ارجنتاین,آرژانتین,32,2,0.0588,0,25,0.0,divided in Afghan-audience news,no,0.1738,0.1129,0,0,17,0,0,0,0,2,0,0,15,0
+mil.general,general (rank),V-TERM,approved,جنرال,ژنرال,34,0,0.0,4,23,0.1481,form A is also in Iranian use,no,0.0843,0.3076,2,0,8,0,3,0,1,0,2,0,18,0
+transport.corridor_trade_transit_air,"corridor (trade, transit, air)",V-LEX,approved,دهلیز | دهلیزها,کریدور | راهرو | دالان,28,6,0.1765,0,29,0.0,divided in Afghan-audience news,no,0.3189,0.0981,2,0,11,0,6,0,2,4,3,2,4,0
+everyday.sofa_couch,"sofa, couch",V-LEX,approved,کوچ | کوچ‌ها,مبل | مبلمان,33,1,0.0294,4,7,0.3636,form A is also in Iranian use,no,0.1321,0.6502,5,1,0,0,1,0,18,0,9,0,0,0
+every.lunch,lunch,V-LEX,approved,نان چاشت | چاشت,ناهار | نهار,33,0,0.0,0,4,0.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.0868,0.5271,4,0,5,0,3,0,12,0,6,0,3,0
+geo.cldr.CO,Colombia,V-NE,cldr,کولمبیا,کلمبیا,17,15,0.4688,0,24,0.0,divided in Afghan-audience news,no,0.6266,0.1173,0,2,3,1,0,0,0,12,0,0,14,0
+edu.highschool,high school,V-LEX,approved,لیسه,دبیرستان,30,2,0.0625,0,11,0.0,divided in Afghan-audience news,no,0.1839,0.2384,7,0,0,0,3,0,9,1,7,1,4,0
+health.to_administer_a_vaccine,to administer a vaccine,V-TERM,approved,تطبیق واکسین,تزریق واکسن,32,0,0.0,0,0,,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.0894,1.0,2,0,1,0,1,0,13,0,5,0,10,0
+everyday.carpet,carpet,V-LEX,approved,قالین | قالین‌ها,قالی | فرش,24,8,0.25,0,4,0.0,divided in Afghan-audience news,no,0.4061,0.5271,14,3,1,1,0,0,6,3,3,1,0,0
+geo.cldr.NO,Norway,V-NE,cldr,ناروی,نروژ,31,0,0.0,0,11,0.0,kept apart on both sides,no,0.0921,0.2384,15,0,1,0,1,0,2,0,1,0,11,0
+every.shoes,shoes,V-LEX,approved,بوت,کفش,24,7,0.2258,0,9,0.0,divided in Afghan-audience news,no,0.3826,0.2831,20,2,1,0,1,0,1,1,1,4,0,0
+education.graduation,graduation,V-TERM,approved,فراغت,فارغ‌التحصیلی | دانش‌آموختگی,29,2,0.0645,5,6,0.4545,divided in Afghan-audience news,no,0.1895,0.7288,4,0,8,0,3,0,7,1,6,0,1,1
+technology.camera,camera,V-LEX,approved,کمره | کمره‌ها,دوربین | دوربین‌ها,7,24,0.7742,1,51,0.0192,form B is the majority in Afghan-audience news,no,0.8889,0.088,0,6,0,1,2,1,1,13,2,3,2,0
+transport.hotel,hotel,V-LEX,approved,هوتل,هتل,18,12,0.4,0,42,0.0,divided in Afghan-audience news,no,0.5661,0.0688,2,5,5,0,2,0,4,5,0,2,5,0
+government_a.established_post_staff_position,"established post, staff position",V-TERM,approved,بست | بست‌ها | بست‌های خالی,پست سازمانی | ردیف استخدامی,30,0,0.0,14,0,1.0,form A is also in Iranian use,no,0.095,1.0,9,0,0,0,4,0,8,0,6,0,3,0
+government_a.natural_disasters,natural disasters,V-TERM,approved,حوادث طبیعی | آفات طبیعی,بلایای طبیعی | حوادث غیرمترقبه,26,4,0.1333,5,3,0.625,divided in Afghan-audience news,no,0.2796,0.8889,4,2,6,0,5,0,10,0,0,2,1,0
+titles_and_l.honorific_for_one_who_has_made_the_hajj,honorific for one who has made the hajj,V-REG,approved,الحاج,حاج | حاجی,3,27,0.9,0,79,0.0,form B is the majority in Afghan-audience news,no,0.9722,0.0372,0,3,0,4,2,5,1,13,0,2,0,0
+geo.cldr.NP,Nepal,V-NE,cldr,نیپال,نپال,14,15,0.5172,0,1,0.0,form B is the majority in Afghan-audience news,no,0.6797,0.95,8,0,0,0,1,0,1,15,0,0,4,0
+geo.cldr.PT,Portugal,V-NE,cldr,پرتگال,پرتغال,28,1,0.0345,0,7,0.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.1534,0.3482,0,0,14,0,1,0,0,0,1,1,12,0
+titles_and_l.engineer_title_before_a_name,Engineer (title before a name),V-LEX,approved,انجنیر | انجینر | انجنیران,مهندس | مهندسان | مهندسین,22,7,0.2414,0,26,0.0,divided in Afghan-audience news,no,0.406,0.1088,2,0,0,0,1,0,15,6,2,1,2,0
+state_instit.ministry_of_higher_education,Ministry of Higher Education,V-NE,approved,وزارت تحصیلات عالی,وزارت علوم، تحقیقات و فناوری | وزارت علوم,25,4,0.1379,0,26,0.0,divided in Afghan-audience news,no,0.2884,0.1088,13,0,1,1,4,3,5,0,2,0,0,0
+transport.mountain_pass,mountain pass,V-LEX,approved,کوتل,گردنه,28,1,0.0345,0,12,0.0,kept apart on both sides,no,0.1534,0.2209,7,0,0,0,3,0,8,1,10,0,0,0
+everyday.stadium,stadium,V-LEX,approved,استدیوم,استادیوم | ورزشگاه,12,17,0.5862,0,37,0.0,form B is the majority in Afghan-audience news,no,0.7411,0.0778,0,14,10,2,0,0,0,0,0,0,2,1
+geo.cldr.MX,Mexico,V-NE,cldr,مکسیکو,مکزیک,24,4,0.1429,0,23,0.0,divided in Afghan-audience news,no,0.2977,0.1221,4,1,0,0,2,0,0,3,0,0,18,0
+month.solar.05,Solar Hijri month 5,V-CAL,cldr,اسد,مرداد,28,0,0.0,1,69,0.0143,kept apart on both sides (the twelve Solar Hijri month names pooled),yes,0.1015,0.066,0,0,0,0,0,0,0,0,0,0,0,0
+month.solar.07,Solar Hijri month 7,V-CAL,cldr,میزان,مهر,28,0,0.0,0,96,0.0,kept apart on both sides (the twelve Solar Hijri month names pooled),yes,0.1015,0.0307,0,0,0,0,0,0,0,0,0,0,0,0
+admin.petition,petition (written application),V-TERM,approved,عریضه,دادخواست,14,14,0.5,0,2,0.0,divided in Afghan-audience news,no,0.6669,0.7764,0,7,1,0,3,0,6,7,4,0,0,0
+tech.journalist,journalist,V-LEX,approved,ژورنالیست,روزنامه‌نگار,1,27,0.9643,0,55,0.0,form B is the majority in Afghan-audience news,no,0.9982,0.053,0,9,0,0,1,7,0,2,0,9,0,0
+government_a.in_force_of_a_law,in force (of a law),V-TERM,approved,نافذ | نافذه | انفاذ,لازم‌الاجرا | لازم‌الاجراء,26,2,0.0714,2,2,0.5,divided in Afghan-audience news,no,0.2082,0.9024,3,0,2,1,1,0,7,1,1,0,12,0
+military_and.division,division,V-TERM,approved,فرقه,لشکر,24,4,0.1429,10,12,0.4545,divided in Afghan-audience news,no,0.2977,0.6475,17,2,2,1,1,0,1,1,3,0,0,0
+state_instit.ministry_of_public_works,Ministry of Public Works,V-NE,approved,وزارت فواید عامه,وزارت راه و شهرسازی,28,0,0.0,0,15,0.0,kept apart on both sides,no,0.1015,0.181,5,0,0,0,4,0,10,0,9,0,0,0
+time_measure.temperature,temperature,V-TERM,approved,درجه حرارت | حرارت,دما | دمای,17,11,0.3929,38,250,0.1319,divided in Afghan-audience news,no,0.5654,0.1693,0,0,4,0,6,0,0,10,0,1,7,0
+geo.cldr.BR,Brazil,V-NE,cldr,برازیل,برزیل,21,6,0.2222,0,23,0.0,divided in Afghan-audience news,no,0.3921,0.1221,0,0,0,0,0,0,4,0,9,6,8,0
+every.window,window,V-LEX,approved,کلکین,پنجره,9,18,0.6667,0,45,0.0,form B is the majority in Afghan-audience news,no,0.8138,0.0644,2,3,1,1,2,0,2,3,1,10,1,1
+government_a.presidential_assent_to_a_law,presidential assent to a law,V-TERM,approved,توشیح,ابلاغ,14,13,0.4815,0,66,0.0,divided in Afghan-audience news,no,0.653,0.0444,3,0,0,0,4,3,7,5,0,3,0,2
+military_and.logistics,logistics,V-LEX,approved,لوژستیک | لوجستیک | لوژستیکی,لجستیک | آماد و پشتیبانی,22,5,0.1852,0,5,0.0,divided in Afghan-audience news,no,0.3506,0.4507,6,0,6,4,3,0,0,0,2,1,5,0
+work.announcement_advertisement_job,"announcement, advertisement (job)",V-LEX,approved,اعلان | اعلانات | اعلان کاریابی,آگهی | آگهی استخدام,17,10,0.3704,1,16,0.0588,divided in Afghan-audience news,no,0.5466,0.2501,3,1,0,0,10,0,2,9,0,0,2,0
+military_and.depot_store_arms_medical_supplies_goods,"depot, store (arms, medical supplies, goods)",V-LEX,approved,دیپو | گدام,انبار,9,17,0.6538,0,62,0.0,form B is the majority in Afghan-audience news,no,0.806,0.0472,1,1,0,2,2,5,1,5,0,2,5,2
+state_instit.ministry_of_industry_and_commerce,Ministry of Industry and Commerce,V-NE,approved,وزارت صنعت و تجارت | وزارت تجارت و صنایع,وزارت صنعت، معدن و تجارت | وزارت صمت,26,0,0.0,1,11,0.0833,form A is also in Iranian use,no,0.1088,0.3387,5,0,17,0,0,0,2,0,2,0,0,0
+health.mental_health,mental health,V-TERM,approved,صحت روانی,سلامت روان | بهداشت روان,3,23,0.8846,0,14,0.0,form B is the majority in Afghan-audience news,no,0.9678,0.1926,1,3,0,0,1,1,0,5,1,14,0,0
+education.engineering,engineering,V-TERM,approved,انجنیری,مهندسی,4,22,0.8462,0,57,0.0,form B is the majority in Afghan-audience news,no,0.9457,0.0512,0,3,0,1,1,0,2,6,1,12,0,0
+geo.cldr.BE,Belgium,V-NE,cldr,بلجیم,بلژیک,25,0,0.0,0,14,0.0,kept apart on both sides,no,0.1129,0.1926,4,0,4,0,0,0,2,0,11,0,4,0
+month.solar.06,Solar Hijri month 6,V-CAL,cldr,سنبله,شهریور,24,1,0.04,0,100,0.0,kept apart on both sides (the twelve Solar Hijri month names pooled),yes,0.1761,0.0295,0,0,0,0,0,0,0,0,0,0,0,0
+admin.mayor,mayor,V-TERM,approved,شاروال | ښاروال,شهردار,16,9,0.36,0,85,0.0,divided in Afghan-audience news,no,0.5439,0.0346,1,1,1,0,2,0,0,5,0,1,12,2
+law.ago,attorney general and attorney general's office,V-NE,approved,لوی څارنوالی | لوی سارنوالی | لوی څارنوال | لوی سارنوال,دادستانی کل | دادستان کل,9,16,0.64,0,14,0.0,form B is the majority in Afghan-audience news,no,0.7976,0.1926,0,7,0,0,1,0,0,3,0,6,8,0
+transport.motorcycle,motorcycle,V-LEX,approved,موترسایکل | موتر سایکل | موتورسایکل,موتورسیکلت | موتور سیکلت,24,1,0.04,0,56,0.0,kept apart on both sides,no,0.1761,0.0521,6,1,0,0,7,0,7,0,4,0,0,0
+every.chair,chair,V-LEX,approved,چوکی,صندلی,20,5,0.2,0,8,0.0,divided in Afghan-audience news,no,0.3754,0.3123,2,0,0,0,6,3,6,1,5,1,1,0
+government_a.head_of_a_department,head of a department,V-TERM,approved,آمر | آمرین | آمر عمومی,رئیس اداره,13,12,0.48,0,37,0.0,divided in Afghan-audience news,no,0.6586,0.0778,0,1,0,7,8,4,2,0,3,0,0,0
+administrati.village_head,village head,V-INST,approved,قریه‌دار | ملک | ارباب,دهیار | کدخدا,25,0,0.0,19,10,0.6552,form A is also in Iranian use,no,0.1129,0.7995,5,0,1,0,1,0,10,0,6,0,2,0
+geo.cldr.KE,Kenya,V-NE,cldr,کینیا,کنیا,13,11,0.4583,0,1,0.0,divided in Afghan-audience news,no,0.6424,0.95,2,8,1,0,0,0,0,3,0,0,10,0
+government_a.retiree_pensioner,"retiree, pensioner",V-TERM,approved,متقاعد | متقاعدین | متقاعدان,بازنشسته | بازنشستگان,9,15,0.625,4,128,0.0303,form B is the majority in Afghan-audience news,no,0.7884,0.068,0,2,0,2,0,1,4,5,1,0,4,5
+identity_and.electronic_national_identity_card,electronic national identity card,V-INST,approved,تذکرهٔ الکترونیکی | تذکره الکترونیکی | تذکرهٔ برقی,کارت هوشمند ملی | کارت ملی هوشمند,24,0,0.0,0,0,,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.1173,1.0,0,0,0,0,0,0,0,0,24,0,0,0
+state_instit.ministry_of_transport,Ministry of Transport,V-NE,approved,وزارت ترانسپورت | وزارت ترانسپورت و هوانوردی,وزارت راه و شهرسازی,24,0,0.0,0,15,0.0,kept apart on both sides,no,0.1173,0.181,1,0,6,0,8,0,5,0,1,0,3,0
+technology.website,website,V-TERM,approved,ویب‌سایت | وب‌سایت | وبسایت | سایت,وبگاه | تارنما | وب‌سایت,24,0,0.0,94,8,0.9216,form A is also in Iranian use,no,0.1173,0.9604,3,0,0,0,1,0,1,0,2,0,17,0
+geo.cldr.IE,Ireland,V-NE,cldr,آیرلند,ایرلند,4,19,0.8261,0,7,0.0,form B is the majority in Afghan-audience news,no,0.9383,0.3482,0,2,0,5,0,2,0,0,0,4,4,6
+immigration_.consular,consular,V-LEX,approved,قونسلی | قنسلی,کنسولی,10,13,0.5652,0,4,0.0,form B is the majority in Afghan-audience news,no,0.7418,0.5271,1,4,3,6,3,0,0,0,0,3,3,0
+state_instit.ministry_of_information_and_culture,Ministry of Information and Culture,V-NE,approved,وزارت اطلاعات و فرهنگ,وزارت فرهنگ و ارشاد اسلامی | وزارت ارشاد,23,0,0.0,0,12,0.0,kept apart on both sides,no,0.1221,0.2209,10,0,6,0,3,0,4,0,0,0,0,0
+technology.cement,cement,V-TERM,approved,سمنت,سیمان,23,0,0.0,0,17,0.0,kept apart on both sides,no,0.1221,0.1616,11,0,9,0,1,0,1,0,1,0,0,0
+everyday.sack_of_flour_etc,"sack (of flour, etc.)",V-LEX,approved,بوجی,گونی | کیسه,22,1,0.0435,0,18,0.0,kept apart on both sides,no,0.1902,0.1533,14,0,0,0,4,0,3,0,1,1,0,0
+work.farm,farm,V-LEX,approved,فارم | فارم‌ها,مزرعه | مزارع,13,10,0.4348,0,40,0.0,divided in Afghan-audience news,no,0.6246,0.0722,0,0,2,1,9,3,1,1,1,2,0,3
+health.pharmacy,pharmacy,V-LEX,approved,دواخانه,داروخانه,21,1,0.0455,0,10,0.0,kept apart on both sides,no,0.1981,0.2589,0,1,0,0,15,0,4,0,2,0,0,0
+health.nurse,nurse,V-LEX,approved,نرس,پرستار,18,4,0.1818,0,5,0.0,divided in Afghan-audience news,no,0.3691,0.4507,0,0,0,0,8,0,3,4,0,0,7,0
+law_and_just.release_on_guarantee_bail,"release on guarantee, bail",V-TERM,approved,ضمانت | به قید ضمانت,وثیقه | قرار وثیقه | کفالت,22,0,0.0,10,2,0.8333,form A is also in Iranian use,no,0.1273,0.9695,3,0,1,0,0,0,10,0,4,0,4,0
+state_instit.ministry_of_mines_and_petroleum,Ministry of Mines and Petroleum,V-NE,approved,وزارت معادن و پترولیم,وزارت نفت | وزارت صنعت، معدن و تجارت,19,3,0.1364,0,57,0.0,divided in Afghan-audience news,no,0.3159,0.0512,7,0,5,1,0,0,5,0,2,0,0,2
+health.medicines_plural,medicines (plural),V-TERM,approved,ادویه‌جات,داروها,0,22,1.0,0,19,0.0,form B is the majority in Afghan-audience news,no,1.0,0.1459,0,10,0,0,0,2,0,0,0,10,0,0
+month.solar.02,Solar Hijri month 2,V-CAL,cldr,ثور,اردیبهشت,21,0,0.0,0,71,0.0,kept apart on both sides (the twelve Solar Hijri month names pooled),yes,0.1329,0.0413,0,0,0,0,0,0,0,0,0,0,0,0
+edu.faculty,faculty (university unit),V-LEX,approved,پوهنځی | پوهنحی | فاکولته,دانشکده,8,13,0.619,0,59,0.0,form B is the majority in Afghan-audience news,no,0.7943,0.0495,0,1,0,0,7,0,0,6,0,6,1,0
+edu.entrance_exam,university entrance exam,V-TERM,approved,کانکور,کنکور,21,0,0.0,0,15,0.0,kept apart on both sides,no,0.1329,0.181,4,0,0,0,2,0,0,0,15,0,0,0
+every.potato,potato,V-LEX,approved,کچالو,سیب‌زمینی,21,0,0.0,0,45,0.0,kept apart on both sides,no,0.1329,0.0644,14,0,4,0,0,0,2,0,1,0,0,0
+every.yes,yes,V-LEX,approved,بلی,بله,12,9,0.4286,0,19,0.0,divided in Afghan-audience news,no,0.6281,0.1459,1,0,0,0,0,2,1,2,0,4,10,1
+government_a.regulation_instrument_below_a_law,regulation (instrument below a law),V-TERM,approved,مقرره | مقرره‌ها,آیین‌نامه | آئین‌نامه,9,12,0.5714,0,30,0.0,form B is the majority in Afghan-audience news,no,0.755,0.095,0,0,1,0,3,0,5,0,0,12,0,0
+state_instit.administrative_office_of_the_president_l,Administrative Office of the President (later of the de facto authorities),V-NE,approved,ریاست عمومی اداره امور | اداره امور,نهاد ریاست‌جمهوری,20,1,0.0476,6,1,0.8571,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.2067,0.9927,7,1,5,0,1,0,5,0,2,0,0,0
+education.tuition_fee,tuition fee,V-TERM,approved,فیس,شهریه,20,1,0.0476,0,0,,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.2067,1.0,0,1,0,0,6,0,0,0,14,0,0,0
+general_form.tourism,tourism,V-LEX,approved,توریزم,توریسم | گردشگری,1,20,0.9524,0,189,0.0,form B is the majority in Afghan-audience news,no,0.9976,0.0157,0,1,1,3,0,0,0,9,0,3,0,4
+tech.email_formal,email (Academy coinage),V-LEX,approved,ایمیل,رایانامه,20,0,0.0,8,0,1.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.1391,1.0,2,0,0,0,1,0,5,0,2,0,10,0
+health.doctor_s_consultation_fee,doctor's consultation fee,V-LEX,approved,فیس,ویزیت | حق ویزیت,20,0,0.0,0,3,0.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.1391,0.6316,0,0,0,0,6,0,0,0,14,0,0,0
+technology.megawatt,megawatt,V-TERM,approved,میگاوات | میگاواټ,مگاوات,20,0,0.0,0,33,0.0,kept apart on both sides,no,0.1391,0.0868,6,0,7,0,0,0,4,0,1,0,2,0
+month.solar.12,Solar Hijri month 12,V-CAL,cldr,حوت,اسفند,19,0,0.0,0,123,0.0,kept apart on both sides (the twelve Solar Hijri month names pooled),yes,0.1459,0.0241,0,0,0,0,0,0,0,0,0,0,0,0
+law_and_just.detention_center,detention center,V-TERM,approved,توقیف‌خانه | توقیف خانه | توقیفگاه | نظارت‌خانه,بازداشتگاه,3,16,0.8421,0,13,0.0,form B is the majority in Afghan-audience news,no,0.9555,0.2058,0,6,1,1,0,1,0,3,2,4,0,1
+law_and_just.title_deed,title deed,V-TERM,approved,قباله | قبالهٔ شرعی,سند مالکیت,19,0,0.0,0,1,0.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.1459,0.95,1,0,0,0,0,0,16,0,2,0,0,0
+immigration_.consulate,consulate,V-LEX,approved,قونسلگری | قنسلگری | جنرال قنسلگری,کنسولگری | سرکنسولگری,10,9,0.4737,0,8,0.0,divided in Afghan-audience news,no,0.6799,0.3123,4,5,0,4,6,0,0,0,0,0,0,0
+military_and.special_forces,special forces,V-TERM,approved,قطعات خاص | قطعهٔ خاص | نیروهای خاص,یگان ویژه,19,0,0.0,0,0,,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.1459,1.0,0,0,2,0,0,0,15,0,2,0,0,0
+titles_and_l.honorific_placed_before_a_personal_name,honorific placed before a personal name,V-REG,approved,محترم | محترمه,جناب آقای | سرکار خانم,19,0,0.0,24,3,0.8889,form A is also in Iranian use,no,0.1459,0.969,1,0,0,0,1,0,15,0,1,0,1,0
+state_instit.ministry_of_urban_development_and_land,Ministry of Urban Development and Land,V-NE,approved,وزارت شهرسازی و اراضی | وزارت شهر سازی و اراضی | وزارت شهرسازی و مسکن,وزارت راه و شهرسازی | وزیر راه و شهرسازی,19,0,0.0,0,29,0.0,kept apart on both sides,no,0.1459,0.0981,1,0,1,0,0,0,17,0,0,0,0,0
+health.hygiene_sanitation,"hygiene, sanitation",V-TERM,approved,حفظ‌الصحه,بهداشت محیط | بهداشت فردی,19,0,0.0,0,1,0.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.1459,0.95,7,0,7,0,2,0,0,0,1,0,2,0
+everyday.cleaning,cleaning,V-LEX,approved,پاک‌کاری | تنظیف,نظافت | تمیزکاری,14,5,0.2632,0,37,0.0,divided in Afghan-audience news,no,0.4758,0.0778,5,1,0,0,1,4,4,0,4,0,0,0
+everyday.dried_fruit_and_nuts,dried fruit and nuts,V-LEX,approved,میوه خشک | میوه‌های خشک,خشکبار,19,0,0.0,1,0,1.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.1459,1.0,1,0,7,0,1,0,1,0,9,0,0,0
+geo.cldr.SE,Sweden,V-NE,cldr,سویدن,سوئد,18,0,0.0,0,13,0.0,kept apart on both sides,no,0.1533,0.2058,3,0,7,0,0,0,2,0,1,0,5,0
+admin.district_governor,district governor,V-TERM,approved,ولسوال,فرماندار,18,0,0.0,0,53,0.0,kept apart on both sides,no,0.1533,0.055,7,0,0,0,2,0,8,0,1,0,0,0
+every.captain,"captain (team, ship)",V-LEX,approved,کپتان,کاپیتان,8,10,0.5556,0,14,0.0,form B is the majority in Afghan-audience news,no,0.756,0.1926,0,7,3,2,0,1,0,0,0,0,5,0
+transport.petrol,gasoline,V-LEX,approved,پطرول | پترول,بنزین,17,1,0.0556,0,54,0.0,divided in Afghan-audience news,no,0.2377,0.054,2,0,0,0,1,0,0,0,14,1,0,0
+military_and.provincial_police_headquarters,provincial police headquarters,V-TERM,approved,قوماندانی امنیه | قومندانی امنیه,فرماندهی انتظامی,18,0,0.0,0,15,0.0,kept apart on both sides,no,0.1533,0.181,1,0,2,0,10,0,0,0,5,0,0,0
+titles_and_l.members_of_the_public_attending_an_offic,members of the public attending an office,V-REG,approved,مراجعین,ارباب‌رجوع | ارباب رجوع | مراجعان,3,15,0.8333,1,16,0.0588,form B is the majority in Afghan-audience news,no,0.953,0.2501,0,1,1,0,0,2,0,1,2,11,0,0
+health.kidney,kidney,V-TERM,approved,گرده,کلیه,9,9,0.5,0,42,0.0,divided in Afghan-audience news,no,0.7088,0.0688,3,0,1,0,0,0,0,2,5,7,0,0
+education.technical_and_vocational_education,technical and vocational education,V-TERM,approved,تعلیمات تخنیکی و مسلکی | تخنیکی و مسلکی,فنی و حرفه‌ای,7,11,0.6111,0,8,0.0,form B is the majority in Afghan-audience news,no,0.801,0.3123,1,5,2,0,1,1,0,2,3,2,0,1
+education.academy,academy,V-TERM,approved,اکادمی,آکادمی | فرهنگستان,18,0,0.0,5,27,0.1562,form A is also in Iranian use,no,0.1533,0.3008,8,0,2,0,1,0,0,0,5,0,2,0
+lang.cldr.it,Italian,V-NE,cldr,ایتالوی,ایتالیایی,0,17,1.0,0,23,0.0,form B is the majority in Afghan-audience news,no,1.0,0.1221,0,4,0,2,0,8,0,0,0,3,0,0
+geo.cldr.LK,Sri Lanka,V-NE,cldr,سریلانکا,سری‌لانکا,17,0,0.0,1,0,1.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.1616,1.0,2,0,10,0,1,0,0,0,0,0,4,0
+health.tablet,tablet (pill),V-LEX,approved,تابلیت,قرص,7,10,0.5882,0,9,0.0,form B is the majority in Afghan-audience news,no,0.7881,0.2831,2,2,0,1,2,0,3,5,0,2,0,0
+every.orange,orange (fruit),V-LEX,approved,مالته,پرتقال,17,0,0.0,0,5,0.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.1616,0.4507,0,0,0,0,17,0,0,0,0,0,0,0
+identity_and.attestation_legalization_of_documents,attestation (legalization) of documents,V-TERM,approved,تصدیق اسناد | تصدیق | تصدیق‌نامه,تأیید مدارک | تأیید اسناد | گواهی,7,10,0.5882,1,53,0.0185,form B is the majority in Afghan-audience news,no,0.7881,0.0849,0,3,0,0,0,0,0,3,7,4,0,0
+finance_and_.auction,auction,V-TERM,approved,لیلام,مزایده | حراج,5,12,0.7059,0,16,0.0,form B is the majority in Afghan-audience news,no,0.8762,0.1707,5,1,0,0,0,0,0,4,0,1,0,6
+time_measure.two_hundred,two hundred,V-LEX,approved,دوصد,دویست,17,0,0.0,0,1,0.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.1616,0.95,12,0,0,0,4,0,0,0,1,0,0,0
+transport.ticket,ticket,V-LEX,approved,تکت,بلیت | بلیط,13,3,0.1875,0,58,0.0,divided in Afghan-audience news,no,0.4166,0.0503,0,2,5,0,1,0,4,1,2,0,1,0
+every.afternoon,afternoon,V-LEX,approved,بعد از چاشت | بعدازچاشت,بعدازظهر | بعد از ظهر,1,15,0.9375,0,46,0.0,form B is the majority in Afghan-audience news,no,0.9968,0.063,0,2,0,2,0,2,0,1,0,4,1,4
+law_and_just.court_of_appeal_2004_to_2021_name,court of appeal (2004 to 2021 name),V-TERM,approved,محکمهٔ استیناف | محکمه استیناف,دادگاه تجدیدنظر,16,0,0.0,0,11,0.0,kept apart on both sides,no,0.1707,0.2384,0,0,0,0,0,0,8,0,0,0,8,0
+state_instit.international_court_of_justice,International Court of Justice,V-NE,approved,محکمهٔ بین‌المللی عدالت | دادگاه بین‌المللی عدالت,دیوان بین‌المللی دادگستری,8,8,0.5,0,2,0.0,divided in Afghan-audience news,no,0.7214,0.7764,0,3,4,0,0,0,0,5,0,0,4,0
+health.obstetrics_and_gynecology,obstetrics and gynecology,V-TERM,approved,نسایی و ولادی | نسایی ولادی | نسایی,زنان و زایمان,16,0,0.0,0,2,0.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.1707,0.7764,0,0,0,0,8,0,4,0,4,0,0,0
+month.solar.04,Solar Hijri month 4,V-CAL,cldr,سرطان,تیر,15,0,0.0,0,65,0.0,kept apart on both sides (the twelve Solar Hijri month names pooled),yes,0.181,0.045,0,0,0,0,0,0,0,0,0,0,0,0
+health.ambulance,ambulance,V-LEX,approved,امبولانس,آمبولانس,10,5,0.3333,0,5,0.0,divided in Afghan-audience news,no,0.5774,0.4507,2,1,1,0,3,0,0,3,0,0,4,1
+law_and_just.appeal_the_remedy,appeal (the remedy),V-TERM,approved,استیناف‌خواهی | استیناف خواهی | استیناف‌طلبی,تجدیدنظرخواهی | تجدیدنظر,0,15,1.0,0,4,0.0,form B is the majority in Afghan-audience news,no,1.0,0.5271,0,5,0,0,0,0,0,3,0,2,0,5
+law_and_just.smuggler,smuggler,V-LEX,approved,قاچاقبر | قاچاقبران,قاچاقچی | قاچاقچیان,9,6,0.4,0,11,0.0,divided in Afghan-audience news,no,0.6404,0.2384,0,2,0,2,2,0,4,0,0,0,3,2
+military_and.police_general,police general,V-TERM,approved,پاسوال | ستر پاسوال | سترپاسوال | لوی پاسوال,سرتیپ | سردار,0,15,1.0,0,154,0.0,form B is the majority in Afghan-audience news,no,1.0,0.0193,0,3,0,4,0,2,0,5,0,1,0,0
+health.infectious_adjective,infectious (adjective),V-TERM,approved,انتانی,عفونی,2,13,0.8667,0,5,0.0,form B is the majority in Afghan-audience news,no,0.9758,0.4507,0,2,0,0,1,1,0,2,0,1,1,7
+health.emergency,urgent; emergency,V-TERM,approved,بخش عاجل | خدمات عاجل,اورژانس,12,2,0.1429,0,38,0.0,divided in Afghan-audience news,no,0.3854,0.0758,0,0,0,1,7,0,2,1,2,0,1,0
+transport.truck,truck,V-LEX,approved,لاری,کامیون,9,5,0.3571,0,54,0.0,divided in Afghan-audience news,no,0.6096,0.054,0,0,0,0,1,0,0,4,2,1,6,0
+state_instit.grand_assembly_afghan_institution,grand assembly (Afghan institution),V-INST,approved,لویه جرگه | لویه‌جرگه,,14,0,0.0,0,0,,no countable pair,no,0.1926,1.0,10,0,0,0,2,0,2,0,0,0,0,0
+law_and_just.lawyer_defence_counsel,"lawyer, defence counsel",V-TERM,approved,وکیل مدافع | وکلای مدافع,وکیل دادگستری | وکیل پایه یک دادگستری,14,0,0.0,9,21,0.3,form A is also in Iranian use,no,0.1926,0.4651,4,0,1,0,1,0,3,0,1,0,4,0
+education.dentistry_field_of_study,dentistry (field of study),V-TERM,approved,ستوماتولوژی,دندان‌پزشکی,0,14,1.0,0,2,0.0,form B is the majority in Afghan-audience news,no,1.0,0.7764,0,4,0,0,0,0,0,10,0,0,0,0
+edu.bachelor,bachelor's degree,V-TERM,approved,لیسانس,مدرک کارشناسی | دوره کارشناسی,9,4,0.3077,2,9,0.1818,divided in Afghan-audience news,no,0.5726,0.4701,5,1,1,0,0,0,1,0,2,2,0,1
+admin.implementation,implementation,V-TERM,approved,تطبیق قانون | تطبیق پروژه,,13,0,0.0,0,0,,no countable pair,no,0.2058,1.0,4,0,6,0,3,0,0,0,0,0,0,0
+military_and.brigade,brigade,V-TERM,approved,لوا | لوای,,13,0,0.0,0,0,,no countable pair,no,0.2058,1.0,1,0,0,0,0,0,10,0,0,0,2,0
+health.nursing,nursing,V-TERM,approved,نرسنگ,پرستاری,5,8,0.6154,0,18,0.0,form B is the majority in Afghan-audience news,no,0.8343,0.1533,0,1,1,0,4,1,0,3,0,3,0,0
+education.education_field_of_study,education (field of study),V-TERM,approved,تعلیم و تربیه,علوم تربیتی,13,0,0.0,0,0,,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.2058,1.0,2,0,0,0,1,0,7,0,3,0,0,0
+work.industrialist,industrialist,V-LEX,approved,صنعت‌کار | صنعت‌کاران | صنعتکاران,صنعتگر | صنعتگران,13,0,0.0,0,7,0.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.2058,0.3482,4,0,7,0,1,0,1,0,0,0,0,0
+lang.cldr.ja,Japanese,V-NE,cldr,جاپانی,ژاپنی,12,0,0.0,0,11,0.0,kept apart on both sides,no,0.2209,0.2384,0,0,1,0,1,0,6,0,2,0,2,0
+geo.cldr.PA,Panama,V-NE,cldr,پانامه,پاناما,5,7,0.5833,0,12,0.0,form B is the majority in Afghan-audience news,no,0.819,0.2209,0,1,1,2,0,0,0,2,0,2,4,0
+month.solar.01,Solar Hijri month 1,V-CAL,cldr,حمل,فروردین,12,0,0.0,0,33,0.0,kept apart on both sides (the twelve Solar Hijri month names pooled),yes,0.2209,0.0868,0,0,0,0,0,0,0,0,0,0,0,0
+edu.masters,master's degree,V-TERM,approved,ماستری,کارشناسی ارشد | فوق لیسانس,11,1,0.0833,0,15,0.0,divided in Afghan-audience news,no,0.3387,0.181,7,1,0,0,1,0,2,0,1,0,0,0
+law.supreme_court,Supreme Court (of Afghanistan / of Iran),V-NE,approved,ستره محکمه,دیوان عالی کشور | دیوان عالی,7,5,0.4167,0,52,0.0,divided in Afghan-audience news,no,0.6848,0.056,1,1,4,0,1,2,1,1,0,0,0,1
+military_and.border_police,border police,V-TERM,approved,پولیس سرحدی | قوای سرحدی | نیروهای سرحدی,مرزبانی | هنگ مرزی,11,1,0.0833,0,2,0.0,divided in Afghan-audience news,no,0.3387,0.7764,0,1,3,0,4,0,3,0,0,0,1,0
+state_instit.ministry_of_education,Ministry of Education,V-NE,approved,وزارت معارف,وزارت آموزش و پرورش,12,0,0.0,0,14,0.0,kept apart on both sides,no,0.2209,0.1926,3,0,0,0,2,0,0,0,7,0,0,0
+health.midwifery,midwifery,V-TERM,approved,قابلگی | قابله‌گی,مامایی,11,1,0.0833,0,3,0.0,divided in Afghan-audience news,no,0.3387,0.6316,6,1,0,0,4,0,1,0,0,0,0,0
+education.assistant_professor_and_lecturer_ranks,assistant professor and lecturer ranks,V-INST,approved,پوهنمل | پوهنیار | پوهیالی,استادیار | مربی,0,12,1.0,0,41,0.0,form B is the majority in Afghan-audience news,no,1.0,0.0705,0,9,0,1,0,0,0,0,0,0,0,2
+everyday.shopkeeper,shopkeeper,V-LEX,approved,دکاندار | دکانداران,مغازه‌دار | مغازه‌داران,11,1,0.0833,0,1,0.0,divided in Afghan-audience news,no,0.3387,0.95,8,1,0,0,2,0,0,0,1,0,0,0
+time_measure.one_hundred_thousand_lakh,one hundred thousand (lakh),V-LEX,approved,لک,صد هزار,7,5,0.4167,0,0,,divided in Afghan-audience news,no,0.6848,1.0,5,3,0,0,1,0,1,1,0,0,0,1
+transport.bus,bus,V-LEX,approved,ملی بس | بس شهری | بس‌های شهری,اتوبوس,8,3,0.2727,0,184,0.0,divided in Afghan-audience news,no,0.5644,0.0161,1,0,5,0,0,0,1,3,0,0,1,0
+transport.restaurant,restaurant,V-LEX,approved,رستورانت,رستوران,10,1,0.0909,0,16,0.0,divided in Afghan-audience news,no,0.3644,0.1707,2,0,1,0,3,0,1,0,3,0,0,1
+military_and.squad,squad,V-TERM,approved,دلگی,جوخه,1,10,0.9091,0,1,0.0,form B is the majority in Afghan-audience news,no,0.9953,0.95,0,0,0,0,0,1,0,8,1,0,0,1
+finance_and_.public_procurement,public procurement,V-TERM,approved,تدارکات,مناقصات | خرید دولتی,11,0,0.0,14,0,1.0,form A is also in Iranian use,no,0.2384,1.0,1,0,1,0,0,0,1,0,0,0,8,0
+everyday.courtyard_walled_house_compound,courtyard; walled house compound,V-LEX,approved,حویلی | حولی,حیاط,9,2,0.1818,0,18,0.0,divided in Afghan-audience news,no,0.4701,0.1533,4,1,0,0,1,0,2,1,1,0,1,0
+everyday.grandmother,grandmother,V-LEX,approved,مادرکلان,مادربزرگ,6,5,0.4545,0,4,0.0,divided in Afghan-audience news,no,0.7288,0.5271,0,0,0,0,0,0,1,2,4,3,1,0
+month.solar.03,Solar Hijri month 3,V-CAL,cldr,جوزا,خرداد,10,0,0.0,0,67,0.0,kept apart on both sides (the twelve Solar Hijri month names pooled),yes,0.2589,0.0437,0,0,0,0,0,0,0,0,0,0,0,0
+edu.phd,doctorate,V-TERM,approved,دوکتورا | دکتورا,دکترا | دکتری,3,7,0.7,0,15,0.0,form B is the majority in Afghan-audience news,no,0.9127,0.181,2,2,0,0,0,0,0,2,0,3,1,0
+edu.semester,semester,V-LEX,approved,سمستر,ترم | نیمسال | نیم‌سال,8,2,0.2,0,25,0.0,divided in Afghan-audience news,no,0.5069,0.1129,4,1,0,0,2,0,0,0,1,0,1,1
+government_a.secretariat,secretariat,V-TERM,approved,دارالانشاء | دارالانشا | سکرتریت,دبیرخانه,1,9,0.9,0,24,0.0,form B is the majority in Afghan-audience news,no,0.9949,0.1173,0,9,0,0,0,0,0,0,0,0,1,0
+law_and_just.chief_justice,chief justice,V-TERM,approved,قاضی‌القضات | قاضی القضات | رئیس ستره محکمه,رئیس دیوان عالی کشور,10,0,0.0,0,0,,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.2589,1.0,6,0,0,0,0,0,0,0,0,0,4,0
+law_and_just.victim_of_a_crime,victim of a crime,V-TERM,approved,مجنی‌علیه | مجنی علیه | متضرر,بزه‌دیده,10,0,0.0,1,0,1.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.2589,1.0,1,0,1,0,5,0,3,0,0,0,0,0
+identity_and.to_fill_in_a_form,to fill in a form,V-LEX,approved,خانه‌پری | خانه پری,تکمیل فرم | پر کردن,8,2,0.2,0,6,0.0,divided in Afghan-audience news,no,0.5069,0.393,0,0,0,0,0,0,0,0,8,1,0,1
+immigration_.charg_d_affaires,chargé d'affaires,V-LEX,approved,شارژدافیر | شارژ دافیر,کاردار,3,7,0.7,0,16,0.0,form B is the majority in Afghan-audience news,no,0.9127,0.1707,0,6,0,0,3,0,0,0,0,1,0,0
+transport.tire,tire,V-LEX,approved,تایر,لاستیک,9,1,0.1,3,25,0.1071,divided in Afghan-audience news,no,0.3942,0.2542,1,0,0,0,3,0,0,0,1,1,4,0
+transport.taxi,taxi,V-LEX,approved,تکسی | تکسی‌ها,تاکسی | تاکسی‌ها,6,4,0.4,0,29,0.0,divided in Afghan-audience news,no,0.6965,0.0981,0,1,0,0,0,1,1,2,5,0,0,0
+everyday.gas_cylinder,gas cylinder,V-LEX,approved,بالون گاز | بالون,کپسول گاز | سیلندر گاز,8,2,0.2,0,2,0.0,divided in Afghan-audience news,no,0.5069,0.7764,0,0,0,0,0,0,6,2,2,0,0,0
+everyday.shopping_arcade,shopping arcade,V-LEX,approved,مارکیت,پاساژ,10,0,0.0,0,10,0.0,kept apart on both sides,no,0.2589,0.2589,6,0,0,0,2,0,0,0,1,0,1,0
+everyday.turkey_bird,turkey (bird),V-LEX,approved,فیل‌مرغ,بوقلمون,10,0,0.0,0,1,0.0,kept apart in Afghan-audience news; too few uses in Iranian-audience news,no,0.2589,0.95,0,0,0,0,0,0,0,0,0,0,10,0
+geo.cldr.CR,Costa Rica,V-NE,cldr,کاستریکا,کاستاریکا,0,9,1.0,0,3,0.0,too few uses in Afghan-audience news,no,1.0,0.6316,0,2,0,0,0,0,0,2,0,0,0,5
+military_and.fire_service,fire service,V-TERM,approved,اطفائیه,آتش‌نشانی,3,6,0.6667,0,43,0.0,too few uses in Afghan-audience news,no,0.9023,0.0673,0,1,0,0,0,0,2,4,0,1,1,0
+titles_and_l.as_follows,as follows,V-REG,approved,قرار ذیل | ذیل,به شرح زیر | به شرح ذیل,7,2,0.2222,16,10,0.6154,too few uses in Afghan-audience news,no,0.5496,0.7743,4,0,0,0,0,0,3,1,0,1,0,0
+state_instit.civil_aviation_authority,civil aviation authority,V-NE,approved,اداره هوانوردی ملکی | هوانوردی ملکی,سازمان هواپیمایی کشوری,9,0,0.0,0,9,0.0,too few uses in Afghan-audience news,no,0.2831,0.2831,4,0,0,0,0,0,1,0,3,0,1,0
+state_instit.presidential_palace_seat_of_government_i,presidential palace (seat of government in Kabul),V-INST,approved,ارگ | ارگ ریاست جمهوری,,9,0,0.0,17,0,1.0,no countable pair,no,0.2831,1.0,4,0,4,0,0,0,0,0,1,0,0,0
+state_instit.disaster_management_authority,disaster management authority,V-NE,approved,اداره ملی آمادگی مبارزه با حوادث,سازمان مدیریت بحران کشور,9,0,0.0,0,3,0.0,too few uses in Afghan-audience news,no,0.2831,0.6316,5,0,0,0,4,0,0,0,0,0,0,0
+health.laboratory,laboratory,V-TERM,approved,لابراتوار,آزمایشگاه,7,2,0.2222,0,30,0.0,too few uses in Afghan-audience news,no,0.5496,0.095,0,0,4,1,0,0,2,1,1,0,0,0
+education.physics,physics,V-TERM,approved,فزیک,فیزیک,0,9,1.0,0,34,0.0,too few uses in Afghan-audience news,no,1.0,0.0843,0,4,0,0,0,0,0,4,0,1,0,0
+education.islamic_law_and_theology_faculty,Islamic law and theology faculty,V-INST,approved,شرعیات,الهیات,8,1,0.1111,0,1,0.0,too few uses in Afghan-audience news,no,0.4291,0.95,1,1,2,0,0,0,3,0,2,0,0,0
+technology.electrical_substation,electrical substation,V-TERM,approved,سب‌استیشن | سب‌ستیشن,پست برق,8,1,0.1111,0,1,0.0,too few uses in Afghan-audience news,no,0.4291,0.95,0,0,3,0,0,1,2,0,0,0,3,0
+general_form.compatriot,compatriot,V-LEX,approved,هموطن | هموطنان | وطندار | وطنداران,هم‌میهن | هم‌میهنان,7,2,0.2222,16,0,1.0,too few uses in Afghan-audience news,no,0.5496,1.0,2,0,0,0,0,0,2,2,1,0,2,0
+transport.diesel,diesel,V-LEX,approved,دیزل,گازوئیل | گازوییل,7,2,0.2222,5,33,0.1316,too few uses in Afghan-audience news,no,0.5496,0.257,3,0,3,0,0,0,0,2,0,0,1,0
+time_measure.five_hundred,five hundred,V-LEX,approved,پنج‌صد,پانصد,9,0,0.0,0,1,0.0,too few uses in Afghan-audience news,no,0.2831,0.95,8,0,0,0,0,0,1,0,0,0,0,0
+geo.cldr.SN,Senegal,V-NE,cldr,سینیگال,سنگال,0,8,1.0,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,8,0,0,0,0,0,0,0,0
+edu.dormitory,dormitory,V-LEX,approved,لیلیه,خوابگاه,3,5,0.625,0,186,0.0,too few uses in Afghan-audience news,no,0.8889,0.016,0,0,0,0,1,0,0,3,0,2,2,0
+tech.handset,phone handset,V-LEX,approved,,گوشی | گوشی هوشمند,0,8,1.0,0,32,0.0,no countable pair,no,1.0,0.0894,0,0,0,0,0,0,0,8,0,0,0,0
+government_a.numbered_clause_of_an_article,numbered clause of an article,V-TERM,approved,فقره,بند | تبصره,6,2,0.25,20,12,0.625,too few uses in Afghan-audience news,no,0.5997,0.7674,3,0,0,0,3,0,0,1,0,0,0,1
+law_and_just.life_imprisonment,life imprisonment,V-TERM,approved,حبس دوام | حبس دوام درجهٔ یک,حبس ابد,0,8,1.0,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,1,0,5,0,0,0,2
+titles_and_l.style_of_the_leader_of_the_de_facto_auth,style of the leader of the de facto authorities,V-INST,approved,امیرالمؤمنین | عالیقدر امیرالمؤمنین,رهبر معظم انقلاب | مقام معظم رهبری,8,0,0.0,13,31,0.2955,too few uses in Afghan-audience news,no,0.3123,0.4282,2,0,0,0,1,0,5,0,0,0,0,0
+health.pneumonia,pneumonia,V-TERM,approved,سینه‌بغل,ذات‌الریه | سینه‌پهلو,8,0,0.0,0,3,0.0,too few uses in Afghan-audience news,no,0.3123,0.6316,0,0,0,0,8,0,0,0,0,0,0,0
+technology.dam,dam,V-TERM,approved,بند | بند برق | بند آبگردان,سد,2,6,0.75,0,39,0.0,too few uses in Afghan-audience news,no,0.9536,0.0739,0,2,0,1,1,1,0,2,0,0,1,0
+geo.cldr.GH,Ghana,V-NE,cldr,گانا,غنا,0,7,1.0,0,5,0.0,too few uses in Afghan-audience news,no,1.0,0.4507,0,0,0,3,0,0,0,1,0,3,0,0
+geo.cldr.SL,Sierra Leone,V-NE,cldr,سیرالیون,سیرالئون,0,7,1.0,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,1,0,2,0,0,0,3,0,1,0,0
+month.solar.11,Solar Hijri month 11,V-CAL,cldr,دلو,بهمن,7,0,0.0,0,76,0.0,kept apart on both sides (the twelve Solar Hijri month names pooled),yes,0.3482,0.0387,0,0,0,0,0,0,0,0,0,0,0,0
+edu.grade,grade (class year),V-LEX,approved,صنف درسی | هم‌صنفی | همصنفی,,7,0,0.0,1,0,1.0,no countable pair,no,0.3482,1.0,4,0,0,0,2,0,0,0,1,0,0,0
+kin.paternal_uncle,uncle (paternal: کاکا / عمو; maternal: ماما / دایی),V-LEX,approved,کاکا,عمو | دایی,4,3,0.4286,0,4,0.0,too few uses in Afghan-audience news,no,0.7747,0.5271,0,0,0,0,0,0,2,3,1,0,1,0
+government_a.retirement_pension,"retirement, pension",V-TERM,approved,تقاعد | حقوق تقاعد | تقاعدی,بازنشستگی | مستمری,2,5,0.7143,0,35,0.0,too few uses in Afghan-audience news,no,0.9466,0.082,0,0,0,1,2,1,0,1,0,0,0,2
+government_a.laying_the_foundation_stone,laying the foundation stone,V-REG,approved,سنگ تهداب | تهداب‌گذاری | تهداب,کلنگ‌زنی | کلنگ احداث | سنگ بنا,7,0,0.0,0,3,0.0,too few uses in Afghan-audience news,no,0.3482,0.6316,0,0,1,0,1,0,2,0,3,0,0,0
+law_and_just.court_registered_deed,court-registered deed,V-TERM,approved,وثیقه | وثایق | وثیقهٔ شرعی,سند رسمی,1,6,0.8571,0,6,0.0,too few uses in Afghan-audience news,no,0.9927,0.393,0,0,0,1,0,0,1,5,0,0,0,0
+finance_and_.banknote,banknote,V-LEX,approved,بانکنوت | بانک‌نوت,اسکناس,7,0,0.0,0,1,0.0,too few uses in Afghan-audience news,no,0.3482,0.95,0,0,0,0,2,0,0,0,5,0,0,0
+state_instit.ministry_of_energy_and_water,Ministry of Energy and Water,V-NE,approved,وزارت انرژی و آب | وزارت آب و انرژی,وزارت نیرو,3,4,0.5714,0,7,0.0,too few uses in Afghan-audience news,no,0.8712,0.3482,0,1,1,1,2,2,0,0,0,0,0,0
+technology.information_technology,information technology,V-TERM,approved,تکنالوژی معلوماتی,فناوری اطلاعات,4,3,0.4286,0,21,0.0,too few uses in Afghan-audience news,no,0.7747,0.1329,0,0,1,0,2,0,0,0,1,3,0,0
+everyday.sewing_machine,sewing machine,V-LEX,approved,ماشین خیاطی | ماشین‌های خیاطی,چرخ خیاطی,3,4,0.5714,0,0,,too few uses in Afghan-audience news,no,0.8712,1.0,1,4,0,0,0,0,1,0,1,0,0,0
+everyday.cup_tea_bowl,"cup, tea bowl",V-LEX,approved,پیاله,فنجان | استکان,4,3,0.4286,0,5,0.0,too few uses in Afghan-audience news,no,0.7747,0.4507,3,3,0,0,0,0,0,0,1,0,0,0
+everyday.grandchild,grandchild,V-LEX,approved,نواسه | نواسه‌ها,نوه | نوه‌ها,6,1,0.1429,0,12,0.0,too few uses in Afghan-audience news,no,0.5207,0.2209,1,0,0,0,1,0,1,0,1,1,2,0
+work.pasture_rangeland,"pasture, rangeland",V-LEX,approved,علفچر | علفچرها,مرتع | مراتع,5,2,0.2857,0,1,0.0,too few uses in Afghan-audience news,no,0.6587,0.95,2,1,0,0,0,0,3,1,0,0,0,0
+time_measure.three_hundred,three hundred,V-LEX,approved,سه‌صد,سیصد,6,1,0.1429,0,1,0.0,too few uses in Afghan-audience news,no,0.5207,0.95,5,0,0,1,1,0,0,0,0,0,0,0
+lang.cldr.es,Spanish,V-NE,cldr,هسپانوی,اسپانیایی,0,6,1.0,0,14,0.0,too few uses in Afghan-audience news,no,1.0,0.1926,0,1,0,0,0,0,0,0,0,0,0,5
+geo.cldr.GY,Guyana,V-NE,cldr,گیانا,گویان,1,5,0.8333,0,4,0.0,too few uses in Afghan-audience news,no,0.9915,0.5271,0,1,0,0,0,1,0,2,0,1,1,0
+geo.cldr.IS,Iceland,V-NE,cldr,آیسلند,ایسلند,1,5,0.8333,0,4,0.0,too few uses in Afghan-audience news,no,0.9915,0.5271,0,1,0,0,0,4,0,0,0,0,1,0
+geo.cldr.NG,Nigeria,V-NE,cldr,نیجریا,نیجریه,2,4,0.6667,0,5,0.0,too few uses in Afghan-audience news,no,0.9372,0.4507,0,0,0,0,1,0,0,4,0,0,1,0
+geo.cldr.UG,Uganda,V-NE,cldr,یوگاندا,اوگاندا,5,1,0.1667,0,1,0.0,too few uses in Afghan-audience news,no,0.5818,0.95,0,0,0,1,0,0,0,0,0,0,5,0
+every.thanks_merci,thanks (French loan),V-REG,approved,تشکر,مرسی,6,0,0.0,30,1,0.9677,too few uses in Afghan-audience news,no,0.393,0.9983,1,0,0,0,0,0,3,0,1,0,1,0
+every.oclock,o'clock,V-LEX,approved,بجه,,6,0,0.0,0,0,,no countable pair,no,0.393,1.0,3,0,1,0,0,0,0,0,2,0,0,0
+law_and_just.forensic_medicine,forensic medicine,V-TERM,approved,طب عدلی,پزشکی قانونی,6,0,0.0,0,19,0.0,too few uses in Afghan-audience news,no,0.393,0.1459,1,0,0,0,3,0,1,0,0,0,1,0
+law_and_just.power_of_attorney,power of attorney,V-TERM,approved,وکالت‌خط | وکالت خط,وکالت‌نامه | وکالتنامه,2,4,0.6667,0,2,0.0,too few uses in Afghan-audience news,no,0.9372,0.7764,0,0,0,0,2,1,0,0,0,3,0,0
+identity_and.driving_licence,driving licence,V-TERM,approved,جواز رانندگی | لایسنس | جواز راننده‌گی | جواز دریوری,گواهینامهٔ رانندگی | گواهی‌نامه رانندگی | گواهینامه,6,0,0.0,11,39,0.22,too few uses in Afghan-audience news,no,0.393,0.3378,0,0,0,0,2,0,4,0,0,0,0,0
+identity_and.birth_certificate,birth certificate,V-TERM,approved,تصدیق‌نامهٔ تولد | کارت تولد | سند تولد,گواهی ولادت | شناسنامه,1,5,0.8333,0,20,0.0,too few uses in Afghan-audience news,no,0.9915,0.1391,0,2,0,0,1,0,0,1,0,2,0,0
+military_and.compulsory_military_service,compulsory military service,V-TERM,approved,مکلفیت عسکری | خدمت عسکری | خدمت زیر بیرق,خدمت وظیفهٔ عمومی | سربازی,0,6,1.0,0,18,0.0,too few uses in Afghan-audience news,no,1.0,0.1533,0,0,0,1,0,0,0,2,0,2,0,1
+finance_and_.taxpayer,taxpayer,V-TERM,approved,مالیه‌دهنده | مالیه دهندگان | مالیه‌دهندگان,مؤدی | مؤدیان | مودی مالیاتی,6,0,0.0,0,7,0.0,too few uses in Afghan-audience news,no,0.393,0.3482,0,0,0,0,0,0,0,0,0,0,6,0
+state_instit.ministry_of_refugees_and_repatriation,Ministry of Refugees and Repatriation,V-NE,approved,وزارت امور مهاجرین و عودت‌کنندگان | وزارت امور مهاجرین و عودت کننده گان,سازمان ملی مهاجرت | اداره کل امور اتباع و مهاجرین خارجی,6,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.393,1.0,0,0,5,0,1,0,0,0,0,0,0,0
+state_instit.directorate_for_supervision_and_pursuit_,directorate for supervision and pursuit of decrees (de facto authorities),V-INST,approved,ریاست عمومی نظارت و تعقیب فرامین و احکام | رئیس عمومی نظارت و تعقیب فرامین و احکام,دادستانی کل کشور | دادستان کل,0,6,1.0,0,13,0.0,too few uses in Afghan-audience news,no,1.0,0.2058,0,3,0,0,0,0,0,2,0,1,0,0
+administrati.neighborhood_representative,neighborhood representative,V-INST,approved,وکیل گذر | وکیل‌گذر,,6,0,0.0,0,0,,no countable pair,no,0.393,1.0,2,0,0,0,0,0,4,0,0,0,0,0
+administrati.governor_s_office,governor's office,V-TERM,approved,مقام ولایت | دفتر مقام ولایت,استانداری,6,0,0.0,1,67,0.0147,too few uses in Afghan-audience news,no,0.393,0.0679,0,0,3,0,2,0,0,0,0,0,1,0
+health.patient_s_attendant_family_carer_in_hosp,patient's attendant (family carer in hospital),V-TERM,approved,پایواز | پایوازان,همراه بیمار | همراهان بیمار,5,1,0.1667,0,0,,too few uses in Afghan-audience news,no,0.5818,1.0,0,0,0,0,0,0,1,1,4,0,0,0
+health.oxygen,oxygen,V-TERM,approved,آکسیجن | اکسیجن,اکسیژن,3,3,0.5,0,3,0.0,too few uses in Afghan-audience news,no,0.8468,0.6316,0,0,0,0,3,1,0,2,0,0,0,0
+education.classmate,classmate,V-LEX,approved,هم‌صنفی | هم‌صنفان,هم‌کلاسی,6,0,0.0,1,0,1.0,too few uses in Afghan-audience news,no,0.393,1.0,4,0,0,0,2,0,0,0,0,0,0,0
+technology.concrete,concrete,V-TERM,approved,کانکریت | کانکریتی | کانکریت‌ریزی,بتن | بتنی | بتن‌ریزی,2,4,0.6667,0,11,0.0,too few uses in Afghan-audience news,no,0.9372,0.2384,1,1,0,0,0,2,1,1,0,0,0,0
+everyday.matches,matches,V-LEX,approved,گوگرد,کبریت,6,0,0.0,2,0,1.0,too few uses in Afghan-audience news,no,0.393,1.0,0,0,0,0,0,0,6,0,0,0,0,0
+everyday.turban,turban,V-LEX,approved,لنگی | دستار,عمامه,6,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.393,1.0,0,0,0,0,4,0,2,0,0,0,0,0
+everyday.grandfather,grandfather,V-LEX,approved,پدرکلان,پدربزرگ,5,1,0.1667,0,3,0.0,too few uses in Afghan-audience news,no,0.5818,0.6316,1,0,0,0,0,0,1,0,2,1,1,0
+lang.cldr.pl,Polish,V-NE,cldr,پولندی,لهستانی,5,0,0.0,0,1,0.0,too few uses in Afghan-audience news,no,0.4507,0.95,1,0,0,0,1,0,0,0,1,0,2,0
+geo.cldr.CL,Chile,V-NE,cldr,چلی,شیلی,0,5,1.0,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,1,0,0,0,4,0,0,0,0
+geo.cldr.ET,Ethiopia,V-NE,cldr,ایتوپیا,اتیوپی,3,2,0.4,0,21,0.0,too few uses in Afghan-audience news,no,0.8107,0.1329,2,0,0,0,0,0,0,1,0,1,1,0
+geo.cldr.RO,Romania,V-NE,cldr,رومانیا,رومانی,5,0,0.0,4,14,0.2222,too few uses in Afghan-audience news,no,0.4507,0.4389,0,0,0,0,3,0,0,0,1,0,1,0
+health.injection,injection,V-LEX,approved,پیچکاری,آمپول,3,2,0.4,0,4,0.0,too few uses in Afghan-audience news,no,0.8107,0.5271,1,1,1,0,1,0,0,1,0,0,0,0
+edu.primary,primary school,V-LEX,approved,مکتب ابتدائیه | مکتب ابتدایی,دبستان,5,0,0.0,0,6,0.0,too few uses in Afghan-audience news,no,0.4507,0.393,1,0,1,0,1,0,0,0,0,0,2,0
+every.bottle,bottle,V-LEX,approved,بوتل,,5,0,0.0,0,0,,no countable pair,no,0.4507,1.0,0,0,0,0,0,0,1,0,4,0,0,0
+administrati.provincial_council,provincial council,V-INST,approved,شورای ولایتی | شورای ولایت,شورای اسلامی استان | شورای استان,5,0,0.0,0,4,0.0,too few uses in Afghan-audience news,no,0.4507,0.5271,0,0,0,0,0,0,5,0,0,0,0,0
+law_and_just.bribe_bribery,"bribe, bribery",V-LEX,approved,رشوت | رشوت‌ستانی | رشوت‌خور,رشوه | رشوه‌خواری | ارتشا,1,4,0.8,0,4,0.0,too few uses in Afghan-audience news,no,0.9898,0.5271,0,2,0,0,0,0,0,0,1,1,0,1
+identity_and.copy,copy,V-LEX,approved,کاپی | فوتوکاپی,کپی | رونوشت | فتوکپی,5,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.4507,1.0,0,0,1,0,1,0,2,0,1,0,0,0
+identity_and.fingerprint,fingerprint,V-TERM,approved,نشان انگشت,اثر انگشت,0,5,1.0,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,2,0,0,0,0,0,2,0,1,0,0
+identity_and.biometric,biometric,V-LEX,approved,بایومتریک,بیومتریک,3,2,0.4,0,0,,too few uses in Afghan-audience news,no,0.8107,1.0,0,0,0,0,0,0,0,2,3,0,0,0
+immigration_.protocol,protocol,V-LEX,approved,پروتوکول,پروتکل,2,3,0.6,0,13,0.0,too few uses in Afghan-audience news,no,0.9236,0.2058,1,2,1,0,0,0,0,1,0,0,0,0
+finance_and_.tender_bidding,"tender, bidding",V-TERM,approved,داوطلبی | اعلان داوطلبی | داوطلب,مناقصه,5,0,0.0,0,7,0.0,too few uses in Afghan-audience news,no,0.4507,0.3482,2,0,1,0,0,0,2,0,0,0,0,0
+state_instit.ministry_of_hajj_and_religious_affairs,Ministry of Hajj and Religious Affairs,V-NE,approved,وزارت ارشاد، حج و اوقاف | وزارت حج و اوقاف,سازمان حج و زیارت | سازمان اوقاف و امور خیریه,5,0,0.0,0,12,0.0,too few uses in Afghan-audience news,no,0.4507,0.2209,2,0,2,0,0,0,1,0,0,0,0,0
+state_instit.ministry_of_communications_and_informati,Ministry of Communications and Information Technology,V-NE,approved,وزارت مخابرات و تکنالوژی معلوماتی,وزارت ارتباطات و فناوری اطلاعات,5,0,0.0,0,3,0.0,too few uses in Afghan-audience news,no,0.4507,0.6316,0,0,2,0,0,0,3,0,0,0,0,0
+education.pharmacy_field_of_study,pharmacy (field of study),V-TERM,approved,فارمسی,داروسازی,0,5,1.0,0,10,0.0,too few uses in Afghan-audience news,no,1.0,0.2589,0,2,0,1,0,1,0,1,0,0,0,0
+technology.password,password,V-TERM,approved,رمز عبور | پسورد | رمز,گذرواژه | رمز عبور,5,0,0.0,18,1,0.9474,too few uses in Afghan-audience news,no,0.4507,0.9973,0,0,0,0,1,0,0,0,3,0,1,0
+transport.fuel_station,fuel station,V-LEX,approved,تانک تیل | تانک‌های تیل | تانک تیل‌ها,پمپ بنزین | جایگاه سوخت,5,0,0.0,0,4,0.0,too few uses in Afghan-audience news,no,0.4507,0.5271,0,0,0,0,0,0,2,0,0,0,3,0
+transport.culvert,culvert,V-TERM,approved,پلچک | پلچک‌ها,آبرو,3,2,0.4,0,2,0.0,too few uses in Afghan-audience news,no,0.8107,0.7764,2,0,0,0,0,0,1,2,0,0,0,0
+everyday.cucumber,cucumber,V-LEX,approved,بادرنگ,خیار,4,1,0.2,0,18,0.0,too few uses in Afghan-audience news,no,0.6574,0.1533,3,1,0,0,1,0,0,0,0,0,0,0
+everyday.watermelon,watermelon,V-LEX,approved,تربوز,هندوانه,4,1,0.2,0,14,0.0,too few uses in Afghan-audience news,no,0.6574,0.1926,0,0,0,0,2,1,0,0,2,0,0,0
+everyday.cream_dairy,cream (dairy),V-LEX,approved,قیماق,سرشیر | خامه,0,5,1.0,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,4,0,0,0,1,0,0,0,0,0,0
+work.underground_irrigation_channel,underground irrigation channel,V-LEX,approved,کاریز | کاریزها,قنات | قنات‌ها,5,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.4507,1.0,2,0,1,0,1,0,1,0,0,0,0,0
+time_measure.pair,pair,V-LEX,approved,جوره,جفت,3,2,0.4,0,4,0.0,too few uses in Afghan-audience news,no,0.8107,0.5271,1,0,0,0,0,0,2,2,0,0,0,0
+lang.cldr.nl,Dutch,V-NE,cldr,هالندی,هلندی,4,0,0.0,0,5,0.0,too few uses in Afghan-audience news,no,0.5271,0.4507,0,0,3,0,0,0,0,0,0,0,1,0
+geo.cldr.BG,Bulgaria,V-NE,cldr,بلغاریا,بلغارستان,2,2,0.5,0,13,0.0,too few uses in Afghan-audience news,no,0.9024,0.2058,0,0,0,0,0,1,0,1,0,0,2,0
+geo.cldr.ER,Eritrea,V-NE,cldr,اریتریا,اریتره,2,2,0.5,0,4,0.0,too few uses in Afghan-audience news,no,0.9024,0.5271,0,0,0,1,0,1,0,0,0,0,2,0
+geo.cldr.HN,Honduras,V-NE,cldr,هاندوراس,هندوراس,0,4,1.0,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,2,0,0,0,2
+geo.cldr.HT,Haiti,V-NE,cldr,هایتی,هائیتی,2,2,0.5,0,0,,too few uses in Afghan-audience news,no,0.9024,1.0,0,1,0,0,0,1,0,0,0,0,2,0
+geo.cldr.NZ,New Zealand,V-NE,cldr,زیلاند جدید,نیوزیلند,0,4,1.0,0,5,0.0,too few uses in Afghan-audience news,no,1.0,0.4507,0,0,0,1,0,0,0,0,0,0,0,3
+health.cold,common cold,V-LEX,approved,زکام,سرماخوردگی,2,2,0.5,0,7,0.0,too few uses in Afghan-audience news,no,0.9024,0.3482,1,0,0,0,1,0,0,0,0,0,0,2
+transport.bicycle,bicycle,V-LEX,approved,بایسکل,دوچرخه,2,2,0.5,0,0,,too few uses in Afghan-audience news,no,0.9024,1.0,1,0,0,0,0,1,0,1,1,0,0,0
+transport.brake,brake,V-LEX,approved,برک | بریک,ترمز,3,1,0.25,0,4,0.0,too few uses in Afghan-audience news,no,0.7514,0.5271,0,0,0,0,0,0,3,1,0,0,0,0
+every.tomato,tomato,V-LEX,approved,بادنجان رومی,گوجه‌فرنگی | گوجه,4,0,0.0,0,79,0.0,too few uses in Afghan-audience news,no,0.5271,0.0372,4,0,0,0,0,0,0,0,0,0,0,0
+every.blanket,blanket,V-LEX,approved,کمپل,پتو,3,1,0.25,0,5,0.0,too few uses in Afghan-audience news,no,0.7514,0.4507,0,1,0,0,0,0,0,0,2,0,1,0
+every.socks,socks,V-LEX,approved,جراب,جوراب,0,4,1.0,0,27,0.0,too few uses in Afghan-audience news,no,1.0,0.105,0,0,0,0,0,0,0,2,0,2,0,0
+government_a.archive,archive,V-LEX,approved,آرشیف,بایگانی | آرشیو,4,0,0.0,0,6,0.0,too few uses in Afghan-audience news,no,0.5271,0.393,2,0,0,0,0,0,0,0,0,0,2,0
+law_and_just.prosecution_office_attached_to_a_court,prosecution office attached to a court,V-INST,approved,څارنوالی | سارنوالی | حارنوالی | څارنوالی استیناف,دادسرا,4,0,0.0,0,6,0.0,too few uses in Afghan-audience news,no,0.5271,0.393,1,0,1,0,0,0,0,0,0,0,2,0
+law_and_just.kidnapping_abduction,"kidnapping, abduction",V-TERM,approved,اختطاف,آدم‌ربایی,1,3,0.75,0,5,0.0,too few uses in Afghan-audience news,no,0.9873,0.4507,0,0,0,0,0,0,0,0,0,0,1,3
+military_and.police_arabic_term_used_by_the_de_facto_,police (Arabic term used by the de facto authorities),V-INST,approved,شرطه | نیروهای شرطه,پلیس,1,3,0.75,0,309,0.0,too few uses in Afghan-audience news,no,0.9873,0.0096,0,0,0,0,0,0,1,0,0,3,0,0
+military_and.brigadier_general,brigadier general,V-TERM,approved,بریدجنرال | برید جنرال,سرتیپ,4,0,0.0,0,8,0.0,too few uses in Afghan-audience news,no,0.5271,0.3123,0,0,1,0,1,0,0,0,0,0,2,0
+military_and.uniform,uniform,V-LEX,approved,یونیفورم,یونیفرم | لباس فرم,3,1,0.25,0,0,,too few uses in Afghan-audience news,no,0.7514,1.0,0,0,0,0,0,0,3,0,0,1,0,0
+finance_and_.foreign_currency,foreign currency,V-TERM,approved,اسعار | اسعار خارجی,,4,0,0.0,0,0,,no countable pair,no,0.5271,1.0,0,0,2,0,0,0,0,0,0,0,2,0
+state_instit.national_police_force,national police force,V-NE,approved,پولیس ملی | پولیس ملی افغانستان,فرماندهی انتظامی جمهوری اسلامی ایران | فراجا | نیروی انتظامی,4,0,0.0,0,44,0.0,too few uses in Afghan-audience news,no,0.5271,0.0658,1,0,0,0,0,0,2,0,0,0,1,0
+health.operating_room,operating room,V-TERM,approved,اتاق عملیات | اطاق عملیات,اتاق عمل,4,0,0.0,2,1,0.6667,too few uses in Afghan-audience news,no,0.5271,0.983,0,0,0,0,0,0,1,0,2,0,1,0
+health.skin_medical_adjective,skin (medical adjective),V-TERM,approved,جلدی,پوستی,3,1,0.25,3,14,0.1765,too few uses in Afghan-audience news,no,0.7514,0.3956,2,1,0,0,0,0,0,0,0,0,1,0
+health.urology,urology,V-TERM,approved,یورولوژی,اورولوژی,4,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.5271,1.0,0,0,4,0,0,0,0,0,0,0,0,0
+health.alcohol,alcohol,V-LEX,approved,الکول,الکل,4,0,0.0,0,6,0.0,too few uses in Afghan-audience news,no,0.5271,0.393,0,0,0,0,0,0,0,0,0,0,4,0
+education.diploma_document,diploma (document),V-INST,approved,دیپلوم,دیپلم | دانشنامه,0,4,1.0,0,11,0.0,too few uses in Afghan-audience news,no,1.0,0.2384,0,0,0,0,0,0,0,1,0,3,0,0
+technology.database,database,V-TERM,approved,دیتابیس,پایگاه داده | بانک اطلاعاتی | پایگاه اطلاعاتی,2,2,0.5,0,6,0.0,too few uses in Afghan-audience news,no,0.9024,0.393,0,0,0,1,0,0,1,1,1,0,0,0
+technology.fiber_optic,fiber optic,V-TERM,approved,فایبر نوری,فیبر نوری,4,0,0.0,0,5,0.0,too few uses in Afghan-audience news,no,0.5271,0.4507,0,0,1,0,1,0,0,0,0,0,2,0
+technology.generator,generator,V-TERM,approved,جنراتور,ژنراتور,4,0,0.0,0,6,0.0,too few uses in Afghan-audience news,no,0.5271,0.393,0,0,0,0,4,0,0,0,0,0,0,0
+technology.theatre,theatre,V-LEX,approved,تیاتر,تئاتر | تآتر,2,2,0.5,0,33,0.0,too few uses in Afghan-audience news,no,0.9024,0.0868,0,2,1,0,0,0,0,0,1,0,0,0
+everyday.wardrobe_cupboard,"wardrobe, cupboard",V-LEX,approved,الماری,کمد,3,1,0.25,0,8,0.0,too few uses in Afghan-audience news,no,0.7514,0.3123,2,0,0,0,0,0,0,0,1,1,0,0
+everyday.eggplant,eggplant,V-LEX,approved,بادنجان سیاه | بادنجان,بادمجان,0,4,1.0,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,3,0,1,0,0
+everyday.vest_waistcoat,"vest, waistcoat",V-LEX,approved,واسکت,جلیقه,3,1,0.25,0,0,,too few uses in Afghan-audience news,no,0.7514,1.0,0,0,1,0,1,0,0,1,0,0,1,0
+everyday.necktie,necktie,V-LEX,approved,نکتایی,کراوات,0,4,1.0,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,4,0,0,0,0
+time_measure.lightning_strike,lightning strike,V-LEX,approved,الماسک | رعد و برق,صاعقه,1,3,0.75,3,2,0.6,too few uses in Afghan-audience news,no,0.9873,0.9236,0,0,0,0,0,0,0,1,0,0,1,2
+lang.cldr.ne,Nepali,V-NE,cldr,نیپالی,نپالی,1,2,0.6667,0,2,0.0,too few uses in Afghan-audience news,no,0.983,0.7764,0,0,0,0,0,0,0,2,0,0,1,0
+lang.cldr.tg,Tajik,V-NE,cldr,تاجکی,تاجیکی,0,3,1.0,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,1,0,0,0,0,0,0,0,2,0,0
+geo.cldr.MN,Mongolia,V-NE,cldr,منگولیا,مغولستان,0,3,1.0,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,1,0,0,0,0,0,2,0,0,0,0
+month.gregorian.05,May,V-CAL,cldr,می,مه,0,3,1.0,0,18,0.0,divided in Afghan-audience news (the twelve Gregorian month names pooled),no,1.0,0.1533,0,0,0,0,0,0,0,0,0,0,0,0
+edu.certificate,certificate (diploma),V-TERM,approved,شهادت‌نامه | شهادتنامه | تصدیق‌نامه | تصدیقنامه,گواهی‌نامه | گواهینامه,2,1,0.3333,0,35,0.0,too few uses in Afghan-audience news,no,0.8646,0.082,0,0,0,1,0,0,0,0,2,0,0,0
+mil.colonel,colonel,V-TERM,approved,دگروال,سرهنگ,2,1,0.3333,0,57,0.0,too few uses in Afghan-audience news,no,0.8646,0.0512,0,1,2,0,0,0,0,0,0,0,0,0
+government_a.non_governmental_organization,non-governmental organization,V-TERM,approved,مؤسسهٔ غیردولتی | مؤسسات غیردولتی | انجو,سازمان مردم‌نهاد | سازمان‌های مردم‌نهاد | سمن,3,0,0.0,0,1,0.0,too few uses in Afghan-audience news,no,0.6316,0.95,0,0,1,0,1,0,1,0,0,0,0,0
+law_and_just.review_of_a_final_judgment_on_new_eviden,review of a final judgment on new evidence,V-TERM,approved,تجدید نظر | تجدید نظر خواهی,اعادهٔ دادرسی,3,0,0.0,3,1,0.75,too few uses in Afghan-audience news,no,0.6316,0.9873,0,0,1,0,0,0,0,0,2,0,0,0
+law_and_just.petitioner_complainant,"petitioner, complainant",V-TERM,approved,عارض | عارضین,شاکی,0,3,1.0,0,18,0.0,too few uses in Afghan-audience news,no,1.0,0.1533,0,0,0,0,0,0,0,1,0,2,0,0
+immigration_.undocumented_foreign_nationals,undocumented foreign nationals,V-TERM,approved,افراد فاقد مدرک | مهاجران فاقد مدرک | مهاجران بدون مدرک,اتباع غیرمجاز,0,3,1.0,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,3,0,0,0,0
+military_and.police_non_commissioned_rank,police non-commissioned rank,V-TERM,approved,ساتنمن | ساتنمنان,درجه‌دار,3,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.6316,1.0,0,0,0,0,0,0,3,0,0,0,0,0
+state_instit.ministry_of_labour_and_social_affairs,Ministry of Labour and Social Affairs,V-NE,approved,وزارت کار و امور اجتماعی,وزارت تعاون، کار و رفاه اجتماعی,3,0,0.0,0,3,0.0,too few uses in Afghan-audience news,no,0.6316,0.6316,0,0,1,0,1,0,1,0,0,0,0,0
+health.intensive_care_unit,intensive care unit,V-TERM,approved,مراقبت‌های جدی | مراقبت جدی,مراقبت‌های ویژه | مراقبت ویژه,1,2,0.6667,0,11,0.0,too few uses in Afghan-audience news,no,0.983,0.2384,0,1,0,0,0,0,0,1,0,0,1,0
+health.pharmacist,pharmacist,V-TERM,approved,فارمسست | دواساز,داروساز,2,1,0.3333,0,3,0.0,too few uses in Afghan-audience news,no,0.8646,0.6316,0,0,0,0,2,0,0,0,0,1,0,0
+health.measles_exact,measles (exact),V-TERM,approved,سرخکان,سرخک,3,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.6316,1.0,0,0,0,0,1,0,2,0,0,0,0,0
+health.communicable_diseases,communicable diseases,V-TERM,approved,امراض ساری,بیماری‌های واگیر | بیماری‌های واگیردار | واگیردار | واگیر,0,3,1.0,0,10,0.0,too few uses in Afghan-audience news,no,1.0,0.2589,0,0,0,1,0,0,0,0,0,2,0,0
+health.x_ray_imaging,X-ray (imaging),V-TERM,approved,اکسری | ایکسری,رادیوگرافی | عکس‌برداری,1,2,0.6667,0,1,0.0,too few uses in Afghan-audience news,no,0.983,0.95,0,1,0,0,1,0,0,1,0,0,0,0
+health.diabetes,diabetes,V-TERM,approved,مرض شکر | شکر,دیابت | مرض قند | بیماری قند,3,0,0.0,0,34,0.0,too few uses in Afghan-audience news,no,0.6316,0.0843,0,0,3,0,0,0,0,0,0,0,0,0
+health.smallpox,smallpox,V-TERM,approved,چیچک,آبله,1,2,0.6667,0,0,,too few uses in Afghan-audience news,no,0.983,1.0,0,0,0,0,0,0,1,0,0,1,0,1
+education.student_stipend_allowance,"student stipend, allowance",V-TERM,approved,بدل اعاشه | مدد معاش,کمک‌هزینه,0,3,1.0,0,5,0.0,too few uses in Afghan-audience news,no,1.0,0.4507,0,2,0,1,0,0,0,0,0,0,0,0
+technology.filter,filter,V-LEX,approved,فلتر | فلترها,فیلتر | فیلترها,2,1,0.3333,0,7,0.0,too few uses in Afghan-audience news,no,0.8646,0.3482,1,0,0,0,1,0,0,0,0,1,0,0
+technology.spare_part,spare part,V-LEX,approved,پرزه‌جات | پرزه | پرزه‌ها,قطعات یدکی | لوازم یدکی | قطعه یدکی,2,1,0.3333,0,6,0.0,too few uses in Afghan-audience news,no,0.8646,0.393,0,0,1,0,0,0,0,1,0,0,1,0
+work.technician,technician,V-TERM,approved,تکنیشن | تخنیکر,تکنسین,3,0,0.0,0,2,0.0,too few uses in Afghan-audience news,no,0.6316,0.7764,0,0,0,0,3,0,0,0,0,0,0,0
+everyday.electricity_bill,electricity bill,V-LEX,approved,بل برق | بل‌های برق | بل صرفیه | صرفیه برق,قبض برق | قبض,3,0,0.0,0,3,0.0,too few uses in Afghan-audience news,no,0.6316,0.6316,0,0,0,0,0,0,0,0,3,0,0,0
+everyday.maize_corn,"maize, corn",V-LEX,approved,جواری,ذرت,2,1,0.3333,0,6,0.0,too few uses in Afghan-audience news,no,0.8646,0.393,1,0,0,0,0,0,1,1,0,0,0,0
+everyday.walnut,walnut,V-LEX,approved,چهارمغز | چارمغز,گردو,3,0,0.0,0,5,0.0,too few uses in Afghan-audience news,no,0.6316,0.4507,0,0,0,0,2,0,1,0,0,0,0,0
+everyday.carrot,carrot,V-LEX,approved,زردک,هویج,3,0,0.0,0,2,0.0,too few uses in Afghan-audience news,no,0.6316,0.7764,3,0,0,0,0,0,0,0,0,0,0,0
+everyday.butter,butter,V-LEX,approved,مسکه,کره,0,3,1.0,0,14,0.0,too few uses in Afghan-audience news,no,1.0,0.1926,0,0,0,0,0,0,0,1,0,0,0,2
+work.watchman,watchman,V-LEX,approved,چوکیدار | چوکیداران,نگهبان | سرایدار,0,3,1.0,0,13,0.0,too few uses in Afghan-audience news,no,1.0,0.2058,0,0,0,0,0,0,0,2,0,1,0,0
+time_measure.avalanche,avalanche,V-LEX,approved,برف‌کوچ,بهمن,3,0,0.0,0,25,0.0,too few uses in Afghan-audience news,no,0.6316,0.1129,0,0,0,0,0,0,3,0,0,0,0,0
+lang.cldr.ga,Irish,V-NE,cldr,آیرلندی,ایرلندی,0,2,1.0,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,2,0,0
+lang.cldr.pt,Portuguese,V-NE,cldr,پرتگالی,پرتغالی,1,1,0.5,0,7,0.0,too few uses in Afghan-audience news,no,0.9747,0.3482,0,0,1,0,0,0,0,0,0,1,0,0
+lang.cldr.sv,Swedish,V-NE,cldr,سویدنی,سوئدی,2,0,0.0,0,6,0.0,too few uses in Afghan-audience news,no,0.7764,0.393,2,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.AD,Andorra,V-NE,cldr,اندورا,آندورا,2,0,0.0,0,1,0.0,too few uses in Afghan-audience news,no,0.7764,0.95,0,0,0,0,0,0,0,0,0,0,2,0
+geo.cldr.AL,Albania,V-NE,cldr,البانیا,آلبانی,2,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.7764,1.0,0,0,0,0,0,0,0,0,0,0,2,0
+geo.cldr.BO,Bolivia,V-NE,cldr,بولیویا,بولیوی,2,0,0.0,0,1,0.0,too few uses in Afghan-audience news,no,0.7764,0.95,0,0,0,0,0,0,2,0,0,0,0,0
+geo.cldr.EE,Estonia,V-NE,cldr,استونیا,استونی,2,0,0.0,0,21,0.0,too few uses in Afghan-audience news,no,0.7764,0.1329,0,0,1,0,0,0,0,0,0,0,1,0
+geo.cldr.GN,Guinea,V-NE,cldr,گینیا,گینه,0,2,1.0,0,2,0.0,too few uses in Afghan-audience news,no,1.0,0.7764,0,0,0,0,0,0,0,2,0,0,0,0
+geo.cldr.GT,Guatemala,V-NE,cldr,گواتیمالا,گواتمالا,1,1,0.5,0,0,,too few uses in Afghan-audience news,no,0.9747,1.0,0,0,0,0,0,0,0,1,0,0,1,0
+geo.cldr.HR,Croatia,V-NE,cldr,کروشیا,کرواسی,1,1,0.5,0,4,0.0,too few uses in Afghan-audience news,no,0.9747,0.5271,0,0,0,0,0,0,0,1,0,0,1,0
+geo.cldr.KH,Cambodia,V-NE,cldr,کمپوچیا,کامبوج,0,2,1.0,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,1,0,0,0,1,0,0,0,0,0,0
+geo.cldr.LT,Lithuania,V-NE,cldr,لتوانیا,لیتوانی,2,0,0.0,0,6,0.0,too few uses in Afghan-audience news,no,0.7764,0.393,0,0,0,0,0,0,0,0,0,0,2,0
+geo.cldr.MR,Mauritania,V-NE,cldr,موریتانیا,موریتانی,2,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.7764,1.0,0,0,0,0,0,0,0,0,0,0,2,0
+geo.cldr.NI,Nicaragua,V-NE,cldr,نیکاراگوا,نیکاراگوئه,2,0,0.0,0,8,0.0,too few uses in Afghan-audience news,no,0.7764,0.3123,0,0,0,0,0,0,1,0,0,0,1,0
+geo.cldr.SO,Somalia,V-NE,cldr,سومالیه,سومالی,0,2,1.0,0,9,0.0,too few uses in Afghan-audience news,no,1.0,0.2831,0,1,0,0,0,0,0,0,0,0,0,1
+time.quarter.3,quarter 3 of the year,V-CAL,cldr,ربع سوم,سه‌ماههٔ سوم,1,1,0.5,0,2,0.0,too few uses in Afghan-audience news,no,0.9747,0.7764,0,1,1,0,0,0,0,0,0,0,0,0
+kin.maternal_uncle,maternal uncle,V-LEX,approved,,دایی,0,2,1.0,0,2,0.0,no countable pair,no,1.0,0.7764,0,0,0,0,0,0,0,2,0,0,0,0
+government_a.attendance_record,attendance record,V-TERM,approved,حاضری | حاضری گرفتن,حضور و غیاب,2,0,0.0,0,4,0.0,too few uses in Afghan-audience news,no,0.7764,0.5271,1,0,0,0,0,0,1,0,0,0,0,0
+law_and_just.penal_code,penal code,V-NE,approved,کود جزا | کودجزا | قانون جزا,قانون مجازات اسلامی,2,0,0.0,0,8,0.0,too few uses in Afghan-audience news,no,0.7764,0.3123,1,0,0,0,0,0,1,0,0,0,0,0
+law_and_just.indictment,indictment,V-TERM,approved,صورت دعوا | صورت دعوی | صورت دعوای,کیفرخواست,0,2,1.0,0,8,0.0,too few uses in Afghan-audience news,no,1.0,0.3123,0,0,0,0,0,0,0,0,0,0,0,2
+identity_and.civil_registration,civil registration,V-TERM,approved,ثبت احوال نفوس,ثبت احوال | سازمان ثبت احوال کشور,1,1,0.5,0,27,0.0,too few uses in Afghan-audience news,no,0.9747,0.105,0,0,0,0,0,0,1,1,0,0,0,0
+identity_and.surname,surname,V-TERM,approved,تخلص,نام خانوادگی,1,1,0.5,0,4,0.0,too few uses in Afghan-audience news,no,0.9747,0.5271,0,0,0,0,1,0,0,1,0,0,0,0
+military_and.battalion,battalion,V-TERM,approved,کندک,,2,0,0.0,0,0,,no countable pair,no,0.7764,1.0,0,0,0,0,0,0,2,0,0,0,0,0
+military_and.lieutenant_general,lieutenant general,V-TERM,approved,دگرجنرال | دگر جنرال,سپهبد,2,0,0.0,0,4,0.0,too few uses in Afghan-audience news,no,0.7764,0.5271,0,0,2,0,0,0,0,0,0,0,0,0
+military_and.major_general,major general,V-TERM,approved,تورن‌جنرال | تورنجنرال | تورن جنرال,سرلشکر,2,0,0.0,0,21,0.0,too few uses in Afghan-audience news,no,0.7764,0.1329,0,0,0,0,0,0,0,0,0,0,2,0
+finance_and_.real_estate_agency,real-estate agency,V-TERM,approved,رهنمای معاملات,مشاور املاک | بنگاه معاملات ملکی,2,0,0.0,0,4,0.0,too few uses in Afghan-audience news,no,0.7764,0.5271,0,0,1,0,0,0,0,0,1,0,0,0
+state_instit.ministry_of_rural_rehabilitation_and_dev,Ministry of Rural Rehabilitation and Development,V-INST,approved,وزارت احیا و انکشاف دهات,,2,0,0.0,0,0,,no countable pair,no,0.7764,1.0,1,0,1,0,0,0,0,0,0,0,0,0
+state_instit.ministry_for_the_propagation_of_virtue_a,Ministry for the Propagation of Virtue and the Prevention of Vice (de facto authorities),V-INST,approved,وزارت امر بالمعروف و نهی عن المنکر و سمع شکایات | وزارت امر بالمعروف,ستاد امر به معروف و نهی از منکر,2,0,0.0,0,1,0.0,too few uses in Afghan-audience news,no,0.7764,0.95,0,0,2,0,0,0,0,0,0,0,0,0
+state_instit.national_statistics_authority,national statistics authority,V-NE,approved,اداره ملی احصائیه و معلومات,مرکز آمار ایران,2,0,0.0,0,41,0.0,too few uses in Afghan-audience news,no,0.7764,0.0705,0,0,0,0,1,0,1,0,0,0,0,0
+health.on_duty_on_call_clinician_duty_shift,on-duty (on-call) clinician; duty shift,V-TERM,approved,نوکریوال | نوکریوالی,کشیک,2,0,0.0,0,5,0.0,too few uses in Afghan-audience news,no,0.7764,0.4507,0,0,0,0,2,0,0,0,0,0,0,0
+health.quarantine,quarantine,V-TERM,approved,قرنطین,قرنطینه,1,1,0.5,0,7,0.0,too few uses in Afghan-audience news,no,0.9747,0.3482,0,0,0,0,0,0,0,1,0,0,1,0
+health.malaria,malaria,V-TERM,approved,ملاریا,مالاریا,1,1,0.5,0,0,,too few uses in Afghan-audience news,no,0.9747,1.0,0,1,0,0,0,0,0,0,1,0,0,0
+health.anesthesia,anesthesia,V-TERM,approved,انستیزی,بیهوشی,0,2,1.0,0,5,0.0,too few uses in Afghan-audience news,no,1.0,0.4507,0,1,0,0,0,0,0,1,0,0,0,0
+health.physiotherapy,physiotherapy,V-TERM,approved,فزیوتراپی,فیزیوتراپی,0,2,1.0,0,6,0.0,too few uses in Afghan-audience news,no,1.0,0.393,0,0,0,0,0,2,0,0,0,0,0,0
+health.syringe,syringe,V-TERM,approved,سرنج | سیرنج | سرینج,سرنگ,1,1,0.5,0,1,0.0,too few uses in Afghan-audience news,no,0.9747,0.95,0,0,0,0,1,0,0,1,0,0,0,0
+health.paracetamol,paracetamol,V-TERM,approved,پاراستامول | پاراسیتامول | پارستامول,استامینوفن,2,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.7764,1.0,0,0,0,0,0,0,1,0,1,0,0,0
+education.academic_staff_faculty_members,"academic staff, faculty members",V-TERM,approved,کادر علمی,هیئت علمی | هیأت علمی,2,0,0.0,0,23,0.0,too few uses in Afghan-audience news,no,0.7764,0.1221,0,0,0,0,1,0,1,0,0,0,0,0
+education.polytechnic,polytechnic,V-NE,approved,پولی‌تخنیک,پلی‌تکنیک,2,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.7764,1.0,2,0,0,0,0,0,0,0,0,0,0,0
+education.chemistry,chemistry,V-TERM,approved,کیمیا,شیمی,0,2,1.0,2,12,0.1429,too few uses in Afghan-audience news,no,1.0,0.3854,0,0,0,0,0,0,0,2,0,0,0,0
+education.computer_science,computer science,V-TERM,approved,کمپیوتر ساینس,علوم کامپیوتر | علوم رایانه,1,1,0.5,0,2,0.0,too few uses in Afghan-audience news,no,0.9747,0.7764,1,1,0,0,0,0,0,0,0,0,0,0
+technology.subsidy,subsidy,V-TERM,approved,سبسایدی,یارانه | سوبسید,0,2,1.0,0,80,0.0,too few uses in Afghan-audience news,no,1.0,0.0368,0,0,0,0,0,0,0,2,0,0,0,0
+technology.asphalt_asphalting,asphalt; asphalting,V-TERM,approved,اسفالت | قیرریزی,آسفالت | آسفالت‌ریزی | آسفالت‌کاری,1,1,0.5,0,12,0.0,too few uses in Afghan-audience news,no,0.9747,0.2209,1,0,0,0,0,0,0,1,0,0,0,0
+transport.retaining_wall,retaining wall,V-TERM,approved,دیوار استنادی | دیوارهای استنادی,دیوار حائل,2,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.7764,1.0,1,0,1,0,0,0,0,0,0,0,0,0
+everyday.water_tap,water tap,V-LEX,approved,شیردهن,شیر آب,1,1,0.5,0,1,0.0,too few uses in Afghan-audience news,no,0.9747,0.95,0,0,0,0,0,0,0,1,0,0,1,0
+everyday.bag_carrier_small_sack,"bag (carrier), small sack",V-LEX,approved,خریطه | خریطه‌ها,کیسه | نایلون,1,1,0.5,0,23,0.0,too few uses in Afghan-audience news,no,0.9747,0.1221,1,0,0,0,0,0,0,0,0,1,0,0
+everyday.sugar_granulated,sugar (granulated),V-LEX,approved,بوره,شکر,2,0,0.0,0,0,,no countable pair,no,0.7764,1.0,0,0,1,0,0,0,1,0,0,0,0,0
+everyday.peach,peach,V-LEX,approved,شفتالو,هلو,2,0,0.0,0,1,0.0,too few uses in Afghan-audience news,no,0.7764,0.95,0,0,0,0,2,0,0,0,0,0,0,0
+everyday.melon,melon,V-LEX,approved,خربوزه,خربزه,0,2,1.0,0,4,0.0,too few uses in Afghan-audience news,no,1.0,0.5271,0,2,0,0,0,0,0,0,0,0,0,0
+everyday.ice_cream,ice cream,V-LEX,approved,شیریخ,بستنی,1,1,0.5,0,0,,too few uses in Afghan-audience news,no,0.9747,1.0,0,0,0,1,1,0,0,0,0,0,0,0
+everyday.headscarf,headscarf,V-LEX,approved,چادر,روسری,0,2,1.0,0,5,0.0,no countable pair,no,1.0,0.4507,0,2,0,0,0,0,0,0,0,0,0,0
+everyday.mother_in_law,mother-in-law,V-LEX,approved,خشو,مادرزن | مادرشوهر,2,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.7764,1.0,1,0,0,0,1,0,0,0,0,0,0,0
+time_measure.hail,hail,V-LEX,approved,ژاله | ژاله‌باری,تگرگ,2,0,0.0,1,1,0.5,too few uses in Afghan-audience news,no,0.7764,0.9747,0,0,0,0,0,0,1,0,0,0,1,0
+technology.journalism_spelling,journalism (spelling),V-LEX,approved,ژورنالیزم,ژورنالیسم,2,0,0.0,0,1,0.0,too few uses in Afghan-audience news,no,0.7764,0.95,2,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.as,Assamese,V-NE,cldr,اسامی,آسامی,1,0,0.0,22,0,1.0,too few uses in Afghan-audience news,no,0.95,1.0,0,0,0,0,1,0,0,0,0,0,0,0
+lang.cldr.fi,Finnish,V-NE,cldr,فنلندی,فنلاندی,1,0,0.0,0,1,0.0,too few uses in Afghan-audience news,no,0.95,0.95,0,0,0,0,0,0,0,0,0,0,1,0
+lang.cldr.ko,Korean,V-NE,cldr,کوریایی,کره‌ای,1,0,0.0,0,4,0.0,too few uses in Afghan-audience news,no,0.95,0.5271,0,0,1,0,0,0,0,0,0,0,0,0
+lang.cldr.mn,Mongolian,V-NE,cldr,مغلی,مغولی,0,1,1.0,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,1,0,0,0,0,0,0,0,0
+geo.cldr.AO,Angola,V-NE,cldr,انگولا,آنگولا,0,1,1.0,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,1,0,0,0,0
+geo.cldr.BA,Bosnia & Herzegovina,V-NE,cldr,بوسنیا و هرزه‌گوینا,بوسنی و هرزگوین,0,1,1.0,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,1,0,0,0,0
+geo.cldr.BN,Brunei,V-NE,cldr,برونی,برونئی,0,1,1.0,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,1,0,0,0,0,0,0,0,0,0,0
+geo.cldr.GQ,Equatorial Guinea,V-NE,cldr,گینیا استوایی,گینهٔ استوایی,0,1,1.0,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,1,0,0,0,0,0,0,0,0
+geo.cldr.SI,Slovenia,V-NE,cldr,سلونیا,اسلوونی,0,1,1.0,0,3,0.0,too few uses in Afghan-audience news,no,1.0,0.6316,0,1,0,0,0,0,0,0,0,0,0,0
+geo.cldr.SK,Slovakia,V-NE,cldr,سلواکیا,اسلواکی,1,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.95,1.0,0,0,0,0,0,0,0,0,0,0,1,0
+geo.cldr.SV,El Salvador,V-NE,cldr,السلوادور,السالوادور,0,1,1.0,0,5,0.0,too few uses in Afghan-audience news,no,1.0,0.4507,0,0,0,0,0,0,0,1,0,0,0,0
+geo.cldr.XK,Kosovo,V-NE,cldr,کوسوا,کوزوو,0,1,1.0,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,1
+time.quarter.1,quarter 1 of the year,V-CAL,cldr,ربع اول,سه‌ماههٔ اول,1,0,0.0,0,1,0.0,too few uses in Afghan-audience news,no,0.95,0.95,0,0,0,0,0,0,1,0,0,0,0,0
+time.quarter.2,quarter 2 of the year,V-CAL,cldr,ربع دوم,سه‌ماههٔ دوم,0,1,1.0,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,1,0,0,0,0,0,0,0,0,0,0
+every.charge,charge (battery),V-LEX,approved,چارج,شارژ,0,1,1.0,0,34,0.0,too few uses in Afghan-audience news,no,1.0,0.0843,0,1,0,0,0,0,0,0,0,0,0,0
+every.coat,coat (jacket),V-LEX,approved,کرتی,کت,1,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.95,1.0,0,0,0,0,0,0,1,0,0,0,0,0
+every.trousers,trousers,V-LEX,approved,پتلون,شلوار,1,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.95,1.0,0,0,0,0,0,0,1,0,0,0,0,0
+law_and_just.criminal_procedure,criminal procedure,V-TERM,approved,اجراآت جزایی | اجراآت جزائی,آیین دادرسی کیفری,1,0,0.0,0,7,0.0,too few uses in Afghan-audience news,no,0.95,0.3482,1,0,0,0,0,0,0,0,0,0,0,0
+identity_and.vehicle_registration_document,vehicle registration document,V-TERM,approved,جواز سیر,کارت خودرو | سند خودرو | برگ سبز,1,0,0.0,0,1,0.0,too few uses in Afghan-audience news,no,0.95,0.95,0,0,0,0,0,0,1,0,0,0,0,0
+identity_and.work_permit,work permit,V-TERM,approved,جواز کار,پروانهٔ کار,1,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.95,1.0,1,0,0,0,0,0,0,0,0,0,0,0
+identity_and.marital_status,marital status,V-TERM,approved,حالت مدنی,وضعیت تأهل,0,1,1.0,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,1,0,0,0,0
+military_and.regiment,regiment,V-TERM,approved,غند,,1,0,0.0,0,0,,no countable pair,no,0.95,1.0,0,0,0,0,0,0,0,0,0,0,1,0
+military_and.company,company,V-TERM,approved,تولی,گروهان,1,0,0.0,0,3,0.0,too few uses in Afghan-audience news,no,0.95,0.6316,1,0,0,0,0,0,0,0,0,0,0,0
+military_and.police_colonel,police colonel,V-TERM,approved,سمونوال,سرهنگ,0,1,1.0,0,57,0.0,too few uses in Afghan-audience news,no,1.0,0.0512,0,1,0,0,0,0,0,0,0,0,0,0
+finance_and_.provincial_finance_department,provincial finance department,V-INST,approved,مستوفیت | مستوفی,اداره کل امور اقتصادی و دارایی | اداره کل امور اقتصادی و دارایی استان,1,0,0.0,2,0,1.0,too few uses in Afghan-audience news,no,0.95,1.0,0,0,0,0,0,0,1,0,0,0,0,0
+titles_and_l.his_excellency_state_honorific,His Excellency (state honorific),V-REG,approved,جلالتمآب | جلالت‌مآب,جناب آقای | عالی‌جناب,0,1,1.0,0,3,0.0,too few uses in Afghan-audience news,no,1.0,0.6316,0,1,0,0,0,0,0,0,0,0,0,0
+state_instit.ministry_of_agriculture,Ministry of Agriculture,V-NE,approved,وزارت زراعت، آبیاری و مالداری,وزارت جهاد کشاورزی,1,0,0.0,0,24,0.0,too few uses in Afghan-audience news,no,0.95,0.1173,0,0,0,0,1,0,0,0,0,0,0,0
+state_instit.ministry_of_women_s_affairs_to_2021,Ministry of Women's Affairs (to 2021),V-NE,approved,وزارت امور زنان,معاونت امور زنان و خانواده ریاست‌جمهوری,1,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.95,1.0,0,0,0,0,1,0,0,0,0,0,0,0
+state_instit.academy_of_sciences,academy of sciences,V-NE,approved,اکادمی علوم افغانستان | اکادمی علوم,فرهنگستان علوم | فرهنگستان,1,0,0.0,0,3,0.0,too few uses in Afghan-audience news,no,0.95,0.6316,0,0,1,0,0,0,0,0,0,0,0,0
+elections_an.polling_center,polling center,V-TERM,approved,مرکز رأی‌دهی | مراکز رأی‌دهی | محل رأی‌دهی,شعبهٔ اخذ رأی | شعب اخذ رأی,1,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.95,1.0,1,0,0,0,0,0,0,0,0,0,0,0
+health.ear_nose_and_throat,"ear, nose and throat",V-TERM,approved,گوش و گلو,گوش و حلق و بینی | گوش، حلق و بینی,1,0,0.0,0,2,0.0,too few uses in Afghan-audience news,no,0.95,0.7764,0,0,0,0,0,0,0,0,1,0,0,0
+health.psychiatric_ward_hospital,"psychiatric (ward, hospital)",V-TERM,approved,عقلی و عصبی | عقلی عصبی,اعصاب و روان | روان‌پزشکی,0,1,1.0,0,6,0.0,too few uses in Afghan-audience news,no,1.0,0.393,0,0,0,0,0,0,0,1,0,0,0,0
+health.orthopaedics,orthopaedics,V-TERM,approved,اورتوپیدی | ارتوپیدی,ارتوپدی,0,1,1.0,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,1,0,0,0,0,0,0,0,0,0,0
+health.tuberculosis,tuberculosis,V-TERM,approved,توبرکلوز,سل,0,1,1.0,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,1,0,0
+health.cholera,cholera,V-TERM,approved,کولرا,وبا,1,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.95,1.0,0,0,0,0,0,0,0,0,0,0,1,0
+education.academic_rank,academic rank,V-TERM,approved,رتبه علمی | ترفیع علمی,مرتبه علمی,1,0,0.0,1,0,1.0,too few uses in Afghan-audience news,no,0.95,1.0,1,0,0,0,0,0,0,0,0,0,0,0
+education.associate_professor_ranks,associate professor ranks,V-INST,approved,پوهنوال | پوهندوی,دانشیار,0,1,1.0,0,2,0.0,too few uses in Afghan-audience news,no,1.0,0.7764,0,1,0,0,0,0,0,0,0,0,0,0
+education.teacher_training_college,teacher training college,V-INST,approved,دارالمعلمین,تربیت معلم | دانشسرا | دانشگاه فرهنگیان,0,1,1.0,0,4,0.0,too few uses in Afghan-audience news,no,1.0,0.5271,0,1,0,0,0,0,0,0,0,0,0,0
+education.successful_candidates_exam_results,successful candidates (exam results),V-TERM,approved,کامیابان | کامیاب,پذیرفته‌شدگان | قبول‌شدگان,1,0,0.0,1,12,0.0769,too few uses in Afghan-audience news,no,0.95,0.3163,0,0,0,0,0,0,1,0,0,0,0,0
+education.biology,biology,V-TERM,approved,بیولوژی,زیست‌شناسی,0,1,1.0,0,2,0.0,too few uses in Afghan-audience news,no,1.0,0.7764,0,0,0,0,0,0,0,0,0,1,0,0
+education.pencil,pencil,V-LEX,approved,پنسل,مداد,0,1,1.0,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,1,0,0
+technology.software,software,V-TERM,approved,سافت‌ویر | نرم‌افزار,نرم‌افزار,1,0,0.0,0,0,,no countable pair,no,0.95,1.0,0,0,1,0,0,0,0,0,0,0,0,0
+technology.switch,switch,V-LEX,approved,سویچ,سوئیچ,1,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.95,1.0,0,0,0,0,0,0,0,0,0,0,1,0
+transport.number_plate,number plate,V-LEX,approved,نمبر پلیت | پلیت,پلاک,1,0,0.0,0,26,0.0,too few uses in Afghan-audience news,no,0.95,0.1088,0,0,0,0,0,0,0,0,1,0,0,0
+everyday.air_conditioner,air conditioner,V-LEX,approved,ایرکندیشن | ایرکاندیشن,کولر گازی | کولر,0,1,1.0,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,1,0,0,0,0,0,0
+everyday.chili_pepper,"chili, pepper",V-LEX,approved,مرچ,فلفل,1,0,0.0,0,25,0.0,too few uses in Afghan-audience news,no,0.95,0.1129,1,0,0,0,0,0,0,0,0,0,0,0
+everyday.spinach,spinach,V-LEX,approved,پالک,اسفناج,1,0,0.0,0,8,0.0,too few uses in Afghan-audience news,no,0.95,0.3123,0,0,0,0,1,0,0,0,0,0,0,0
+everyday.salad,salad,V-LEX,approved,سلاد | سلاته,سالاد,0,1,1.0,0,8,0.0,too few uses in Afghan-audience news,no,1.0,0.3123,0,0,0,0,0,0,0,1,0,0,0,0
+everyday.mango,mango,V-LEX,approved,آم,انبه,1,0,0.0,0,1,0.0,too few uses in Afghan-audience news,no,0.95,0.95,0,0,0,0,1,0,0,0,0,0,0,0
+everyday.sweater,sweater,V-LEX,approved,جاکت,ژاکت | پلیور,1,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.95,1.0,0,0,0,0,0,0,0,0,0,0,1,0
+everyday.short_jacket_zipped,short jacket (zipped),V-LEX,approved,جمپر,کاپشن,1,0,0.0,0,1,0.0,too few uses in Afghan-audience news,no,0.95,0.95,0,0,0,0,1,0,0,0,0,0,0,0
+everyday.father_in_law,father-in-law,V-LEX,approved,خسر,پدرزن | پدرشوهر,1,0,0.0,0,0,,too few uses in Afghan-audience news,no,0.95,1.0,1,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.ar_001,Modern Standard Arabic,V-NE,cldr,عربی فصیح,عربی رسمی,0,0,,1,0,1.0,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.az,Azerbaijani,V-NE,cldr,آذربایجانی,ترکی آذربایجانی,0,0,,11,1,0.9167,too few uses in Afghan-audience news,no,1.0,0.9957,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.ckb,Central Kurdish,V-NE,cldr,کردی سورانی,کردی مرکزی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.dv,Divehi,V-NE,cldr,مالدیوی,دیوهی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.hr,Croatian,V-NE,cldr,کروشیایی,کروات,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.id,Indonesian,V-NE,cldr,اندونیزیایی,اندونزیایی,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.is,Icelandic,V-NE,cldr,آیسلندی,ایسلندی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.ksh,Colognian,V-NE,cldr,کلنی,کولش,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.ky,Kyrgyz,V-NE,cldr,قرغزی,قرقیزی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.lus,Mizo,V-NE,cldr,میزویی,میزو,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.mai,Maithili,V-NE,cldr,مایتیلی,مایدیلی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.nb,Norwegian Bokmål,V-NE,cldr,نروژی کتابی,نروژی بوک‌مُل,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.nl_BE,Flemish,V-NE,cldr,فلمیش,فلمنگی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.nn,Norwegian Nynorsk,V-NE,cldr,نروژی نو,نروژی نی‌نُشک,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.no,Norwegian,V-NE,cldr,نارویژی,نروژی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.sq,Albanian,V-NE,cldr,البانیایی,آلبانیایی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.srn,Sranan Tongo,V-NE,cldr,زبان سرانان,زبان اسرانان,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.sw,Swahili,V-NE,cldr,سواحلی,سواحیلی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+lang.cldr.zza,Zaza,V-NE,cldr,زازاکی,زازایی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.AG,Antigua & Barbuda,V-NE,cldr,انتیگوا و باربودا,آنتیگوا و باربودا,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.AQ,Antarctica,V-NE,cldr,انترکتیکا,جنوبگان,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.BS,Bahamas,V-NE,cldr,بهاماس,باهاما,0,0,,0,3,0.0,too few uses in Afghan-audience news,no,1.0,0.6316,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.CD,Congo - Kinshasa,V-NE,cldr,کانگو - کینشاسا,کنگو - کینشاسا,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.CG,Congo - Brazzaville,V-NE,cldr,کانگو - برازویل,کنگو - برازویل,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.EA,Ceuta & Melilla,V-NE,cldr,سئوتا و ملیلا,سبته و ملیله,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.FM,Micronesia,V-NE,cldr,میکرونزیا,میکرونزی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.GD,Grenada,V-NE,cldr,گرینادا,گرنادا,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.GW,Guinea-Bissau,V-NE,cldr,گینیا بیسائو,گینهٔ بیسائو,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.HK,Hong Kong SAR China,V-NE,cldr,هانگ کانگ، ناحیهٔ ویژهٔ حکومتی چین,هنگ‌کنگ، منطقهٔ ویژهٔ اداری چین,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.LS,Lesotho,V-NE,cldr,لیسوتو,لسوتو,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.LV,Latvia,V-NE,cldr,لاتویا,لتونی,0,0,,0,4,0.0,too few uses in Afghan-audience news,no,1.0,0.5271,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.MG,Madagascar,V-NE,cldr,مادغاسکر,ماداگاسکار,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.MT,Malta,V-NE,cldr,مالتا,مالت,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.MZ,Mozambique,V-NE,cldr,موزمبیق,موزامبیک,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.PG,Papua New Guinea,V-NE,cldr,پاپوا نیو گینیا,پاپوا گینهٔ نو,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.PY,Paraguay,V-NE,cldr,پاراگوای,پاراگوئه,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.SJ,Svalbard & Jan Mayen,V-NE,cldr,اسوالبارد و جان ماین,سوالبارد و یان ماین,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.UY,Uruguay,V-NE,cldr,یوروگوای,اروگوئه,0,0,,0,4,0.0,too few uses in Afghan-audience news,no,1.0,0.5271,0,0,0,0,0,0,0,0,0,0,0,0
+geo.cldr.VC,St. Vincent & Grenadines,V-NE,cldr,سنت وینسنت و گرنادین‌ها,سنت وینسنت و گرنادین,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+time.quarter.4,quarter 4 of the year,V-CAL,cldr,ربع چهارم,سه‌ماههٔ چهارم,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+mil.captain,captain (army rank),V-TERM,approved,تورن,سروان,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+mil.major,major (rank),V-TERM,approved,جگرن,سرگرد,0,0,,0,3,0.0,too few uses in Afghan-audience news,no,1.0,0.6316,0,0,0,0,0,0,0,0,0,0,0,0
+mil.lieutenant,lieutenant,V-TERM,approved,بریدمن,ستوان,0,0,,0,2,0.0,too few uses in Afghan-audience news,no,1.0,0.7764,0,0,0,0,0,0,0,0,0,0,0,0
+tech.sms,text message,V-LEX,approved,پیام کوتاه | مسیج,پیامک,0,0,,0,12,0.0,too few uses in Afghan-audience news,no,1.0,0.2209,0,0,0,0,0,0,0,0,0,0,0,0
+transport.fuel,"fuel, oil (Afghan تیل)",V-LEX,approved,,,0,0,,0,0,,no countable pair,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+every.glass,drinking glass,V-LEX,approved,,لیوان,0,0,,0,6,0.0,no countable pair,no,1.0,0.393,0,0,0,0,0,0,0,0,0,0,0,0
+geo.un,United Nations,V-NE,approved,,,0,0,,0,0,,no countable pair,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+administrati.rural_district_iranian_unit_no_afghan_co,"rural district (Iranian unit, no Afghan counterpart)",V-INST,approved,,دهستان,0,0,,0,1,0.0,no countable pair,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+government_a.civil_service,civil service,V-TERM,approved,خدمات ملکی,خدمات کشوری,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+government_a.job_description_terms_of_reference,"job description, terms of reference",V-TERM,approved,لایحهٔ وظایف | لایحه وظایف,شرح وظایف,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+government_a.circular_instruction_sent_to_all_offices,circular (instruction sent to all offices),V-TERM,approved,متحدالمال | متحد المال,بخشنامه,0,0,,0,15,0.0,too few uses in Afghan-audience news,no,1.0,0.181,0,0,0,0,0,0,0,0,0,0,0,0
+government_a.legislative_decree,legislative decree,V-INST,approved,فرمان تقنینی | فرامین تقنینی,تصویب‌نامه | لایحهٔ قانونی,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+state_instit.election_management_body,election management body,V-NE,approved,کمیسیون مستقل انتخابات,ستاد انتخابات کشور,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+law_and_just.court_of_first_instance,court of first instance,V-TERM,approved,محکمهٔ ابتدائیه | محکمه ابتدائیه | محکمهٔ ابتداییه,دادگاه بدوی | دادگاه نخستین,0,0,,0,4,0.0,too few uses in Afghan-audience news,no,1.0,0.5271,0,0,0,0,0,0,0,0,0,0,0,0
+law_and_just.court_of_appeal_name_used_by_the_de_fact,court of appeal (name used by the de facto authorities),V-TERM,approved,محکمهٔ مرافعه | محکمه مرافعه,دادگاه تجدیدنظر,0,0,,0,11,0.0,too few uses in Afghan-audience news,no,1.0,0.2384,0,0,0,0,0,0,0,0,0,0,0,0
+law_and_just.civil_procedure,civil procedure,V-TERM,approved,اصول محاکمات مدنی,آیین دادرسی مدنی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+state_instit.bar_association,bar association,V-NE,approved,انجمن مستقل وکلای مدافع افغانستان | انجمن وکلای مدافع,کانون وکلای دادگستری,0,0,,0,9,0.0,too few uses in Afghan-audience news,no,1.0,0.2831,0,0,0,0,0,0,0,0,0,0,0,0
+law_and_just.legal_aid_lawyer,legal-aid lawyer,V-TERM,approved,مساعد حقوقی | مساعدت حقوقی | مساعدت‌های حقوقی رایگان,وکیل تسخیری | وکیل معاضدتی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+identity_and.marriage_certificate,marriage certificate,V-TERM,approved,نکاح‌خط | نکاح خط | نکاح‌نامه,سند ازدواج | عقدنامه,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+identity_and.certificate_of_unmarried_status,certificate of unmarried status,V-TERM,approved,مجردخط | مجرد خط,گواهی تجرد,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+identity_and.duplicate_replacement_document,duplicate (replacement) document,V-TERM,approved,مثنی,المثنی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+immigration_.iranian_residence_card_for_registered_af,Iranian residence card for registered Afghan refugees,V-INST,approved,,کارت آمایش,0,0,,0,0,,no countable pair,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+military_and.non_commissioned_officer,non-commissioned officer,V-TERM,approved,بریدمل | بریدملان,درجه‌دار,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+military_and.general_four_star,general (four-star),V-TERM,approved,ستر جنرال | سترجنرال,ارتشبد,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+military_and.lieutenant_colonel,lieutenant colonel,V-TERM,approved,دگرمن,سرهنگ دوم,0,0,,0,2,0.0,too few uses in Afghan-audience news,no,1.0,0.7764,0,0,0,0,0,0,0,0,0,0,0,0
+military_and.police_lieutenant_colonel,police lieutenant colonel,V-TERM,approved,سمونمل,سرهنگ دوم,0,0,,0,2,0.0,too few uses in Afghan-audience news,no,1.0,0.7764,0,0,0,0,0,0,0,0,0,0,0,0
+military_and.police_major,police major,V-TERM,approved,سمونیار,سرگرد,0,0,,0,3,0.0,too few uses in Afghan-audience news,no,1.0,0.6316,0,0,0,0,0,0,0,0,0,0,0,0
+finance_and_.income_tax,income tax,V-TERM,approved,مالیات بر عایدات,مالیات بر درآمد,0,0,,0,2,0.0,too few uses in Afghan-audience news,no,1.0,0.7764,0,0,0,0,0,0,0,0,0,0,0,0
+finance_and_.operating_budget,operating budget,V-TERM,approved,بودجهٔ عادی | بودجه عادی,بودجهٔ جاری,0,0,,0,2,0.0,too few uses in Afghan-audience news,no,1.0,0.7764,0,0,0,0,0,0,0,0,0,0,0,0
+finance_and_.development_budget,development budget,V-TERM,approved,بودجهٔ انکشافی | بودجه انکشافی,بودجهٔ عمرانی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+finance_and_.billion,billion,V-LEX,approved,بیلیون | میلیارد,میلیارد,0,0,,0,0,,no countable pair,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+finance_and_.limited_liability_company,limited liability company,V-TERM,approved,شرکت محدودالمسئولیت | محدودالمسئولیت | محدود المسئولیت,شرکت با مسئولیت محدود,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+state_instit.ministry_of_borders_and_tribal_affairs,Ministry of Borders and Tribal Affairs,V-INST,approved,وزارت امور سرحدات و قبایل | وزارت سرحدات، اقوام و قبایل,,0,0,,0,0,,no countable pair,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+state_instit.supreme_audit_institution,supreme audit institution,V-NE,approved,اداره عالی تفتیش | ادارۀ عالی تفتیش,دیوان محاسبات کشور,0,0,,0,4,0.0,too few uses in Afghan-audience news,no,1.0,0.5271,0,0,0,0,0,0,0,0,0,0,0,0
+state_instit.civil_service_commission,civil service commission,V-NE,approved,کمیسیون مستقل اصلاحات اداری و خدمات ملکی,سازمان اداری و استخدامی کشور,0,0,,0,11,0.0,too few uses in Afghan-audience news,no,1.0,0.2384,0,0,0,0,0,0,0,0,0,0,0,0
+state_instit.passport_authority,passport authority,V-NE,approved,ریاست عمومی پاسپورت,پلیس مهاجرت و گذرنامه,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+identity_and.death_certificate,death certificate,V-TERM,approved,پارچهٔ فوتی | پارچه فوتی | پارچه‌های فوتی,گواهی فوت,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+titles_and_l.respectful_sahib_after_a_name_or_title,respectful 'sahib' after a name or title,V-REG,approved,وزیر صاحب | رئیس صاحب,,0,0,,0,0,,no countable pair,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+elections_an.constituency,constituency,V-TERM,approved,حوزهٔ انتخاباتی | حوزه انتخاباتی,حوزهٔ انتخابیه | حوزه انتخابیه,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+health.pathology,pathology,V-TERM,approved,پتالوژی | پتولوژی,پاتولوژی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+health.endoscopy,endoscopy,V-TERM,approved,اندوسکوپی,آندوسکوپی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+health.ultrasound_scan,ultrasound scan,V-TERM,approved,التراسوند | التراساوند,سونوگرافی,0,0,,0,2,0.0,too few uses in Afghan-audience news,no,1.0,0.7764,0,0,0,0,0,0,0,0,0,0,0,0
+health.chlorine,chlorine,V-TERM,approved,کلورین,کلر | کلرزنی,0,0,,0,4,0.0,too few uses in Afghan-audience news,no,1.0,0.5271,0,0,0,0,0,0,0,0,0,0,0,0
+health.tonsil,tonsil,V-TERM,approved,تانسل,لوزه,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+health.gum_of_the_mouth,gum (of the mouth),V-TERM,approved,بیره,لثه,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+health.cutaneous_leishmaniasis,cutaneous leishmaniasis,V-TERM,approved,سالدانه,سالک,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+health.typhoid,typhoid,V-TERM,approved,محرقه,حصبه | تیفوئید,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+education.academic_department,academic department,V-TERM,approved,دیپارتمنت | دیپارتمنت‌ها,گروه آموزشی,0,0,,0,3,0.0,too few uses in Afghan-audience news,no,1.0,0.6316,0,0,0,0,0,0,0,0,0,0,0,0
+education.full_professor_academic_rank,full professor (academic rank),V-INST,approved,پوهاند,استاد تمام,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+education.kindergarten_preschool,"kindergarten, preschool",V-INST,approved,کودکستان,مهد کودک | پیش‌دبستانی,0,0,,3,12,0.2,too few uses in Afghan-audience news,no,1.0,0.4398,0,0,0,0,0,0,0,0,0,0,0,0
+education.bachelor_s_final_paper,bachelor's final paper,V-TERM,approved,مونوگراف,پایان‌نامه,0,0,,0,4,0.0,too few uses in Afghan-audience news,no,1.0,0.5271,0,0,0,0,0,0,0,0,0,0,0,0
+education.symposium,symposium,V-LEX,approved,سمپوزیم,سمپوزیوم,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+education.veterinary_science,veterinary science,V-TERM,approved,وترنری,دامپزشکی,0,0,,0,18,0.0,too few uses in Afghan-audience news,no,1.0,0.1533,0,0,0,0,0,0,0,0,0,0,0,0
+education.chalk,chalk,V-LEX,approved,تباشیر,گچ,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+education.professor_title,professor (title),V-LEX,approved,پروفیسور,پروفسور,0,0,,0,10,0.0,too few uses in Afghan-audience news,no,1.0,0.2589,0,0,0,0,0,0,0,0,0,0,0,0
+technology.printer,printer,V-TERM,approved,پرنتر,چاپگر | پرینتر,0,0,,0,2,0.0,too few uses in Afghan-audience news,no,1.0,0.7764,0,0,0,0,0,0,0,0,0,0,0,0
+technology.battery,battery,V-LEX,approved,بتری,باتری | باطری,0,0,,0,20,0.0,too few uses in Afghan-audience news,no,1.0,0.1391,0,0,0,0,0,0,0,0,0,0,0,0
+transport.lubricants,lubricants,V-LEX,approved,روغنیات,روانکار | روغن‌ها,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.room,room,V-LEX,approved,اتاق | اطاق,اتاق,0,0,,0,0,,no countable pair,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.electric_fan,electric fan,V-LEX,approved,پکه,پنکه,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.elevator,elevator,V-LEX,approved,لفت,آسانسور,0,0,,0,3,0.0,too few uses in Afghan-audience news,no,1.0,0.6316,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.teapot,teapot,V-LEX,approved,چاینک,قوری,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.balloon,balloon,V-LEX,approved,پوقانه,بادکنک,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.tray,tray,V-LEX,approved,پتنوس,سینی,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.mandarin,mandarin,V-LEX,approved,کینو,نارنگی,0,0,,0,14,0.0,too few uses in Afghan-audience news,no,1.0,0.1926,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.banana,banana,V-LEX,approved,کیله,موز,0,0,,0,6,0.0,too few uses in Afghan-audience news,no,1.0,0.393,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.pear,pear,V-LEX,approved,ناک,گلابی,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.cauliflower,cauliflower,V-LEX,approved,گلپی,گل‌کلم,0,0,,0,16,0.0,too few uses in Afghan-audience news,no,1.0,0.1707,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.chocolate_candy,"chocolate, candy",V-LEX,approved,چاکلیت | چاکلت,شکلات,0,0,,0,11,0.0,too few uses in Afghan-audience news,no,1.0,0.2384,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.strawberry,strawberry,V-LEX,approved,توت زمینی,توت‌فرنگی,0,0,,0,2,0.0,too few uses in Afghan-audience news,no,1.0,0.7764,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.pastry_cookie,"pastry, cookie",V-LEX,approved,کلچه,کلوچه,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.suit,suit,V-LEX,approved,دریشی,کت و شلوار,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.overcoat,overcoat,V-LEX,approved,بالاپوش,پالتو,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.sandals,sandals,V-LEX,approved,چپلی | چپلک,دمپایی | صندل,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.cousin_father_s_brother_s_child,cousin (father's brother's child),V-LEX,approved,بچه کاکا | پسر کاکا | دختر کاکا,پسرعمو | دخترعمو,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.cousin_mother_s_brother_s_child,cousin (mother's brother's child),V-LEX,approved,بچه ماما | پسر ماما | دختر ماما,پسردایی | دختردایی,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.wife_s_brother,wife's brother,V-LEX,approved,خسربره,برادرزن,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.sister_s_husband,sister's husband,V-LEX,approved,یازنه | یزنه,شوهرخواهر,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.husband_s_brother,husband's brother,V-LEX,approved,ایور,برادرشوهر,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.husband_s_sister,husband's sister,V-LEX,approved,ننو,خواهرشوهر,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.wife_s_sister,wife's sister,V-LEX,approved,خیاشنه,خواهرزن,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.brother_s_wife,brother's wife,V-LEX,approved,ینگه,زن‌برادر | زن‌داداش,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.co_wife,co-wife,V-LEX,approved,انباق,هوو,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+everyday.husband_of_wife_s_sister,husband of wife's sister,V-LEX,approved,باجه,باجناق,0,0,,2,0,1.0,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0
+work.curriculum_vitae,curriculum vitae,V-LEX,approved,خلص سوانح | سی‌وی,رزومه,0,0,,0,1,0.0,too few uses in Afghan-audience news,no,1.0,0.95,0,0,0,0,0,0,0,0,0,0,0,0
+work.street_cleaner,street cleaner,V-LEX,approved,صفاکار | صفاکاران,رفتگر | رفتگران | پاکبان | پاکبانان,0,0,,0,2,0.0,too few uses in Afghan-audience news,no,1.0,0.7764,0,0,0,0,0,0,0,0,0,0,0,0
+work.accountant,accountant,V-LEX,approved,محاسب | محاسبان,حسابدار | حسابداران,0,0,,0,4,0.0,too few uses in Afghan-audience news,no,1.0,0.5271,0,0,0,0,0,0,0,0,0,0,0,0
+time_measure.dozen,dozen,V-LEX,approved,درجن,دوجین,0,0,,0,0,,too few uses in Afghan-audience news,no,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0

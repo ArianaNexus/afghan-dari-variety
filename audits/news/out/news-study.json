@@ -1,0 +1,1012 @@
+{
+ "collected": "2026-12-29",
+ "lexicon_hash": "e5c803216b8f3675",
+ "lexicon_entries": 830,
+ "rules": {
+  "form_min_uses": 10,
+  "form_min_outlets": 3,
+  "form_max_rate_per_million": 10.0,
+  "pair_max_share_upper_bound": 0.1,
+  "describe_min_uses": 10,
+  "describe_cut": 0.05,
+  "min_paragraph_tokens": 15,
+  "pashto_letter_share_excluded_above": 0.004
+ },
+ "outlets": {
+  "azadi": {
+   "name": "Radio Azadi (RFE/RL, Dari)",
+   "audience": "afghan",
+   "articles": 470,
+   "paragraphs": 4324,
+   "tokens": 151085,
+   "zwnj_per_1000_tokens": 83.2,
+   "dated_articles": 470,
+   "first_date": "2026-11-26",
+   "last_date": "2026-12-28"
+  },
+  "voa_dari": {
+   "name": "VOA Dari",
+   "audience": "afghan",
+   "articles": 565,
+   "paragraphs": 6077,
+   "tokens": 238165,
+   "zwnj_per_1000_tokens": 56.8,
+   "dated_articles": 565,
+   "first_date": "2026-11-06",
+   "last_date": "2026-12-26"
+  },
+  "hasht_e_subh": {
+   "name": "Hasht-e Subh (8am.media)",
+   "audience": "afghan",
+   "articles": 589,
+   "paragraphs": 5335,
+   "tokens": 251654,
+   "zwnj_per_1000_tokens": 100.1,
+   "dated_articles": 589,
+   "first_date": "2026-12-15",
+   "last_date": "2026-12-29"
+  },
+  "etilaatroz": {
+   "name": "Etilaatroz",
+   "audience": "afghan",
+   "articles": 599,
+   "paragraphs": 6615,
+   "tokens": 300920,
+   "zwnj_per_1000_tokens": 100.2,
+   "dated_articles": 599,
+   "first_date": "2026-11-29",
+   "last_date": "2026-12-29"
+  },
+  "ariananews": {
+   "name": "Ariana News (Dari)",
+   "audience": "afghan",
+   "articles": 514,
+   "paragraphs": 4139,
+   "tokens": 142045,
+   "zwnj_per_1000_tokens": 75.7,
+   "dated_articles": 514,
+   "first_date": "2026-10-22",
+   "last_date": "2026-12-29"
+  },
+  "amu": {
+   "name": "Amu TV (Dari)",
+   "audience": "afghan",
+   "articles": 523,
+   "paragraphs": 7798,
+   "tokens": 275800,
+   "zwnj_per_1000_tokens": 90.8,
+   "dated_articles": 523,
+   "first_date": "2026-09-28",
+   "last_date": "2026-12-29"
+  },
+  "farda": {
+   "name": "Radio Farda (RFE/RL, Persian)",
+   "audience": "iranian",
+   "articles": 404,
+   "paragraphs": 5383,
+   "tokens": 209400,
+   "zwnj_per_1000_tokens": 77.6,
+   "dated_articles": 404,
+   "first_date": "2026-12-10",
+   "last_date": "2026-12-27"
+  },
+  "voa_farsi": {
+   "name": "VOA Farsi",
+   "audience": "iranian",
+   "articles": 598,
+   "paragraphs": 6138,
+   "tokens": 246517,
+   "zwnj_per_1000_tokens": 66.6,
+   "dated_articles": 598,
+   "first_date": "2026-12-08",
+   "last_date": "2026-12-28"
+  },
+  "hamshahri": {
+   "name": "Hamshahri Online",
+   "audience": "iranian",
+   "articles": 501,
+   "paragraphs": 4295,
+   "tokens": 233450,
+   "zwnj_per_1000_tokens": 74.4,
+   "dated_articles": 0,
+   "first_date": null,
+   "last_date": null
+  },
+  "mehr": {
+   "name": "Mehr News Agency",
+   "audience": "iranian",
+   "articles": 554,
+   "paragraphs": 4954,
+   "tokens": 290087,
+   "zwnj_per_1000_tokens": 70.8,
+   "dated_articles": 0,
+   "first_date": null,
+   "last_date": null
+  },
+  "asriran": {
+   "name": "Asr-e Iran",
+   "audience": "iranian",
+   "articles": 73,
+   "paragraphs": 822,
+   "tokens": 38460,
+   "zwnj_per_1000_tokens": 68.7,
+   "dated_articles": 0,
+   "first_date": null,
+   "last_date": null
+  }
+ },
+ "dropped": {
+  "azadi:pashto": 1,
+  "voa_dari:short": 35,
+  "etilaatroz:pashto": 1,
+  "ariananews:short": 73,
+  "ariananews:pashto": 13,
+  "farda:short": 2,
+  "voa_farsi:short": 2
+ },
+ "totals": {
+  "afghan": {
+   "articles": 3260,
+   "paragraphs": 34288,
+   "tokens": 1359669,
+   "zwnj_per_1000_tokens": 86.2
+  },
+  "iranian": {
+   "articles": 2130,
+   "paragraphs": 21592,
+   "tokens": 1017914,
+   "zwnj_per_1000_tokens": 71.9
+  }
+ },
+ "released_set": {
+  "strong_forms": {
+   "afghan": 132,
+   "iranian": 35
+  },
+  "strong_month_sets": [
+   "gregorian.afghan",
+   "solar.afghan",
+   "solar.iranian"
+  ],
+  "strong_forms_by_subtype": {
+   "afghan": {
+    "V-TERM": 46,
+    "V-LEX": 62,
+    "V-REG": 6,
+    "V-NE": 15,
+    "V-ORTH": 3
+   },
+   "iranian": {
+    "V-LEX": 11,
+    "V-TERM": 9,
+    "V-NE": 14,
+    "V-REG": 1
+   }
+  },
+  "weak_forms": {
+   "afghan": 101,
+   "iranian": 275
+  },
+  "unattested_forms": {
+   "afghan": 894,
+   "iranian": 659
+  },
+  "untested_forms": {
+   "afghan": 122,
+   "iranian": 126
+  },
+  "shared_forms": 16,
+  "scored_pairs": 30
+ },
+ "month_sets": {
+  "solar.afghan": {
+   "own": 1367,
+   "own_outlets": 6,
+   "other": 1,
+   "other_rate_upper_per_million": 4.66,
+   "share_in_other_news_upper": 0.0015,
+   "strength": "strong"
+  },
+  "solar.iranian": {
+   "own": 3250,
+   "own_outlets": 5,
+   "other": 1,
+   "other_rate_upper_per_million": 3.49,
+   "share_in_other_news_upper": 0.0035,
+   "strength": "strong"
+  },
+  "gregorian.afghan": {
+   "own": 2823,
+   "own_outlets": 6,
+   "other": 1,
+   "other_rate_upper_per_million": 4.66,
+   "share_in_other_news_upper": 0.0057,
+   "strength": "strong"
+  },
+  "gregorian.iranian": {
+   "own": 827,
+   "own_outlets": 5,
+   "other": 592,
+   "other_rate_upper_per_million": 466.0,
+   "share_in_other_news_upper": 0.1844,
+   "strength": "weak"
+  }
+ },
+ "month_pairs_pooled": {
+  "solar": {
+   "afghan": {
+    "A": 1367,
+    "B": 1
+   },
+   "iranian": {
+    "A": 1,
+    "B": 3250
+   }
+  },
+  "gregorian": {
+   "afghan": {
+    "A": 2823,
+    "B": 592
+   },
+   "iranian": {
+    "A": 1,
+    "B": 827
+   }
+  }
+ },
+ "pair_groups": {
+  "too few uses in Afghan-audience news": 358,
+  "form B is the majority in Afghan-audience news": 177,
+  "kept apart on both sides": 43,
+  "divided in Afghan-audience news": 138,
+  "kept apart in Afghan-audience news; too few uses in Iranian-audience news": 30,
+  "form A is also in Iranian use": 27,
+  "no countable pair": 33
+ },
+ "validation_split_half": {
+  "paragraph": {
+   "afghan": {
+    "units": 17472,
+    "determinable": 6234,
+    "coverage": 0.3568,
+    "own_label": 6210,
+    "other_label": 12,
+    "mixed": 12,
+    "own_share_of_determinable": 0.9962,
+    "own_ci95": [
+     0.9943,
+     0.9974
+    ],
+    "own_rate": 0.35543,
+    "own_rate_ci95": [
+     0.34836,
+     0.36255
+    ],
+    "other_rate": 0.00069,
+    "other_rate_ci95": [
+     0.00039,
+     0.0012
+    ]
+   },
+   "iranian": {
+    "units": 10997,
+    "determinable": 2561,
+    "coverage": 0.2329,
+    "own_label": 2526,
+    "other_label": 30,
+    "mixed": 5,
+    "own_share_of_determinable": 0.9863,
+    "own_ci95": [
+     0.9811,
+     0.9902
+    ],
+    "own_rate": 0.2297,
+    "own_rate_ci95": [
+     0.22193,
+     0.23765
+    ],
+    "other_rate": 0.00273,
+    "other_rate_ci95": [
+     0.00191,
+     0.00389
+    ]
+   },
+   "precision_afghan-marked": {
+    "correct": 6210,
+    "labeled": 6240,
+    "precision": 0.9952,
+    "ci95": [
+     0.9931,
+     0.9966
+    ]
+   },
+   "precision_iranian-marked": {
+    "correct": 2526,
+    "labeled": 2538,
+    "precision": 0.9953,
+    "ci95": [
+     0.9918,
+     0.9973
+    ]
+   },
+   "iranian_marked_precision_at_prevalence": {
+    "0.02": 0.8722,
+    "0.05": 0.9462,
+    "0.1": 0.9738,
+    "0.5": 0.997
+   }
+  },
+  "article": {
+   "afghan": {
+    "units": 1628,
+    "determinable": 1498,
+    "coverage": 0.9201,
+    "own_label": 1492,
+    "other_label": 1,
+    "mixed": 5,
+    "own_share_of_determinable": 0.996,
+    "own_ci95": [
+     0.9913,
+     0.9982
+    ],
+    "own_rate": 0.91646,
+    "own_rate_ci95": [
+     0.90202,
+     0.92894
+    ],
+    "other_rate": 0.00061,
+    "other_rate_ci95": [
+     0.00011,
+     0.00347
+    ]
+   },
+   "iranian": {
+    "units": 1064,
+    "determinable": 774,
+    "coverage": 0.7274,
+    "own_label": 762,
+    "other_label": 8,
+    "mixed": 4,
+    "own_share_of_determinable": 0.9845,
+    "own_ci95": [
+     0.9731,
+     0.9911
+    ],
+    "own_rate": 0.71617,
+    "own_rate_ci95": [
+     0.68833,
+     0.74244
+    ],
+    "other_rate": 0.00752,
+    "other_rate_ci95": [
+     0.00381,
+     0.01477
+    ]
+   },
+   "precision_afghan-marked": {
+    "correct": 1492,
+    "labeled": 1500,
+    "precision": 0.9947,
+    "ci95": [
+     0.9895,
+     0.9973
+    ]
+   },
+   "precision_iranian-marked": {
+    "correct": 762,
+    "labeled": 763,
+    "precision": 0.9987,
+    "ci95": [
+     0.9926,
+     0.9998
+    ]
+   },
+   "iranian_marked_precision_at_prevalence": {
+    "0.02": 0.9597,
+    "0.05": 0.984,
+    "0.1": 0.9923,
+    "0.5": 0.9991
+   }
+  },
+  "paragraph_table": {
+   "afghan": {
+    "afghan-marked": 6210,
+    "unmarked": 11238,
+    "iranian-marked": 12,
+    "mixed": 12
+   },
+   "iranian": {
+    "iranian-marked": 2526,
+    "unmarked": 8436,
+    "mixed": 5,
+    "afghan-marked": 30
+   }
+  },
+  "article_table": {
+   "afghan": {
+    "afghan-marked": 1492,
+    "unmarked": 130,
+    "mixed": 5,
+    "iranian-marked": 1
+   },
+   "iranian": {
+    "iranian-marked": 762,
+    "unmarked": 290,
+    "mixed": 4,
+    "afghan-marked": 8
+   }
+  },
+  "by_outlet_paragraph": {
+   "azadi": {
+    "afghan-marked": 1036,
+    "unmarked": 1208,
+    "iranian-marked": 1,
+    "mixed": 2
+   },
+   "voa_dari": {
+    "afghan-marked": 1491,
+    "unmarked": 1560,
+    "mixed": 2
+   },
+   "hasht_e_subh": {
+    "unmarked": 1903,
+    "afghan-marked": 820,
+    "mixed": 2
+   },
+   "etilaatroz": {
+    "unmarked": 2299,
+    "afghan-marked": 1060,
+    "iranian-marked": 4,
+    "mixed": 3
+   },
+   "ariananews": {
+    "afghan-marked": 740,
+    "unmarked": 1260,
+    "mixed": 1
+   },
+   "amu": {
+    "afghan-marked": 1063,
+    "unmarked": 3008,
+    "iranian-marked": 7,
+    "mixed": 2
+   },
+   "farda": {
+    "iranian-marked": 615,
+    "unmarked": 2095
+   },
+   "voa_farsi": {
+    "iranian-marked": 907,
+    "unmarked": 2107,
+    "mixed": 1,
+    "afghan-marked": 1
+   },
+   "hamshahri": {
+    "unmarked": 1838,
+    "iranian-marked": 298,
+    "afghan-marked": 25,
+    "mixed": 1
+   },
+   "mehr": {
+    "unmarked": 2014,
+    "iranian-marked": 650,
+    "mixed": 3,
+    "afghan-marked": 4
+   },
+   "asriran": {
+    "unmarked": 382,
+    "iranian-marked": 56
+   }
+  },
+  "strong_forms_used": {
+   "afghan": 76,
+   "iranian": 17,
+   "month_sets": [
+    "gregorian.afghan",
+    "solar.afghan",
+    "solar.iranian"
+   ]
+  },
+  "wrong_side_flags": {
+   "afghan": [
+    {
+     "form": "آموزش عالی",
+     "uses": 10
+    },
+    {
+     "form": "مصدوم",
+     "uses": 4
+    },
+    {
+     "form": "دلار",
+     "uses": 2
+    },
+    {
+     "form": "بیمارستان",
+     "uses": 2
+    },
+    {
+     "form": "وزارت دادگستری",
+     "uses": 2
+    },
+    {
+     "form": "ویدئویی",
+     "uses": 1
+    },
+    {
+     "form": "month: شهریورماه",
+     "uses": 1
+    },
+    {
+     "form": "پلیس",
+     "uses": 1
+    },
+    {
+     "form": "وزارت کشور",
+     "uses": 1
+    },
+    {
+     "form": "اداره کل",
+     "uses": 1
+    }
+   ],
+   "iranian": [
+    {
+     "form": "امریکا",
+     "uses": 33
+    },
+    {
+     "form": "دوا",
+     "uses": 2
+    },
+    {
+     "form": "تجارتی",
+     "uses": 1
+    },
+    {
+     "form": "محاکم",
+     "uses": 1
+    },
+    {
+     "form": "جواز",
+     "uses": 1
+    },
+    {
+     "form": "month: اسد",
+     "uses": 1
+    },
+    {
+     "form": "پلان",
+     "uses": 1
+    },
+    {
+     "form": "ولایتی",
+     "uses": 1
+    },
+    {
+     "form": "زراعت",
+     "uses": 1
+    },
+    {
+     "form": "مسوولان",
+     "uses": 1
+    },
+    {
+     "form": "معلومات",
+     "uses": 1
+    },
+    {
+     "form": "والی",
+     "uses": 1
+    }
+   ]
+  }
+ },
+ "validation_prior_strengths": {
+  "paragraph": {
+   "afghan": {
+    "units": 17472,
+    "determinable": 8154,
+    "coverage": 0.4667,
+    "own_label": 5931,
+    "other_label": 1305,
+    "mixed": 918,
+    "own_share_of_determinable": 0.7274,
+    "own_ci95": [
+     0.7176,
+     0.7369
+    ],
+    "own_rate": 0.33946,
+    "own_rate_ci95": [
+     0.33247,
+     0.34651
+    ],
+    "other_rate": 0.07469,
+    "other_rate_ci95": [
+     0.07089,
+     0.07868
+    ]
+   },
+   "iranian": {
+    "units": 10997,
+    "determinable": 5676,
+    "coverage": 0.5161,
+    "own_label": 4331,
+    "other_label": 659,
+    "mixed": 686,
+    "own_share_of_determinable": 0.763,
+    "own_ci95": [
+     0.7518,
+     0.7739
+    ],
+    "own_rate": 0.39383,
+    "own_rate_ci95": [
+     0.38474,
+     0.403
+    ],
+    "other_rate": 0.05993,
+    "other_rate_ci95": [
+     0.05564,
+     0.06452
+    ]
+   },
+   "precision_afghan-marked": {
+    "correct": 5931,
+    "labeled": 6590,
+    "precision": 0.9,
+    "ci95": [
+     0.8925,
+     0.907
+    ]
+   },
+   "precision_iranian-marked": {
+    "correct": 4331,
+    "labeled": 5636,
+    "precision": 0.7685,
+    "ci95": [
+     0.7573,
+     0.7793
+    ]
+   },
+   "iranian_marked_precision_at_prevalence": {
+    "0.02": 0.0972,
+    "0.05": 0.2172,
+    "0.1": 0.3694,
+    "0.5": 0.8406
+   }
+  },
+  "article": {
+   "afghan": {
+    "units": 1628,
+    "determinable": 1586,
+    "coverage": 0.9742,
+    "own_label": 1095,
+    "other_label": 113,
+    "mixed": 378,
+    "own_share_of_determinable": 0.6904,
+    "own_ci95": [
+     0.6672,
+     0.7127
+    ],
+    "own_rate": 0.6726,
+    "own_rate_ci95": [
+     0.64943,
+     0.69497
+    ],
+    "other_rate": 0.06941,
+    "other_rate_ci95": [
+     0.05805,
+     0.0828
+    ]
+   },
+   "iranian": {
+    "units": 1064,
+    "determinable": 1033,
+    "coverage": 0.9709,
+    "own_label": 754,
+    "other_label": 58,
+    "mixed": 221,
+    "own_share_of_determinable": 0.7299,
+    "own_ci95": [
+     0.702,
+     0.7561
+    ],
+    "own_rate": 0.70865,
+    "own_rate_ci95": [
+     0.68063,
+     0.73516
+    ],
+    "other_rate": 0.05451,
+    "other_rate_ci95": [
+     0.0424,
+     0.06982
+    ]
+   },
+   "precision_afghan-marked": {
+    "correct": 1095,
+    "labeled": 1153,
+    "precision": 0.9497,
+    "ci95": [
+     0.9355,
+     0.9609
+    ]
+   },
+   "precision_iranian-marked": {
+    "correct": 754,
+    "labeled": 867,
+    "precision": 0.8697,
+    "ci95": [
+     0.8456,
+     0.8905
+    ]
+   },
+   "iranian_marked_precision_at_prevalence": {
+    "0.02": 0.1724,
+    "0.05": 0.3495,
+    "0.1": 0.5315,
+    "0.5": 0.9108
+   }
+  },
+  "strong_forms_used": {
+   "afghan": 589,
+   "iranian": 464
+  }
+ },
+ "leave_one_outlet_out": {
+  "amu": {
+   "side": "afghan",
+   "paragraphs": 7798,
+   "determinable": 1793,
+   "own": 1763,
+   "other": 25,
+   "mixed": 5,
+   "own_share": 0.9833,
+   "other_rate": 0.00321,
+   "articles": 523,
+   "articles_determinable": 427,
+   "articles_own": 414,
+   "articles_own_share": 0.9696,
+   "articles_other": 8,
+   "articles_mixed": 5
+  },
+  "ariananews": {
+   "side": "afghan",
+   "paragraphs": 4139,
+   "determinable": 1308,
+   "own": 1305,
+   "other": 1,
+   "mixed": 2,
+   "own_share": 0.9977,
+   "other_rate": 0.00024,
+   "articles": 514,
+   "articles_determinable": 415,
+   "articles_own": 415,
+   "articles_own_share": 1.0,
+   "articles_other": 0,
+   "articles_mixed": 0
+  },
+  "asriran": {
+   "side": "iranian",
+   "paragraphs": 822,
+   "determinable": 150,
+   "own": 147,
+   "other": 2,
+   "mixed": 1,
+   "own_share": 0.98,
+   "other_rate": 0.00243,
+   "articles": 73,
+   "articles_determinable": 42,
+   "articles_own": 42,
+   "articles_own_share": 1.0,
+   "articles_other": 0,
+   "articles_mixed": 0
+  },
+  "azadi": {
+   "side": "afghan",
+   "paragraphs": 4324,
+   "determinable": 1844,
+   "own": 1836,
+   "other": 6,
+   "mixed": 2,
+   "own_share": 0.9957,
+   "other_rate": 0.00139,
+   "articles": 470,
+   "articles_determinable": 456,
+   "articles_own": 452,
+   "articles_own_share": 0.9912,
+   "articles_other": 1,
+   "articles_mixed": 3
+  },
+  "etilaatroz": {
+   "side": "afghan",
+   "paragraphs": 6615,
+   "determinable": 1885,
+   "own": 1834,
+   "other": 37,
+   "mixed": 14,
+   "own_share": 0.9729,
+   "other_rate": 0.00559,
+   "articles": 599,
+   "articles_determinable": 579,
+   "articles_own": 561,
+   "articles_own_share": 0.9689,
+   "articles_other": 3,
+   "articles_mixed": 15
+  },
+  "farda": {
+   "side": "iranian",
+   "paragraphs": 5383,
+   "determinable": 1266,
+   "own": 1255,
+   "other": 11,
+   "mixed": 0,
+   "own_share": 0.9913,
+   "other_rate": 0.00204,
+   "articles": 404,
+   "articles_determinable": 353,
+   "articles_own": 350,
+   "articles_own_share": 0.9915,
+   "articles_other": 1,
+   "articles_mixed": 2
+  },
+  "hamshahri": {
+   "side": "iranian",
+   "paragraphs": 4295,
+   "determinable": 670,
+   "own": 650,
+   "other": 15,
+   "mixed": 5,
+   "own_share": 0.9701,
+   "other_rate": 0.00349,
+   "articles": 501,
+   "articles_determinable": 261,
+   "articles_own": 250,
+   "articles_own_share": 0.9579,
+   "articles_other": 8,
+   "articles_mixed": 3
+  },
+  "hasht_e_subh": {
+   "side": "afghan",
+   "paragraphs": 5335,
+   "determinable": 1330,
+   "own": 1325,
+   "other": 2,
+   "mixed": 3,
+   "own_share": 0.9962,
+   "other_rate": 0.00037,
+   "articles": 589,
+   "articles_determinable": 516,
+   "articles_own": 514,
+   "articles_own_share": 0.9961,
+   "articles_other": 0,
+   "articles_mixed": 2
+  },
+  "mehr": {
+   "side": "iranian",
+   "paragraphs": 4954,
+   "determinable": 1455,
+   "own": 1450,
+   "other": 3,
+   "mixed": 2,
+   "own_share": 0.9966,
+   "other_rate": 0.00061,
+   "articles": 554,
+   "articles_determinable": 407,
+   "articles_own": 406,
+   "articles_own_share": 0.9975,
+   "articles_other": 1,
+   "articles_mixed": 0
+  },
+  "voa_dari": {
+   "side": "afghan",
+   "paragraphs": 6077,
+   "determinable": 2386,
+   "own": 2382,
+   "other": 3,
+   "mixed": 1,
+   "own_share": 0.9983,
+   "other_rate": 0.00049,
+   "articles": 565,
+   "articles_determinable": 549,
+   "articles_own": 548,
+   "articles_own_share": 0.9982,
+   "articles_other": 0,
+   "articles_mixed": 1
+  },
+  "voa_farsi": {
+   "side": "iranian",
+   "paragraphs": 6138,
+   "determinable": 1795,
+   "own": 1791,
+   "other": 1,
+   "mixed": 3,
+   "own_share": 0.9978,
+   "other_rate": 0.00016,
+   "articles": 598,
+   "articles_determinable": 555,
+   "articles_own": 555,
+   "articles_own_share": 1.0,
+   "articles_other": 0,
+   "articles_mixed": 0
+  }
+ },
+ "rule_sensitivity": [
+  {
+   "max_rate_per_million": 10.0,
+   "min_outlets": 3,
+   "max_share": 0.1,
+   "strong_afghan": 76,
+   "strong_iranian": 17,
+   "other_rate_afghan_side": 0.00069,
+   "other_rate_iranian_side": 0.00273,
+   "own_rate_afghan_side": 0.35543,
+   "own_rate_iranian_side": 0.2297,
+   "precision_afghan": 0.9952,
+   "precision_iranian": 0.9953
+  },
+  {
+   "max_rate_per_million": 10.0,
+   "min_outlets": 2,
+   "max_share": 0.1,
+   "strong_afghan": 80,
+   "strong_iranian": 17,
+   "other_rate_afghan_side": 0.00069,
+   "other_rate_iranian_side": 0.00273,
+   "own_rate_afghan_side": 0.3576,
+   "own_rate_iranian_side": 0.2297,
+   "precision_afghan": 0.9952,
+   "precision_iranian": 0.9953
+  },
+  {
+   "max_rate_per_million": 20.0,
+   "min_outlets": 3,
+   "max_share": 0.1,
+   "strong_afghan": 81,
+   "strong_iranian": 18,
+   "other_rate_afghan_side": 0.00069,
+   "other_rate_iranian_side": 0.00482,
+   "own_rate_afghan_side": 0.36372,
+   "own_rate_iranian_side": 0.23916,
+   "precision_afghan": 0.9917,
+   "precision_iranian": 0.9955
+  },
+  {
+   "max_rate_per_million": 50.0,
+   "min_outlets": 3,
+   "max_share": 0.1,
+   "strong_afghan": 82,
+   "strong_iranian": 21,
+   "other_rate_afghan_side": 0.00229,
+   "other_rate_iranian_side": 0.00537,
+   "own_rate_afghan_side": 0.38399,
+   "own_rate_iranian_side": 0.35901,
+   "precision_afghan": 0.9913,
+   "precision_iranian": 0.99
+  },
+  {
+   "max_rate_per_million": 10.0,
+   "min_outlets": 3,
+   "max_share": 0.2,
+   "strong_afghan": 96,
+   "strong_iranian": 31,
+   "other_rate_afghan_side": 0.00143,
+   "other_rate_iranian_side": 0.00291,
+   "own_rate_afghan_side": 0.3687,
+   "own_rate_iranian_side": 0.24097,
+   "precision_afghan": 0.9951,
+   "precision_iranian": 0.9907
+  },
+  {
+   "max_rate_per_million": 10.0,
+   "min_outlets": 3,
+   "max_share": 1.0,
+   "strong_afghan": 132,
+   "strong_iranian": 51,
+   "other_rate_afghan_side": 0.00258,
+   "other_rate_iranian_side": 0.003,
+   "own_rate_afghan_side": 0.39303,
+   "own_rate_iranian_side": 0.25471,
+   "precision_afghan": 0.9952,
+   "precision_iranian": 0.9842
+  }
+ ]
+}
