@@ -1,0 +1,1483 @@
+{
+ "tool": "dari-variety-checker 0.1.0",
+ "normalization_spec_hash": "0ff2984ccfcd050b",
+ "lexicon": {
+  "name": "Afghan Dari Contrast Lexicon",
+  "version": "0.1",
+  "built": "2026-12-30",
+  "cldr_release": "release-49-1",
+  "counts": {
+   "entries": 830,
+   "by_status": {
+    "approved": 680,
+    "cldr": 150
+   },
+   "by_subtype": {
+    "V-CAL": 28,
+    "V-INST": 29,
+    "V-LEX": 270,
+    "V-NE": 176,
+    "V-ORTH": 1,
+    "V-REG": 27,
+    "V-TERM": 299
+   },
+   "forms": {
+    "afghan": 1346,
+    "iranian": 1175
+   },
+   "strong_forms": {
+    "afghan": 164,
+    "iranian": 48
+   },
+   "weak_forms": {
+    "afghan": 120,
+    "iranian": 319
+   },
+   "untested_forms": {
+    "afghan": 130,
+    "iranian": 133
+   },
+   "unattested_forms": {
+    "afghan": 932,
+    "iranian": 675
+   },
+   "locked_forms": 38,
+   "scored_pairs": 30,
+   "entries_with_trigger": {
+    "written": 115,
+    "generated": 420,
+    "cldr": 134
+   }
+  },
+  "lexicon_hash": "e5c803216b8f3675"
+ },
+ "lexicon_hash": "e5c803216b8f3675",
+ "lexicon_entries": 830,
+ "rules": {
+  "both_counts_as": 0.5,
+  "intervals": "percentile bootstrap over documents, 5,000 resamples"
+ },
+ "sacrebleu": "2.6.0",
+ "resources": {
+  "FLORES-200": {
+   "prs_label": "prs_Arab (Dari)",
+   "pes_label": "pes_Arab (Western Persian)",
+   "license": "CC BY-SA 4.0",
+   "domain": "Wikinews, Wikijunior, Wikivoyage",
+   "segments": 2009,
+   "documents": 562,
+   "document_unit": "source article (address in the metadata file)",
+   "dari_translator_ids": [],
+   "codepoints": {
+    "prs": {
+     "segments": 2009,
+     "tokens": 47682,
+     "chars": 235951,
+     "totals": {
+      "arabic_yeh_064A": 4,
+      "alef_maksura_0649": 0,
+      "arabic_kaf_0643": 3,
+      "zwnj_200C": 111,
+      "heh_yeh_above_06C0": 1,
+      "hamza_above_0654": 1,
+      "waw_hamza_0624": 26,
+      "pashto_letters": 0,
+      "digits_ascii": 1748,
+      "digits_arabic_indic_0660": 0,
+      "digits_ext_arabic_indic_06F0": 49,
+      "teh_marbuta_0629": 0,
+      "tatweel_0640": 0
+     },
+     "segments_with": {
+      "arabic_yeh_064A": 3,
+      "alef_maksura_0649": 0,
+      "arabic_kaf_0643": 2,
+      "zwnj_200C": 73,
+      "heh_yeh_above_06C0": 1,
+      "hamza_above_0654": 1,
+      "waw_hamza_0624": 25,
+      "pashto_letters": 0,
+      "digits_ascii": 394,
+      "digits_arabic_indic_0660": 0,
+      "digits_ext_arabic_indic_06F0": 12,
+      "teh_marbuta_0629": 0,
+      "tatweel_0640": 0
+     },
+     "zwnj_per_1000_tokens": 2.33
+    },
+    "pes": {
+     "segments": 2009,
+     "tokens": 49440,
+     "chars": 242850,
+     "totals": {
+      "arabic_yeh_064A": 13,
+      "alef_maksura_0649": 0,
+      "arabic_kaf_0643": 36,
+      "zwnj_200C": 3451,
+      "heh_yeh_above_06C0": 1,
+      "hamza_above_0654": 0,
+      "waw_hamza_0624": 17,
+      "pashto_letters": 0,
+      "digits_ascii": 1775,
+      "digits_arabic_indic_0660": 0,
+      "digits_ext_arabic_indic_06F0": 0,
+      "teh_marbuta_0629": 0,
+      "tatweel_0640": 0
+     },
+     "segments_with": {
+      "arabic_yeh_064A": 4,
+      "alef_maksura_0649": 0,
+      "arabic_kaf_0643": 20,
+      "zwnj_200C": 1457,
+      "heh_yeh_above_06C0": 1,
+      "hamza_above_0654": 0,
+      "waw_hamza_0624": 16,
+      "pashto_letters": 0,
+      "digits_ascii": 405,
+      "digits_arabic_indic_0660": 0,
+      "digits_ext_arabic_indic_06F0": 0,
+      "teh_marbuta_0629": 0,
+      "tatweel_0640": 0
+     },
+     "zwnj_per_1000_tokens": 69.8
+    }
+   },
+   "similarity": {
+    "chrf_corpus": 45.87,
+    "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+    "chrf_segment_mean": 45.72,
+    "chrf_segment_mean_ci95": [
+     45.16,
+     46.26
+    ],
+    "chrf_segment_median": 44.83,
+    "share_chrf_ge_90": 0.0015,
+    "share_chrf_ge_70": 0.0353,
+    "share_chrf_lt_40": 0.3499,
+    "identical_after_normalization": 1,
+    "identical_token_sequence": 2,
+    "token_jaccard_mean": 0.3901
+   },
+   "labels": {
+    "prs": {
+     "afghan-marked": {
+      "n": 396,
+      "share": 0.1971,
+      "ci95": [
+       0.1803,
+       0.2151
+      ]
+     },
+     "iranian-marked": {
+      "n": 9,
+      "share": 0.0045,
+      "ci95": [
+       0.0024,
+       0.0085
+      ]
+     },
+     "mixed": {
+      "n": 3,
+      "share": 0.0015,
+      "ci95": [
+       0.0005,
+       0.0044
+      ]
+     },
+     "unmarked": {
+      "n": 1601,
+      "share": 0.7969,
+      "ci95": [
+       0.7788,
+       0.8139
+      ]
+     },
+     "determinable": 408,
+     "iranian_or_mixed_of_determinable": {
+      "n": 12,
+      "share": 0.0294,
+      "ci95_documents": [
+       0.0102,
+       0.0512
+      ]
+     },
+     "afghan_or_mixed_of_determinable": {
+      "n": 399,
+      "share": 0.9779,
+      "ci95_documents": [
+       0.9593,
+       0.9928
+      ]
+     }
+    },
+    "pes": {
+     "afghan-marked": {
+      "n": 6,
+      "share": 0.003,
+      "ci95": [
+       0.0014,
+       0.0065
+      ]
+     },
+     "iranian-marked": {
+      "n": 108,
+      "share": 0.0538,
+      "ci95": [
+       0.0447,
+       0.0645
+      ]
+     },
+     "mixed": {
+      "n": 2,
+      "share": 0.001,
+      "ci95": [
+       0.0003,
+       0.0036
+      ]
+     },
+     "unmarked": {
+      "n": 1893,
+      "share": 0.9423,
+      "ci95": [
+       0.9312,
+       0.9516
+      ]
+     },
+     "determinable": 116,
+     "iranian_or_mixed_of_determinable": {
+      "n": 110,
+      "share": 0.9483,
+      "ci95_documents": [
+       0.9038,
+       0.9835
+      ]
+     },
+     "afghan_or_mixed_of_determinable": {
+      "n": 8,
+      "share": 0.069,
+      "ci95_documents": [
+       0.0261,
+       0.1204
+      ]
+     }
+    }
+   },
+   "largest_entry_prs": {
+    "entry": "geo.america",
+    "iranian_form_outcomes": 20.0
+   },
+   "opportunities": {
+    "prs": {
+     "scored": {
+      "opportunities": 193,
+      "decided": 130,
+      "afghan": 104,
+      "iranian": 26,
+      "both": 0,
+      "neither": 63,
+      "documents_with_decided": 94,
+      "iranian_share_of_decided": 0.2,
+      "ci95_documents": [
+       0.1308,
+       0.281
+      ],
+      "ci95_wilson_if_independent": [
+       0.1403,
+       0.2769
+      ]
+     },
+     "scored_without_america": {
+      "opportunities": 130,
+      "decided": 100,
+      "afghan": 94,
+      "iranian": 6,
+      "both": 0,
+      "neither": 30,
+      "documents_with_decided": 69,
+      "iranian_share_of_decided": 0.06,
+      "ci95_documents": [
+       0.0106,
+       0.1212
+      ],
+      "ci95_wilson_if_independent": [
+       0.0278,
+       0.1248
+      ]
+     },
+     "america_only": {
+      "opportunities": 63,
+      "decided": 30,
+      "afghan": 10,
+      "iranian": 20,
+      "both": 0,
+      "neither": 33,
+      "documents_with_decided": 29,
+      "iranian_share_of_decided": 0.6667,
+      "ci95_documents": [
+       0.4839,
+       0.8333
+      ],
+      "ci95_wilson_if_independent": [
+       0.4878,
+       0.8077
+      ]
+     },
+     "scored_written_or_cldr_trigger": {
+      "opportunities": 190,
+      "decided": 127,
+      "afghan": 103,
+      "iranian": 24,
+      "both": 0,
+      "neither": 63,
+      "documents_with_decided": 92,
+      "iranian_share_of_decided": 0.189,
+      "ci95_documents": [
+       0.121,
+       0.2689
+      ],
+      "ci95_wilson_if_independent": [
+       0.1304,
+       0.2658
+      ]
+     },
+     "scored_generated_trigger": {
+      "opportunities": 3,
+      "decided": 3,
+      "afghan": 1,
+      "iranian": 2,
+      "both": 0,
+      "neither": 0,
+      "documents_with_decided": 3,
+      "iranian_share_of_decided": 0.6667,
+      "ci95_documents": [
+       0.0,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.2077,
+       0.9385
+      ]
+     },
+     "all_pairs_with_trigger": {
+      "opportunities": 1398,
+      "decided": 910,
+      "afghan": 592,
+      "iranian": 311,
+      "both": 7,
+      "neither": 488,
+      "documents_with_decided": 354,
+      "iranian_share_of_decided": 0.3456,
+      "ci95_documents": [
+       0.3075,
+       0.3859
+      ],
+      "ci95_wilson_if_independent": [
+       0.3154,
+       0.3771
+      ]
+     }
+    },
+    "pes": {
+     "scored": {
+      "opportunities": 193,
+      "decided": 127,
+      "afghan": 0,
+      "iranian": 127,
+      "both": 0,
+      "neither": 66,
+      "documents_with_decided": 94,
+      "iranian_share_of_decided": 1.0,
+      "ci95_documents": [
+       1.0,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.9706,
+       1.0
+      ]
+     },
+     "scored_without_america": {
+      "opportunities": 130,
+      "decided": 94,
+      "afghan": 0,
+      "iranian": 94,
+      "both": 0,
+      "neither": 36,
+      "documents_with_decided": 67,
+      "iranian_share_of_decided": 1.0,
+      "ci95_documents": [
+       1.0,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.9607,
+       1.0
+      ]
+     },
+     "america_only": {
+      "opportunities": 63,
+      "decided": 33,
+      "afghan": 0,
+      "iranian": 33,
+      "both": 0,
+      "neither": 30,
+      "documents_with_decided": 31,
+      "iranian_share_of_decided": 1.0,
+      "ci95_documents": [
+       1.0,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.8957,
+       1.0
+      ]
+     },
+     "scored_written_or_cldr_trigger": {
+      "opportunities": 190,
+      "decided": 124,
+      "afghan": 0,
+      "iranian": 124,
+      "both": 0,
+      "neither": 66,
+      "documents_with_decided": 92,
+      "iranian_share_of_decided": 1.0,
+      "ci95_documents": [
+       1.0,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.97,
+       1.0
+      ]
+     },
+     "scored_generated_trigger": {
+      "opportunities": 3,
+      "decided": 3,
+      "afghan": 0,
+      "iranian": 3,
+      "both": 0,
+      "neither": 0,
+      "documents_with_decided": 3,
+      "iranian_share_of_decided": 1.0,
+      "ci95_documents": [
+       1.0,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.4385,
+       1.0
+      ]
+     },
+     "all_pairs_with_trigger": {
+      "opportunities": 1398,
+      "decided": 913,
+      "afghan": 32,
+      "iranian": 881,
+      "both": 0,
+      "neither": 485,
+      "documents_with_decided": 352,
+      "iranian_share_of_decided": 0.965,
+      "ci95_documents": [
+       0.9515,
+       0.9772
+      ],
+      "ci95_wilson_if_independent": [
+       0.9509,
+       0.9751
+      ]
+     }
+    }
+   },
+   "entries_with_opportunities": 276,
+   "scored_entries_with_decided_opportunities": 12,
+   "strong_flags_of_the_other_standard": {
+    "prs": [
+     {
+      "form": "لهستان",
+      "uses": 3
+     },
+     {
+      "form": "ژنرال",
+      "uses": 2
+     },
+     {
+      "form": "بزرگراه",
+      "uses": 2
+     },
+     {
+      "form": "ویدئو",
+      "uses": 2
+     },
+     {
+      "form": "پلیس",
+      "uses": 1
+     },
+     {
+      "form": "مصدوم",
+      "uses": 1
+     },
+     {
+      "form": "مغازه",
+      "uses": 1
+     }
+    ],
+    "pes": [
+     {
+      "form": "تجارتی",
+      "uses": 1
+     },
+     {
+      "form": "مارچ",
+      "uses": 1
+     },
+     {
+      "form": "قضیه",
+      "uses": 1
+     },
+     {
+      "form": "جزایی",
+      "uses": 1
+     },
+     {
+      "form": "جولای",
+      "uses": 1
+     },
+     {
+      "form": "قرضه",
+      "uses": 1
+     },
+     {
+      "form": "دوا",
+      "uses": 1
+     },
+     {
+      "form": "قریه",
+      "uses": 1
+     }
+    ]
+   }
+  },
+  "NTREX-128": {
+   "prs_label": "prs (Dari)",
+   "pes_label": "fas (Persian)",
+   "license": "CC BY-SA 4.0",
+   "domain": "news (WMT19 test set)",
+   "segments": 1997,
+   "documents": 125,
+   "document_unit": "block of 16 consecutive sentences (the files carry no document identifiers)",
+   "dari_translator_ids": [],
+   "codepoints": {
+    "prs": {
+     "segments": 1997,
+     "tokens": 49249,
+     "chars": 242536,
+     "totals": {
+      "arabic_yeh_064A": 6,
+      "alef_maksura_0649": 0,
+      "arabic_kaf_0643": 69,
+      "zwnj_200C": 0,
+      "heh_yeh_above_06C0": 0,
+      "hamza_above_0654": 0,
+      "waw_hamza_0624": 26,
+      "pashto_letters": 1,
+      "digits_ascii": 1683,
+      "digits_arabic_indic_0660": 0,
+      "digits_ext_arabic_indic_06F0": 0,
+      "teh_marbuta_0629": 0,
+      "tatweel_0640": 0
+     },
+     "segments_with": {
+      "arabic_yeh_064A": 3,
+      "alef_maksura_0649": 0,
+      "arabic_kaf_0643": 20,
+      "zwnj_200C": 0,
+      "heh_yeh_above_06C0": 0,
+      "hamza_above_0654": 0,
+      "waw_hamza_0624": 26,
+      "pashto_letters": 1,
+      "digits_ascii": 450,
+      "digits_arabic_indic_0660": 0,
+      "digits_ext_arabic_indic_06F0": 0,
+      "teh_marbuta_0629": 0,
+      "tatweel_0640": 0
+     },
+     "zwnj_per_1000_tokens": 0.0
+    },
+    "pes": {
+     "segments": 1997,
+     "tokens": 49771,
+     "chars": 243339,
+     "totals": {
+      "arabic_yeh_064A": 21,
+      "alef_maksura_0649": 0,
+      "arabic_kaf_0643": 13,
+      "zwnj_200C": 1815,
+      "heh_yeh_above_06C0": 1,
+      "hamza_above_0654": 1,
+      "waw_hamza_0624": 21,
+      "pashto_letters": 0,
+      "digits_ascii": 1122,
+      "digits_arabic_indic_0660": 0,
+      "digits_ext_arabic_indic_06F0": 515,
+      "teh_marbuta_0629": 0,
+      "tatweel_0640": 23
+     },
+     "segments_with": {
+      "arabic_yeh_064A": 6,
+      "alef_maksura_0649": 0,
+      "arabic_kaf_0643": 4,
+      "zwnj_200C": 967,
+      "heh_yeh_above_06C0": 1,
+      "hamza_above_0654": 1,
+      "waw_hamza_0624": 21,
+      "pashto_letters": 0,
+      "digits_ascii": 301,
+      "digits_arabic_indic_0660": 0,
+      "digits_ext_arabic_indic_06F0": 137,
+      "teh_marbuta_0629": 0,
+      "tatweel_0640": 18
+     },
+     "zwnj_per_1000_tokens": 36.47
+    }
+   },
+   "similarity": {
+    "chrf_corpus": 39.23,
+    "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+    "chrf_segment_mean": 39.23,
+    "chrf_segment_mean_ci95": [
+     38.69,
+     39.75
+    ],
+    "chrf_segment_median": 38.22,
+    "share_chrf_ge_90": 0.003,
+    "share_chrf_ge_70": 0.016,
+    "share_chrf_lt_40": 0.5689,
+    "identical_after_normalization": 4,
+    "identical_token_sequence": 8,
+    "token_jaccard_mean": 0.3012
+   },
+   "labels": {
+    "prs": {
+     "afghan-marked": {
+      "n": 424,
+      "share": 0.2123,
+      "ci95": [
+       0.1949,
+       0.2308
+      ]
+     },
+     "iranian-marked": {
+      "n": 6,
+      "share": 0.003,
+      "ci95": [
+       0.0014,
+       0.0065
+      ]
+     },
+     "mixed": {
+      "n": 6,
+      "share": 0.003,
+      "ci95": [
+       0.0014,
+       0.0065
+      ]
+     },
+     "unmarked": {
+      "n": 1561,
+      "share": 0.7817,
+      "ci95": [
+       0.763,
+       0.7992
+      ]
+     },
+     "determinable": 436,
+     "iranian_or_mixed_of_determinable": {
+      "n": 12,
+      "share": 0.0275,
+      "ci95_documents": [
+       0.0084,
+       0.0526
+      ]
+     },
+     "afghan_or_mixed_of_determinable": {
+      "n": 430,
+      "share": 0.9862,
+      "ci95_documents": [
+       0.9724,
+       0.9976
+      ]
+     }
+    },
+    "pes": {
+     "afghan-marked": {
+      "n": 1,
+      "share": 0.0005,
+      "ci95": [
+       0.0001,
+       0.0028
+      ]
+     },
+     "iranian-marked": {
+      "n": 169,
+      "share": 0.0846,
+      "ci95": [
+       0.0732,
+       0.0976
+      ]
+     },
+     "mixed": {
+      "n": 2,
+      "share": 0.001,
+      "ci95": [
+       0.0003,
+       0.0036
+      ]
+     },
+     "unmarked": {
+      "n": 1825,
+      "share": 0.9139,
+      "ci95": [
+       0.9008,
+       0.9254
+      ]
+     },
+     "determinable": 172,
+     "iranian_or_mixed_of_determinable": {
+      "n": 171,
+      "share": 0.9942,
+      "ci95_documents": [
+       0.9799,
+       1.0
+      ]
+     },
+     "afghan_or_mixed_of_determinable": {
+      "n": 3,
+      "share": 0.0174,
+      "ci95_documents": [
+       0.0,
+       0.0389
+      ]
+     }
+    }
+   },
+   "largest_entry_prs": {
+    "entry": "geo.america",
+    "iranian_form_outcomes": 57.5
+   },
+   "opportunities": {
+    "prs": {
+     "scored": {
+      "opportunities": 255,
+      "decided": 183,
+      "afghan": 123,
+      "iranian": 56,
+      "both": 4,
+      "neither": 72,
+      "documents_with_decided": 67,
+      "iranian_share_of_decided": 0.3169,
+      "ci95_documents": [
+       0.2184,
+       0.4162
+      ],
+      "ci95_wilson_if_independent": [
+       0.2539,
+       0.3875
+      ]
+     },
+     "scored_without_america": {
+      "opportunities": 130,
+      "decided": 105,
+      "afghan": 104,
+      "iranian": 0,
+      "both": 1,
+      "neither": 25,
+      "documents_with_decided": 42,
+      "iranian_share_of_decided": 0.0048,
+      "ci95_documents": [
+       0.0,
+       0.0169
+      ],
+      "ci95_wilson_if_independent": [
+       0.0005,
+       0.044
+      ]
+     },
+     "america_only": {
+      "opportunities": 125,
+      "decided": 78,
+      "afghan": 19,
+      "iranian": 56,
+      "both": 3,
+      "neither": 47,
+      "documents_with_decided": 33,
+      "iranian_share_of_decided": 0.7372,
+      "ci95_documents": [
+       0.6493,
+       0.8291
+      ],
+      "ci95_wilson_if_independent": [
+       0.63,
+       0.8221
+      ]
+     },
+     "scored_written_or_cldr_trigger": {
+      "opportunities": 254,
+      "decided": 182,
+      "afghan": 122,
+      "iranian": 56,
+      "both": 4,
+      "neither": 72,
+      "documents_with_decided": 67,
+      "iranian_share_of_decided": 0.3187,
+      "ci95_documents": [
+       0.2202,
+       0.4183
+      ],
+      "ci95_wilson_if_independent": [
+       0.2553,
+       0.3895
+      ]
+     },
+     "scored_generated_trigger": {
+      "opportunities": 1,
+      "decided": 1,
+      "afghan": 1,
+      "iranian": 0,
+      "both": 0,
+      "neither": 0,
+      "documents_with_decided": 1,
+      "iranian_share_of_decided": 0.0,
+      "ci95_documents": [
+       0.0,
+       0.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.0,
+       0.7935
+      ]
+     },
+     "all_pairs_with_trigger": {
+      "opportunities": 1432,
+      "decided": 891,
+      "afghan": 639,
+      "iranian": 244,
+      "both": 8,
+      "neither": 541,
+      "documents_with_decided": 121,
+      "iranian_share_of_decided": 0.2783,
+      "ci95_documents": [
+       0.2318,
+       0.3251
+      ],
+      "ci95_wilson_if_independent": [
+       0.2499,
+       0.3087
+      ]
+     }
+    },
+    "pes": {
+     "scored": {
+      "opportunities": 255,
+      "decided": 166,
+      "afghan": 0,
+      "iranian": 166,
+      "both": 0,
+      "neither": 89,
+      "documents_with_decided": 68,
+      "iranian_share_of_decided": 1.0,
+      "ci95_documents": [
+       1.0,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.9774,
+       1.0
+      ]
+     },
+     "scored_without_america": {
+      "opportunities": 130,
+      "decided": 106,
+      "afghan": 0,
+      "iranian": 106,
+      "both": 0,
+      "neither": 24,
+      "documents_with_decided": 45,
+      "iranian_share_of_decided": 1.0,
+      "ci95_documents": [
+       1.0,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.965,
+       1.0
+      ]
+     },
+     "america_only": {
+      "opportunities": 125,
+      "decided": 60,
+      "afghan": 0,
+      "iranian": 60,
+      "both": 0,
+      "neither": 65,
+      "documents_with_decided": 31,
+      "iranian_share_of_decided": 1.0,
+      "ci95_documents": [
+       1.0,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.9398,
+       1.0
+      ]
+     },
+     "scored_written_or_cldr_trigger": {
+      "opportunities": 254,
+      "decided": 165,
+      "afghan": 0,
+      "iranian": 165,
+      "both": 0,
+      "neither": 89,
+      "documents_with_decided": 68,
+      "iranian_share_of_decided": 1.0,
+      "ci95_documents": [
+       1.0,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.9772,
+       1.0
+      ]
+     },
+     "scored_generated_trigger": {
+      "opportunities": 1,
+      "decided": 1,
+      "afghan": 0,
+      "iranian": 1,
+      "both": 0,
+      "neither": 0,
+      "documents_with_decided": 1,
+      "iranian_share_of_decided": 1.0,
+      "ci95_documents": [
+       1.0,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.2065,
+       1.0
+      ]
+     },
+     "all_pairs_with_trigger": {
+      "opportunities": 1432,
+      "decided": 947,
+      "afghan": 28,
+      "iranian": 918,
+      "both": 1,
+      "neither": 485,
+      "documents_with_decided": 120,
+      "iranian_share_of_decided": 0.9699,
+      "ci95_documents": [
+       0.9579,
+       0.981
+      ],
+      "ci95_wilson_if_independent": [
+       0.957,
+       0.979
+      ]
+     }
+    }
+   },
+   "entries_with_opportunities": 218,
+   "scored_entries_with_decided_opportunities": 10,
+   "strong_flags_of_the_other_standard": {
+    "prs": [
+     {
+      "form": "مغازه",
+      "uses": 6
+     },
+     {
+      "form": "کرهٔ شمالی",
+      "uses": 4
+     },
+     {
+      "form": "مصدوم",
+      "uses": 1
+     },
+     {
+      "form": "کرهٔ جنوبی",
+      "uses": 1
+     }
+    ],
+    "pes": [
+     {
+      "form": "جولای",
+      "uses": 2
+     },
+     {
+      "form": "قرضه",
+      "uses": 1
+     }
+    ]
+   }
+  },
+  "TICO-19": {
+   "prs_label": "prs (Dari)",
+   "pes_label": "fa (Farsi)",
+   "license": "CC0",
+   "domain": "COVID-19 health and science",
+   "segments": 3071,
+   "documents": 31,
+   "document_unit": "source document (address in the data file)",
+   "dari_translator_ids": [
+    "prsRkE="
+   ],
+   "codepoints": {
+    "prs": {
+     "segments": 3071,
+     "tokens": 84906,
+     "chars": 422973,
+     "totals": {
+      "arabic_yeh_064A": 0,
+      "alef_maksura_0649": 0,
+      "arabic_kaf_0643": 0,
+      "zwnj_200C": 13,
+      "heh_yeh_above_06C0": 0,
+      "hamza_above_0654": 3,
+      "waw_hamza_0624": 77,
+      "pashto_letters": 0,
+      "digits_ascii": 802,
+      "digits_arabic_indic_0660": 0,
+      "digits_ext_arabic_indic_06F0": 5499,
+      "teh_marbuta_0629": 0,
+      "tatweel_0640": 0
+     },
+     "segments_with": {
+      "arabic_yeh_064A": 0,
+      "alef_maksura_0649": 0,
+      "arabic_kaf_0643": 0,
+      "zwnj_200C": 8,
+      "heh_yeh_above_06C0": 0,
+      "hamza_above_0654": 3,
+      "waw_hamza_0624": 75,
+      "pashto_letters": 0,
+      "digits_ascii": 360,
+      "digits_arabic_indic_0660": 0,
+      "digits_ext_arabic_indic_06F0": 1080,
+      "teh_marbuta_0629": 0,
+      "tatweel_0640": 0
+     },
+     "zwnj_per_1000_tokens": 0.15
+    },
+    "pes": {
+     "segments": 3071,
+     "tokens": 86008,
+     "chars": 425600,
+     "totals": {
+      "arabic_yeh_064A": 44,
+      "alef_maksura_0649": 1,
+      "arabic_kaf_0643": 77,
+      "zwnj_200C": 4276,
+      "heh_yeh_above_06C0": 0,
+      "hamza_above_0654": 0,
+      "waw_hamza_0624": 41,
+      "pashto_letters": 0,
+      "digits_ascii": 4785,
+      "digits_arabic_indic_0660": 0,
+      "digits_ext_arabic_indic_06F0": 1549,
+      "teh_marbuta_0629": 0,
+      "tatweel_0640": 0
+     },
+     "segments_with": {
+      "arabic_yeh_064A": 12,
+      "alef_maksura_0649": 1,
+      "arabic_kaf_0643": 23,
+      "zwnj_200C": 1843,
+      "heh_yeh_above_06C0": 0,
+      "hamza_above_0654": 0,
+      "waw_hamza_0624": 41,
+      "pashto_letters": 0,
+      "digits_ascii": 1146,
+      "digits_arabic_indic_0660": 0,
+      "digits_ext_arabic_indic_06F0": 276,
+      "teh_marbuta_0629": 0,
+      "tatweel_0640": 0
+     },
+     "zwnj_per_1000_tokens": 49.72
+    }
+   },
+   "similarity": {
+    "chrf_corpus": 45.39,
+    "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+    "chrf_segment_mean": 45.54,
+    "chrf_segment_mean_ci95": [
+     45.11,
+     45.97
+    ],
+    "chrf_segment_median": 44.72,
+    "share_chrf_ge_90": 0.001,
+    "share_chrf_ge_70": 0.0361,
+    "share_chrf_lt_40": 0.3269,
+    "identical_after_normalization": 2,
+    "identical_token_sequence": 4,
+    "token_jaccard_mean": 0.3903
+   },
+   "labels": {
+    "prs": {
+     "afghan-marked": {
+      "n": 1012,
+      "share": 0.3295,
+      "ci95": [
+       0.3131,
+       0.3464
+      ]
+     },
+     "iranian-marked": {
+      "n": 4,
+      "share": 0.0013,
+      "ci95": [
+       0.0005,
+       0.0033
+      ]
+     },
+     "mixed": {
+      "n": 1,
+      "share": 0.0003,
+      "ci95": [
+       0.0001,
+       0.0018
+      ]
+     },
+     "unmarked": {
+      "n": 2054,
+      "share": 0.6688,
+      "ci95": [
+       0.652,
+       0.6853
+      ]
+     },
+     "determinable": 1017,
+     "iranian_or_mixed_of_determinable": {
+      "n": 5,
+      "share": 0.0049,
+      "ci95_documents": [
+       0.001,
+       0.0115
+      ]
+     },
+     "afghan_or_mixed_of_determinable": {
+      "n": 1013,
+      "share": 0.9961,
+      "ci95_documents": [
+       0.9896,
+       1.0
+      ]
+     }
+    },
+    "pes": {
+     "afghan-marked": {
+      "n": 8,
+      "share": 0.0026,
+      "ci95": [
+       0.0013,
+       0.0051
+      ]
+     },
+     "iranian-marked": {
+      "n": 238,
+      "share": 0.0775,
+      "ci95": [
+       0.0686,
+       0.0875
+      ]
+     },
+     "mixed": {
+      "n": 1,
+      "share": 0.0003,
+      "ci95": [
+       0.0001,
+       0.0018
+      ]
+     },
+     "unmarked": {
+      "n": 2824,
+      "share": 0.9196,
+      "ci95": [
+       0.9094,
+       0.9287
+      ]
+     },
+     "determinable": 247,
+     "iranian_or_mixed_of_determinable": {
+      "n": 239,
+      "share": 0.9676,
+      "ci95_documents": [
+       0.9399,
+       0.9825
+      ]
+     },
+     "afghan_or_mixed_of_determinable": {
+      "n": 9,
+      "share": 0.0364,
+      "ci95_documents": [
+       0.0182,
+       0.0724
+      ]
+     }
+    }
+   },
+   "largest_entry_prs": {
+    "entry": "geo.america",
+    "iranian_form_outcomes": 43.0
+   },
+   "opportunities": {
+    "prs": {
+     "scored": {
+      "opportunities": 379,
+      "decided": 268,
+      "afghan": 224,
+      "iranian": 44,
+      "both": 0,
+      "neither": 111,
+      "documents_with_decided": 22,
+      "iranian_share_of_decided": 0.1642,
+      "ci95_documents": [
+       0.0764,
+       0.2486
+      ],
+      "ci95_wilson_if_independent": [
+       0.1246,
+       0.2132
+      ]
+     },
+     "scored_without_america": {
+      "opportunities": 240,
+      "decided": 221,
+      "afghan": 220,
+      "iranian": 1,
+      "both": 0,
+      "neither": 19,
+      "documents_with_decided": 21,
+      "iranian_share_of_decided": 0.0045,
+      "ci95_documents": [
+       0.0,
+       0.0115
+      ],
+      "ci95_wilson_if_independent": [
+       0.0008,
+       0.0252
+      ]
+     },
+     "america_only": {
+      "opportunities": 139,
+      "decided": 47,
+      "afghan": 4,
+      "iranian": 43,
+      "both": 0,
+      "neither": 92,
+      "documents_with_decided": 14,
+      "iranian_share_of_decided": 0.9149,
+      "ci95_documents": [
+       0.7037,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.8007,
+       0.9664
+      ]
+     },
+     "scored_written_or_cldr_trigger": {
+      "opportunities": 379,
+      "decided": 268,
+      "afghan": 224,
+      "iranian": 44,
+      "both": 0,
+      "neither": 111,
+      "documents_with_decided": 22,
+      "iranian_share_of_decided": 0.1642,
+      "ci95_documents": [
+       0.0764,
+       0.2486
+      ],
+      "ci95_wilson_if_independent": [
+       0.1246,
+       0.2132
+      ]
+     },
+     "scored_generated_trigger": {
+      "opportunities": 0,
+      "decided": 0,
+      "afghan": 0,
+      "iranian": 0,
+      "both": 0,
+      "neither": 0,
+      "documents_with_decided": 0,
+      "iranian_share_of_decided": null,
+      "ci95_documents": null,
+      "ci95_wilson_if_independent": null
+     },
+     "all_pairs_with_trigger": {
+      "opportunities": 3271,
+      "decided": 2090,
+      "afghan": 1680,
+      "iranian": 405,
+      "both": 5,
+      "neither": 1181,
+      "documents_with_decided": 30,
+      "iranian_share_of_decided": 0.195,
+      "ci95_documents": [
+       0.1678,
+       0.2221
+      ],
+      "ci95_wilson_if_independent": [
+       0.1786,
+       0.2125
+      ]
+     }
+    },
+    "pes": {
+     "scored": {
+      "opportunities": 379,
+      "decided": 249,
+      "afghan": 1,
+      "iranian": 248,
+      "both": 0,
+      "neither": 130,
+      "documents_with_decided": 21,
+      "iranian_share_of_decided": 0.996,
+      "ci95_documents": [
+       0.9834,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.9776,
+       0.9993
+      ]
+     },
+     "scored_without_america": {
+      "opportunities": 240,
+      "decided": 217,
+      "afghan": 0,
+      "iranian": 217,
+      "both": 0,
+      "neither": 23,
+      "documents_with_decided": 21,
+      "iranian_share_of_decided": 1.0,
+      "ci95_documents": [
+       1.0,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.9826,
+       1.0
+      ]
+     },
+     "america_only": {
+      "opportunities": 139,
+      "decided": 32,
+      "afghan": 1,
+      "iranian": 31,
+      "both": 0,
+      "neither": 107,
+      "documents_with_decided": 8,
+      "iranian_share_of_decided": 0.9688,
+      "ci95_documents": [
+       0.8462,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.8426,
+       0.9945
+      ]
+     },
+     "scored_written_or_cldr_trigger": {
+      "opportunities": 379,
+      "decided": 249,
+      "afghan": 1,
+      "iranian": 248,
+      "both": 0,
+      "neither": 130,
+      "documents_with_decided": 21,
+      "iranian_share_of_decided": 0.996,
+      "ci95_documents": [
+       0.9834,
+       1.0
+      ],
+      "ci95_wilson_if_independent": [
+       0.9776,
+       0.9993
+      ]
+     },
+     "scored_generated_trigger": {
+      "opportunities": 0,
+      "decided": 0,
+      "afghan": 0,
+      "iranian": 0,
+      "both": 0,
+      "neither": 0,
+      "documents_with_decided": 0,
+      "iranian_share_of_decided": null,
+      "ci95_documents": null,
+      "ci95_wilson_if_independent": null
+     },
+     "all_pairs_with_trigger": {
+      "opportunities": 3271,
+      "decided": 2041,
+      "afghan": 40,
+      "iranian": 1998,
+      "both": 3,
+      "neither": 1230,
+      "documents_with_decided": 30,
+      "iranian_share_of_decided": 0.9797,
+      "ci95_documents": [
+       0.9694,
+       0.9887
+      ],
+      "ci95_wilson_if_independent": [
+       0.9726,
+       0.9849
+      ]
+     }
+    }
+   },
+   "entries_with_opportunities": 246,
+   "scored_entries_with_decided_opportunities": 10,
+   "strong_flags_of_the_other_standard": {
+    "prs": [
+     {
+      "form": "مغازه",
+      "uses": 3
+     },
+     {
+      "form": "درب",
+      "uses": 1
+     },
+     {
+      "form": "واکسن",
+      "uses": 1
+     }
+    ],
+    "pes": [
+     {
+      "form": "جولای",
+      "uses": 3
+     },
+     {
+      "form": "طبی",
+      "uses": 2
+     },
+     {
+      "form": "قضیه",
+      "uses": 2
+     },
+     {
+      "form": "میزان",
+      "uses": 1
+     },
+     {
+      "form": "آگاهی‌دهی",
+      "uses": 1
+     }
+    ]
+   }
+  }
+ }
+}

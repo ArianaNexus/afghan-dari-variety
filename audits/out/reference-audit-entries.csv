@@ -1,0 +1,741 @@
+﻿resource,entry,concept,subtype,afghan_form,iranian_form,scored,pair_class,trigger_source,status,opportunities,prs_afghan,prs_iranian,prs_both,prs_neither,pes_afghan,pes_iranian,pes_both,pes_neither
+FLORES-200,geo.america,America,V-NE,امریکا,آمریکا,yes,kept apart on both sides,written,approved,63,10,20,0,33,0,33,0,30
+FLORES-200,transport.car,car,V-LEX,موتر,خودرو | اتومبیل,yes,kept apart on both sides,written,approved,32,28,0,0,4,0,19,0,13
+FLORES-200,geo.germany,Germany,V-NE,جرمنی,آلمان,no,form B is the majority in Afghan-audience news,written,approved,28,2,26,0,0,0,28,0,0
+FLORES-200,tech.company,company,V-LEX,کمپنی,شرکت,no,form B is the majority in Afghan-audience news,written,approved,23,11,11,0,1,0,18,0,5
+FLORES-200,admin.police,police,V-LEX,پولیس,پلیس,yes,kept apart on both sides,written,approved,21,20,1,0,0,0,21,0,0
+FLORES-200,geo.cldr.JP,Japan,V-NE,جاپان,ژاپن,yes,kept apart on both sides,cldr,cldr,20,12,0,0,8,0,13,0,7
+FLORES-200,admin.report,report,V-LEX,راپور,گزارش,no,form B is the majority in Afghan-audience news,written,approved,19,3,12,1,3,0,13,0,6
+FLORES-200,military_and.police_arabic_term_used_by_the_de_facto_,police (Arabic term used by the de facto authorities),V-INST,شرطه | نیروهای شرطه,پلیس,no,too few uses in Afghan-audience news,generated,approved,19,0,1,0,18,0,19,0,0
+FLORES-200,admin.percent,percent,V-LEX,فیصد,درصد,no,form B is the majority in Afghan-audience news,written,approved,19,14,1,0,4,0,15,0,4
+FLORES-200,military_and.company,company,V-TERM,تولی,گروهان,no,too few uses in Afghan-audience news,generated,approved,18,0,0,0,18,0,0,0,18
+FLORES-200,transport.hotel,hotel,V-LEX,هوتل,هتل,no,divided in Afghan-audience news,written,approved,17,16,1,0,0,0,17,0,0
+FLORES-200,geo.cldr.ES,Spain,V-NE,هسپانیه,اسپانیا,no,form B is the majority in Afghan-audience news,cldr,cldr,17,0,3,0,14,0,3,0,14
+FLORES-200,geo.australia,Australia,V-NE,آسترالیا,استرالیا,no,form B is the majority in Afghan-audience news,written,approved,16,1,15,0,0,0,16,0,0
+FLORES-200,edu.school,school,V-LEX,مکتب | مکاتب,,no,no countable pair,written,approved,16,12,0,0,4,0,0,0,16
+FLORES-200,government_a.information,information,V-LEX,معلومات,اطلاعات,no,form B is the majority in Afghan-audience news,generated,approved,16,10,5,0,1,0,14,0,2
+FLORES-200,tech.internet,internet,V-LEX,انترنت | انترنیت,اینترنت,no,divided in Afghan-audience news,written,approved,16,7,6,1,2,0,11,0,5
+FLORES-200,general_form.process,process,V-LEX,پروسه,فرایند | فرآیند,no,form B is the majority in Afghan-audience news,generated,approved,15,10,1,0,4,2,7,0,6
+FLORES-200,lang.cldr.es,Spanish,V-NE,هسپانوی,اسپانیایی,no,too few uses in Afghan-audience news,cldr,cldr,15,0,13,0,2,0,12,0,3
+FLORES-200,edu.university,university,V-LEX,پوهنتون,دانشگاه,no,form B is the majority in Afghan-audience news,written,approved,15,10,5,0,0,0,15,0,0
+FLORES-200,tech.telephone,telephone,V-LEX,تیلفون | تیلیفون | تلیفون | تلفون | تیلفونی | تلیفونی,تلفن | تلفنی,no,form B is the majority in Afghan-audience news,written,approved,14,10,0,0,4,0,12,0,2
+FLORES-200,government_a.population,population,V-LEX,نفوس,جمعیت,no,form B is the majority in Afghan-audience news,generated,approved,14,0,5,0,9,0,9,0,5
+FLORES-200,transport.traffic_adjective,traffic (adjective),V-TERM,ترافیکی,رانندگی,no,divided in Afghan-audience news,generated,approved,14,2,0,0,12,1,0,0,13
+FLORES-200,technology.website,website,V-TERM,ویب‌سایت | وب‌سایت | وبسایت | سایت,وبگاه | تارنما | وب‌سایت,no,form A is also in Iranian use,generated,approved,14,11,0,0,3,2,0,0,12
+FLORES-200,tech.computer,computer,V-LEX,کمپیوتر,کامپیوتر | رایانه,no,divided in Afghan-audience news,written,approved,13,9,0,0,4,0,9,0,4
+FLORES-200,health.hospital,hospital,V-LEX,شفاخانه,بیمارستان,yes,kept apart on both sides,written,approved,13,13,0,0,0,0,13,0,0
+FLORES-200,transport.airline,airline,V-TERM,شرکت هوایی | شرکت‌های هوایی,شرکت هواپیمایی | هواپیمایی,no,divided in Afghan-audience news,generated,approved,13,6,0,0,7,0,3,0,10
+FLORES-200,mil.soldier,soldier,V-LEX,عسکر | عساکر,سرباز | سربازان,no,form B is the majority in Afghan-audience news,written,approved,12,0,3,0,9,0,3,0,9
+FLORES-200,transport.airplane,airplane,V-LEX,طیاره,هواپیما,no,divided in Afghan-audience news,written,approved,12,5,7,0,0,0,10,0,2
+FLORES-200,transport.driver,driver,V-LEX,دریور,راننده,no,form B is the majority in Afghan-audience news,written,approved,12,2,6,0,4,0,5,0,7
+FLORES-200,every.shop,shop,V-LEX,دکان,مغازه,no,form A is also in Iranian use,written,approved,12,1,1,0,10,0,0,0,12
+FLORES-200,geo.cldr.NZ,New Zealand,V-NE,زیلاند جدید,نیوزیلند,no,too few uses in Afghan-audience news,cldr,cldr,12,0,3,0,9,0,2,0,10
+FLORES-200,health.health_noun,health (public health),V-TERM,صحت عامه | صحت,بهداشت عمومی | بهداشت | سلامت عمومی | سلامت همگانی,no,divided in Afghan-audience news,written,approved,11,3,1,0,7,0,4,0,7
+FLORES-200,admin.visa,visa,V-LEX,ویزه,ویزا | روادید,no,divided in Afghan-audience news,written,approved,11,9,2,0,0,0,9,0,2
+FLORES-200,money.dollar,dollar,V-LEX,دالر,دلار,yes,kept apart on both sides,written,approved,11,8,0,0,3,0,8,0,3
+FLORES-200,every.oclock,o'clock,V-LEX,بجه,,no,no countable pair,written,approved,11,1,0,0,10,0,0,0,11
+FLORES-200,transport.bus,bus,V-LEX,ملی بس | بس شهری | بس‌های شهری,اتوبوس,no,divided in Afghan-audience news,written,approved,11,4,1,0,6,0,10,0,1
+FLORES-200,law.court,court,V-TERM,محکمه | محاکم,دادگاه,no,divided in Afghan-audience news,written,approved,10,6,0,0,4,0,7,0,3
+FLORES-200,health.patient,patient,V-LEX,مریض,بیمار,no,form B is the majority in Afghan-audience news,written,approved,9,4,0,0,5,0,4,0,5
+FLORES-200,geo.cldr.PL,Poland,V-NE,پولند,لهستان,yes,kept apart on both sides,cldr,cldr,9,2,3,0,4,0,5,0,4
+FLORES-200,time_measure.current_year_month_week,"current (year, month, week)",V-REG,سال روان | ماه روان | هفته روان,سال جاری | ماه جاری,no,form B is the majority in Afghan-audience news,generated,approved,9,0,0,0,9,0,0,0,9
+FLORES-200,education.science_subject_faculty,"science (subject, faculty)",V-TERM,ساینس,علوم پایه | علوم,no,form B is the majority in Afghan-audience news,generated,approved,9,1,2,0,6,0,2,0,7
+FLORES-200,every.window,window,V-LEX,کلکین,پنجره,no,form B is the majority in Afghan-audience news,written,approved,9,3,1,2,3,0,9,0,0
+FLORES-200,mil.army,army,V-LEX,اردوی ملی,ارتش,no,form B is the majority in Afghan-audience news,written,approved,9,0,7,0,2,0,6,0,3
+FLORES-200,education.education_sector_schooling,education (sector; schooling),V-TERM,معارف | تعلیم و تربیه,آموزش و پرورش,no,form A is also in Iranian use,generated,approved,9,0,0,0,9,0,0,0,9
+FLORES-200,tech.program,program,V-LEX,پروگرام,برنامه,no,form B is the majority in Afghan-audience news,written,approved,9,5,4,0,0,0,9,0,0
+FLORES-200,education.education_field_of_study,education (field of study),V-TERM,تعلیم و تربیه,علوم تربیتی,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,generated,approved,9,0,0,0,9,0,0,0,9
+FLORES-200,month.gregorian.08,August,V-CAL,اگست,اوت,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,9,7,0,0,2,0,1,0,8
+FLORES-200,lang.cldr.ja,Japanese,V-NE,جاپانی,ژاپنی,no,kept apart on both sides,cldr,cldr,9,7,0,0,2,0,7,0,2
+FLORES-200,month.gregorian.07,July,V-CAL,جولای,ژوئیه,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,9,8,0,0,1,1,6,0,2
+FLORES-200,transport.street,street,V-LEX,سرک,خیابان,no,divided in Afghan-audience news,written,approved,9,5,0,0,4,0,7,0,2
+FLORES-200,health.doctor,doctor (physician; title),V-LEX,داکتر | داکتران,دکتر | پزشک | پزشکان,no,divided in Afghan-audience news,written,approved,9,9,0,0,0,0,9,0,0
+FLORES-200,government_a.development,development,V-TERM,انکشاف | انکشافی,توسعه | توسعه‌ای,no,form B is the majority in Afghan-audience news,generated,approved,9,3,4,1,1,0,7,0,2
+FLORES-200,government_a.construction_of_public_works,construction (of public works),V-TERM,اعمار | اعمار مجدد,احداث | ساخت,no,form B is the majority in Afghan-audience news,generated,approved,8,0,5,0,3,0,5,0,3
+FLORES-200,identity_and.resident_inhabitant,"resident, inhabitant",V-LEX,باشنده | باشندگان | باشنده‌گان,ساکن | ساکنان | اهالی,no,divided in Afghan-audience news,generated,approved,8,3,1,0,4,0,2,0,6
+FLORES-200,time_measure.temperature,temperature,V-TERM,درجه حرارت | حرارت,دما | دمای,no,divided in Afghan-audience news,generated,approved,8,4,1,0,3,2,6,0,0
+FLORES-200,month.gregorian.09,September,V-CAL,سپتمبر,سپتامبر,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,8,7,1,0,0,0,8,0,0
+FLORES-200,transport.airport,airport,V-LEX,میدان هوایی,فرودگاه,no,divided in Afghan-audience news,written,approved,8,6,2,0,0,0,7,0,1
+FLORES-200,government_a.policy,policy,V-LEX,پالیسی | پالیسی‌ساز | پالیسی‌ها,سیاست | خط‌مشی | سیاست‌گذاری,no,form B is the majority in Afghan-audience news,generated,approved,8,7,1,0,0,0,7,0,1
+FLORES-200,health.medical_medicine_field,medical; medicine (field),V-TERM,طبی | طب,پزشکی,no,divided in Afghan-audience news,generated,approved,8,6,1,0,1,0,7,0,1
+FLORES-200,geo.cldr.BR,Brazil,V-NE,برازیل,برزیل,no,divided in Afghan-audience news,cldr,cldr,8,8,0,0,0,0,7,0,1
+FLORES-200,month.gregorian.03,March,V-CAL,مارچ,مارس,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,8,8,0,0,0,1,5,0,2
+FLORES-200,identity_and.documents_papers_for_an_application,"documents, papers (for an application)",V-TERM,اسناد | اسناد تحصیلی,مدارک | مدارک تحصیلی,no,divided in Afghan-audience news,generated,approved,8,6,0,0,2,4,2,0,2
+FLORES-200,lang.cldr.it,Italian,V-NE,ایتالوی,ایتالیایی,no,form B is the majority in Afghan-audience news,cldr,cldr,8,0,4,0,4,0,5,0,3
+FLORES-200,admin.district,district (second-level unit),V-TERM,ولسوالی,شهرستان,yes,kept apart on both sides,written,approved,7,0,0,0,7,0,0,0,7
+FLORES-200,transport.ticket,ticket,V-LEX,تکت,بلیت | بلیط,no,divided in Afghan-audience news,written,approved,7,7,0,0,0,0,7,0,0
+FLORES-200,month.gregorian.10,October,V-CAL,اکتوبر,اکتبر,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,7,7,0,0,0,0,7,0,0
+FLORES-200,tech.technology,technology,V-LEX,تکنالوژی,فناوری | تکنولوژی | فن‌آوری,no,form B is the majority in Afghan-audience news,written,approved,7,5,1,0,1,0,7,0,0
+FLORES-200,geo.cldr.SE,Sweden,V-NE,سویدن,سوئد,no,kept apart on both sides,cldr,cldr,7,6,0,0,1,0,6,0,1
+FLORES-200,titles_and_l.prime_minister_of_a_foreign_government,prime minister (of a foreign government),V-TERM,صدراعظم,نخست‌وزیر,no,divided in Afghan-audience news,generated,approved,7,1,5,0,1,0,7,0,0
+FLORES-200,health.infected_afflicted,"infected, afflicted",V-TERM,مصاب | مصابین | مصابان,مبتلا | مبتلایان,no,form B is the majority in Afghan-audience news,generated,approved,6,1,1,0,4,0,6,0,0
+FLORES-200,education.chemical_adjective,chemical (adjective),V-TERM,کیمیاوی | کیمیایی,شیمیایی,no,divided in Afghan-audience news,generated,approved,6,6,0,0,0,0,6,0,0
+FLORES-200,geo.cldr.NO,Norway,V-NE,ناروی,نروژ,no,kept apart on both sides,cldr,cldr,6,5,0,0,1,0,4,0,2
+FLORES-200,admin.responsible,responsible; official (hamza seat),V-ORTH,مسوول | مسوولان | مسوولین | مسوولیت | مسؤول | مسؤولان | مسؤولین | مسؤولیت,مسئول | مسئولان | مسئولین | مسئولیت,no,form B is the majority in Afghan-audience news,written,approved,6,1,2,0,3,0,5,0,1
+FLORES-200,admin.passport,passport,V-LEX,پاسپورت,گذرنامه,no,divided in Afghan-audience news,written,approved,6,5,0,1,0,0,6,0,0
+FLORES-200,tech.mobile,mobile phone,V-LEX,مبایل | تلیفون همراه,تلفن همراه | گوشی,no,form B is the majority in Afghan-audience news,written,approved,6,1,0,0,5,0,4,0,2
+FLORES-200,geo.un,United Nations,V-NE,,,no,no countable pair,written,approved,6,0,0,0,6,0,0,0,6
+FLORES-200,elections_an.campaign,campaign,V-LEX,کمپاین | کمپاین انتخاباتی,کارزار | کمپین | پویش,no,form B is the majority in Afghan-audience news,generated,approved,6,3,1,0,2,0,4,0,2
+FLORES-200,geo.cldr.IS,Iceland,V-NE,آیسلند,ایسلند,no,too few uses in Afghan-audience news,cldr,cldr,6,3,3,0,0,0,6,0,0
+FLORES-200,technology.online,online,V-TERM,آنلاین,برخط,no,form A is also in Iranian use,generated,approved,6,6,0,0,0,6,0,0,0
+FLORES-200,general_form.congress_united_states,Congress (United States),V-NE,کانگرس,کنگره,no,divided in Afghan-audience news,generated,approved,6,0,6,0,0,0,6,0,0
+FLORES-200,law_and_just.search_of_persons_houses_vehicles,"search (of persons, houses, vehicles)",V-TERM,تلاشی,بازرسی | تفتیش,no,divided in Afghan-audience news,generated,approved,6,1,0,0,5,0,0,0,6
+FLORES-200,admin.province,province,V-TERM,ولایت | ولایات | ولایتی,استان | استانی,yes,kept apart on both sides,written,approved,6,3,0,0,3,0,6,0,0
+FLORES-200,geo.cldr.HK,Hong Kong SAR China,V-NE,هانگ کانگ، ناحیهٔ ویژهٔ حکومتی چین,هنگ‌کنگ، منطقهٔ ویژهٔ اداری چین,no,too few uses in Afghan-audience news,cldr,cldr,6,0,0,0,6,0,0,0,6
+FLORES-200,general_form.tourism,tourism,V-LEX,توریزم,توریسم | گردشگری,no,form B is the majority in Afghan-audience news,generated,approved,6,0,6,0,0,0,5,0,1
+FLORES-200,transport.restaurant,restaurant,V-LEX,رستورانت,رستوران,no,divided in Afghan-audience news,written,approved,6,3,2,0,1,0,6,0,0
+FLORES-200,geo.cldr.BE,Belgium,V-NE,بلجیم,بلژیک,no,kept apart on both sides,cldr,cldr,5,5,0,0,0,0,5,0,0
+FLORES-200,geo.cldr.HT,Haiti,V-NE,هایتی,هائیتی,no,too few uses in Afghan-audience news,cldr,cldr,5,0,1,0,4,0,4,0,1
+FLORES-200,finance_and_.commercial,commercial,V-LEX,تجارتی,تجاری | بازرگانی,no,divided in Afghan-audience news,generated,approved,5,1,4,0,0,0,5,0,0
+FLORES-200,admin.village,village,V-LEX,قریه,روستا,no,form B is the majority in Afghan-audience news,written,approved,5,4,0,0,1,0,1,0,4
+FLORES-200,month.gregorian.01,January,V-CAL,جنوری,ژانویه,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,5,5,0,0,0,0,5,0,0
+FLORES-200,transport.transport_word,transport (word),V-TERM,ترانسپورت,ترابری | حمل‌ونقل,no,form B is the majority in Afghan-audience news,generated,approved,5,3,0,0,2,0,0,0,5
+FLORES-200,month.gregorian.11,November,V-CAL,نومبر,نوامبر,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,5,1,4,0,0,0,5,0,0
+FLORES-200,titles_and_l.holding_of_a_meeting_or_event,holding (of a meeting or event),V-REG,تدویر | تدویر یافتن | دایر شدن,برگزاری | برگزار شد | برگزار,no,form B is the majority in Afghan-audience news,generated,approved,5,0,1,0,4,0,1,0,4
+FLORES-200,education.agriculture,agriculture,V-TERM,زراعت | زراعتی,کشاورزی,no,divided in Afghan-audience news,generated,approved,5,4,0,1,0,0,5,0,0
+FLORES-200,geo.cldr.CL,Chile,V-NE,چلی,شیلی,no,too few uses in Afghan-audience news,cldr,cldr,5,0,4,0,1,0,5,0,0
+FLORES-200,geo.cldr.SG,Singapore,V-NE,سینگاپور,سنگاپور,no,form B is the majority in Afghan-audience news,cldr,cldr,5,2,3,0,0,0,5,0,0
+FLORES-200,titles_and_l.instruction_directive_from_a_superior,"instruction, directive from a superior",V-REG,هدایت | هدایت دادن,دستور | دستور دادن,no,form B is the majority in Afghan-audience news,generated,approved,4,0,0,0,4,0,0,0,4
+FLORES-200,every.holiday_leave,leave (time off),V-LEX,رخصتی,مرخصی | تعطیلات,no,form B is the majority in Afghan-audience news,written,approved,4,1,3,0,0,0,4,0,0
+FLORES-200,mil.general,general (rank),V-TERM,جنرال,ژنرال,no,form A is also in Iranian use,written,approved,4,2,2,0,0,0,4,0,0
+FLORES-200,geo.cldr.AQ,Antarctica,V-NE,انترکتیکا,جنوبگان,no,too few uses in Afghan-audience news,cldr,cldr,4,2,0,0,2,0,0,0,4
+FLORES-200,tech.email_formal,email (Academy coinage),V-LEX,ایمیل,رایانامه,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,written,approved,4,4,0,0,0,3,0,0,1
+FLORES-200,government_a.professional_adjective,professional (adjective),V-LEX,مسلکی,حرفه‌ای | تخصصی,no,form B is the majority in Afghan-audience news,generated,approved,4,1,3,0,0,0,4,0,0
+FLORES-200,work.announcement_advertisement_job,"announcement, advertisement (job)",V-LEX,اعلان | اعلانات | اعلان کاریابی,آگهی | آگهی استخدام,no,divided in Afghan-audience news,generated,approved,4,0,1,0,3,0,0,0,4
+FLORES-200,geo.cldr.CH,Switzerland,V-NE,سویس,سوئیس,no,divided in Afghan-audience news,cldr,cldr,4,1,3,0,0,0,3,0,1
+FLORES-200,everyday.matches,matches,V-LEX,گوگرد,کبریت,no,too few uses in Afghan-audience news,generated,approved,4,0,0,0,4,0,0,0,4
+FLORES-200,military_and.checkpoint_security_outpost,"checkpoint, security outpost",V-LEX,پوسته | پوستهٔ امنیتی,پاسگاه | ایست بازرسی,no,form B is the majority in Afghan-audience news,generated,approved,4,0,0,0,4,0,2,0,2
+FLORES-200,government_a.department_unit_below_a_directorate,department (unit below a directorate),V-TERM,آمریت,اداره,no,form B is the majority in Afghan-audience news,generated,approved,4,0,2,0,2,0,2,0,2
+FLORES-200,general_form.survey,survey,V-TERM,سروی | سروی‌ها,نظرسنجی | پیمایش,no,form B is the majority in Afghan-audience news,generated,approved,4,3,0,0,1,0,0,0,4
+FLORES-200,technology.camera,camera,V-LEX,کمره | کمره‌ها,دوربین | دوربین‌ها,no,form B is the majority in Afghan-audience news,generated,approved,4,4,0,0,0,0,4,0,0
+FLORES-200,government_a.procedure_operating_instruction,"procedure, operating instruction",V-TERM,طرزالعمل | طرز العمل,دستورالعمل | شیوه‌نامه,no,form B is the majority in Afghan-audience news,generated,approved,4,2,0,0,2,0,0,0,4
+FLORES-200,month.gregorian.06,June,V-CAL,جون,ژوئن,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,4,4,0,0,0,0,4,0,0
+FLORES-200,geo.cldr.NL,Netherlands,V-NE,هالند,هلند,no,kept apart on both sides,cldr,cldr,4,2,0,0,2,0,2,0,2
+FLORES-200,immigration_.commissioner,commissioner,V-LEX,کمیشنر | کمیشنران,کمیسر,no,divided in Afghan-audience news,generated,approved,4,4,0,0,0,0,2,0,2
+FLORES-200,geo.cldr.AR,Argentina,V-NE,ارجنتاین,آرژانتین,no,divided in Afghan-audience news,cldr,cldr,4,0,3,0,1,0,3,0,1
+FLORES-200,transport.bicycle,bicycle,V-LEX,بایسکل,دوچرخه,no,too few uses in Afghan-audience news,written,approved,4,2,0,0,2,0,3,0,1
+FLORES-200,education.educational_adjective,educational (adjective),V-LEX,تعلیمی,آموزشی,no,form B is the majority in Afghan-audience news,generated,approved,4,1,3,0,0,0,3,0,1
+FLORES-200,lang.cldr.pt,Portuguese,V-NE,پرتگالی,پرتغالی,no,too few uses in Afghan-audience news,cldr,cldr,4,0,4,0,0,0,4,0,0
+FLORES-200,health.treatment,treatment,V-TERM,تداوی,درمان,no,form B is the majority in Afghan-audience news,written,approved,4,1,2,0,1,0,2,0,2
+FLORES-200,geo.cldr.PT,Portugal,V-NE,پرتگال,پرتغال,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,cldr,cldr,4,0,0,0,4,0,0,0,4
+FLORES-200,government_a.regulation_instrument_below_a_law,regulation (instrument below a law),V-TERM,مقرره | مقرره‌ها,آیین‌نامه | آئین‌نامه,no,form B is the majority in Afghan-audience news,generated,approved,4,0,0,0,4,0,0,0,4
+FLORES-200,health.vaccine,vaccine,V-LEX,واکسین,واکسن,yes,kept apart on both sides,written,approved,4,3,0,0,1,0,2,0,2
+FLORES-200,geo.cldr.KH,Cambodia,V-NE,کمپوچیا,کامبوج,no,too few uses in Afghan-audience news,cldr,cldr,3,0,0,0,3,0,3,0,0
+FLORES-200,geo.cldr.ET,Ethiopia,V-NE,ایتوپیا,اتیوپی,no,too few uses in Afghan-audience news,cldr,cldr,3,3,0,0,0,0,3,0,0
+FLORES-200,law_and_just.criminal_adjective,criminal (adjective),V-TERM,جزایی | جزائی,کیفری,no,form B is the majority in Afghan-audience news,generated,approved,3,0,0,0,3,1,2,0,0
+FLORES-200,law_and_just.lawyer_defence_counsel,"lawyer, defence counsel",V-TERM,وکیل مدافع | وکلای مدافع,وکیل دادگستری | وکیل پایه یک دادگستری,no,form A is also in Iranian use,generated,approved,3,0,0,0,3,0,0,0,3
+FLORES-200,health.tuberculosis,tuberculosis,V-TERM,توبرکلوز,سل,no,too few uses in Afghan-audience news,generated,approved,3,2,1,0,0,0,3,0,0
+FLORES-200,month.gregorian.04,April,V-CAL,اپریل,آوریل,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,3,2,0,0,1,0,2,0,1
+FLORES-200,health.infectious_adjective,infectious (adjective),V-TERM,انتانی,عفونی,no,form B is the majority in Afghan-audience news,generated,approved,3,0,3,0,0,0,3,0,0
+FLORES-200,tech.journalist,journalist,V-LEX,ژورنالیست,روزنامه‌نگار,no,form B is the majority in Afghan-audience news,written,approved,3,1,0,0,2,0,2,0,1
+FLORES-200,general_form.volunteer_voluntary,volunteer; voluntary,V-LEX,رضاکار | رضاکاران | رضاکارانه,داوطلبانه | داوطلب,no,form B is the majority in Afghan-audience news,generated,approved,3,2,1,0,0,0,1,0,2
+FLORES-200,lang.cldr.sv,Swedish,V-NE,سویدنی,سوئدی,no,too few uses in Afghan-audience news,cldr,cldr,3,3,0,0,0,0,1,0,2
+FLORES-200,lang.cldr.pl,Polish,V-NE,پولندی,لهستانی,no,too few uses in Afghan-audience news,cldr,cldr,3,0,1,0,2,0,0,0,3
+FLORES-200,technology.software,software,V-TERM,سافت‌ویر | نرم‌افزار,نرم‌افزار,no,no countable pair,generated,approved,3,0,0,0,3,0,0,0,3
+FLORES-200,geo.cldr.RO,Romania,V-NE,رومانیا,رومانی,no,too few uses in Afghan-audience news,cldr,cldr,3,2,0,0,1,1,2,0,0
+FLORES-200,geo.cldr.EE,Estonia,V-NE,استونیا,استونی,no,too few uses in Afghan-audience news,cldr,cldr,3,3,0,0,0,0,3,0,0
+FLORES-200,titles_and_l.engineer_title_before_a_name,Engineer (title before a name),V-LEX,انجنیر | انجینر | انجنیران,مهندس | مهندسان | مهندسین,no,divided in Afghan-audience news,generated,approved,3,1,0,0,2,0,2,0,1
+FLORES-200,finance_and_.income_tax,income tax,V-TERM,مالیات بر عایدات,مالیات بر درآمد,no,too few uses in Afghan-audience news,generated,approved,3,3,0,0,0,0,3,0,0
+FLORES-200,finance_and_.billion,billion,V-LEX,بیلیون | میلیارد,میلیارد,no,no countable pair,generated,approved,3,1,0,0,2,0,0,0,3
+FLORES-200,military_and.command_headquarters,"command, headquarters",V-LEX,قوماندانی | قومندانی,فرماندهی,no,form B is the majority in Afghan-audience news,generated,approved,3,0,0,0,3,0,2,0,1
+FLORES-200,education.professor_title,professor (title),V-LEX,پروفیسور,پروفسور,no,too few uses in Afghan-audience news,generated,approved,3,3,0,0,0,0,1,0,2
+FLORES-200,education.pencil,pencil,V-LEX,پنسل,مداد,no,too few uses in Afghan-audience news,generated,approved,3,0,0,0,3,0,3,0,0
+FLORES-200,geo.cldr.CU,Cuba,V-NE,کیوبا,کوبا,no,form B is the majority in Afghan-audience news,cldr,cldr,3,0,3,0,0,0,3,0,0
+FLORES-200,transport.highway,highway,V-TERM,شاهراه | شاهراه‌ها,بزرگراه | آزادراه | اتوبان,yes,kept apart on both sides,generated,approved,3,1,2,0,0,0,3,0,0
+FLORES-200,geo.cldr.VE,Venezuela,V-NE,ونزویلا,ونزوئلا,no,divided in Afghan-audience news,cldr,cldr,3,0,0,0,3,0,3,0,0
+FLORES-200,lang.cldr.ko,Korean,V-NE,کوریایی,کره‌ای,no,too few uses in Afghan-audience news,cldr,cldr,3,3,0,0,0,0,2,0,1
+FLORES-200,geo.cldr.PY,Paraguay,V-NE,پاراگوای,پاراگوئه,no,too few uses in Afghan-audience news,cldr,cldr,3,0,3,0,0,0,3,0,0
+FLORES-200,technology.post_office_postal_service,post office; postal service,V-TERM,پسته‌خانه | پسته,اداره پست | پست,no,form B is the majority in Afghan-audience news,generated,approved,3,0,0,0,3,0,3,0,0
+FLORES-200,geo.cldr.FI,Finland,V-NE,فنلند,فنلاند,yes,kept apart on both sides,cldr,cldr,3,3,0,0,0,0,3,0,0
+FLORES-200,geo.cldr.DK,Denmark,V-NE,دنمارک,دانمارک,no,divided in Afghan-audience news,cldr,cldr,3,1,2,0,0,0,3,0,0
+FLORES-200,geo.cldr.KE,Kenya,V-NE,کینیا,کنیا,no,divided in Afghan-audience news,cldr,cldr,3,2,1,0,0,0,3,0,0
+FLORES-200,transport.motorcycle,motorcycle,V-LEX,موترسایکل | موتر سایکل | موتورسایکل,موتورسیکلت | موتور سیکلت,no,kept apart on both sides,written,approved,2,1,0,0,1,0,0,0,2
+FLORES-200,transport.helicopter,helicopter,V-TERM,هلیکوپتر | چرخبال | هلی‌کوپتر,بالگرد | هلی‌کوپتر,no,divided in Afghan-audience news,generated,approved,2,2,0,0,0,2,0,0,0
+FLORES-200,finance_and_.expenditure_expenses,"expenditure, expenses",V-TERM,مصارف | مصرف,هزینه | هزینه‌ها,no,form B is the majority in Afghan-audience news,generated,approved,2,0,0,0,2,0,2,0,0
+FLORES-200,education.conference_gathering,"conference, gathering",V-LEX,کنفرانس | گردهمایی,همایش,no,divided in Afghan-audience news,generated,approved,2,2,0,0,0,2,0,0,0
+FLORES-200,elections_an.voting_polling,"voting, polling",V-TERM,رأی‌دهی | رای‌دهی | رأی دهی,رأی‌گیری | اخذ رأی,no,form B is the majority in Afghan-audience news,generated,approved,2,0,2,0,0,0,2,0,0
+FLORES-200,admin.salary,salary,V-LEX,معاش | معاشات,حقوق ماهانه | حقوق و دستمزد | دستمزد,no,divided in Afghan-audience news,written,approved,2,0,1,0,1,0,1,0,1
+FLORES-200,geo.cldr.NP,Nepal,V-NE,نیپال,نپال,no,form B is the majority in Afghan-audience news,cldr,cldr,2,1,0,0,1,0,1,0,1
+FLORES-200,government_a.amendment,amendment,V-TERM,تعدیل | تعدیلات,اصلاح | اصلاحیه | بازنگری,no,form B is the majority in Afghan-audience news,generated,approved,2,0,0,0,2,0,2,0,0
+FLORES-200,geo.cldr.ZW,Zimbabwe,V-NE,زیمبابوی,زیمبابوه,no,divided in Afghan-audience news,cldr,cldr,2,0,2,0,0,0,2,0,0
+FLORES-200,health.diabetes,diabetes,V-TERM,مرض شکر | شکر,دیابت | مرض قند | بیماری قند,no,too few uses in Afghan-audience news,generated,approved,2,0,0,0,2,0,2,0,0
+FLORES-200,everyday.cleaning,cleaning,V-LEX,پاک‌کاری | تنظیف,نظافت | تمیزکاری,no,divided in Afghan-audience news,generated,approved,2,0,0,0,2,0,0,0,2
+FLORES-200,every.shoes,shoes,V-LEX,بوت,کفش,no,divided in Afghan-audience news,written,approved,2,2,0,0,0,0,2,0,0
+FLORES-200,geo.cldr.NG,Nigeria,V-NE,نیجریا,نیجریه,no,too few uses in Afghan-audience news,cldr,cldr,2,0,0,0,2,0,2,0,0
+FLORES-200,technology.theatre,theatre,V-LEX,تیاتر,تئاتر | تآتر,no,too few uses in Afghan-audience news,generated,approved,2,1,1,0,0,0,2,0,0
+FLORES-200,geo.cldr.BG,Bulgaria,V-NE,بلغاریا,بلغارستان,no,too few uses in Afghan-audience news,cldr,cldr,2,1,0,0,1,0,2,0,0
+FLORES-200,education.engineering,engineering,V-TERM,انجنیری,مهندسی,no,form B is the majority in Afghan-audience news,generated,approved,2,0,0,0,2,0,2,0,0
+FLORES-200,every.chair,chair,V-LEX,چوکی,صندلی,no,divided in Afghan-audience news,written,approved,2,2,0,0,0,0,2,0,0
+FLORES-200,geo.cldr.MX,Mexico,V-NE,مکسیکو,مکزیک,no,divided in Afghan-audience news,cldr,cldr,2,0,1,0,1,0,1,0,1
+FLORES-200,education.computer_science,computer science,V-TERM,کمپیوتر ساینس,علوم کامپیوتر | علوم رایانه,no,too few uses in Afghan-audience news,generated,approved,2,1,0,0,1,0,2,0,0
+FLORES-200,geo.cldr.IE,Ireland,V-NE,آیرلند,ایرلند,no,form B is the majority in Afghan-audience news,cldr,cldr,2,0,2,0,0,0,2,0,0
+FLORES-200,immigration_.diplomat_diplomatic,"diplomat, diplomatic",V-LEX,دیپلومات | دیپلوماتیک | دیپلوماسی,دیپلمات | دیپلماتیک | دیپلماسی,no,form B is the majority in Afghan-audience news,generated,approved,2,2,0,0,0,0,2,0,0
+FLORES-200,lang.cldr.nl,Dutch,V-NE,هالندی,هلندی,no,too few uses in Afghan-audience news,cldr,cldr,2,2,0,0,0,0,1,0,1
+FLORES-200,transport.truck,truck,V-LEX,لاری,کامیون,no,divided in Afghan-audience news,written,approved,2,1,0,0,1,0,1,0,1
+FLORES-200,every.tomato,tomato,V-LEX,بادنجان رومی,گوجه‌فرنگی | گوجه,no,too few uses in Afghan-audience news,written,approved,2,1,0,0,1,0,2,0,0
+FLORES-200,admin.number,number (as in ID number),V-LEX,نمبر,شماره,no,form B is the majority in Afghan-audience news,written,approved,2,0,2,0,0,0,2,0,0
+FLORES-200,geo.cldr.HR,Croatia,V-NE,کروشیا,کرواسی,no,too few uses in Afghan-audience news,cldr,cldr,2,1,0,0,1,0,2,0,0
+FLORES-200,every.thanks_merci,thanks (French loan),V-REG,تشکر,مرسی,no,too few uses in Afghan-audience news,written,approved,2,1,0,0,1,1,0,0,1
+FLORES-200,health.medicine,medicine (drug),V-LEX,دوا,دارو,no,form B is the majority in Afghan-audience news,written,approved,2,0,1,0,1,1,1,0,0
+FLORES-200,transport.vehicles_formal_collective,vehicles (formal collective),V-TERM,وسایط نقلیه | وسایط | واسطه نقلیه | واسطه,وسایل نقلیه | وسیله نقلیه,no,divided in Afghan-audience news,generated,approved,2,0,2,0,0,0,1,0,1
+FLORES-200,health.oxygen,oxygen,V-TERM,آکسیجن | اکسیجن,اکسیژن,no,too few uses in Afghan-audience news,generated,approved,2,2,0,0,0,0,1,0,1
+FLORES-200,every.captain,"captain (team, ship)",V-LEX,کپتان,کاپیتان,no,form B is the majority in Afghan-audience news,written,approved,2,1,0,0,1,0,2,0,0
+FLORES-200,geo.cldr.LY,Libya,V-NE,لیبیا,لیبی,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,cldr,cldr,2,2,0,0,0,0,2,0,0
+FLORES-200,government_a.registration_of_a_firm_a_vehicle_a_perso,"registration (of a firm, a vehicle, a person)",V-LEX,راجستر | ثبت و راجستر,ثبت | ثبت‌نام,no,form B is the majority in Afghan-audience news,generated,approved,2,0,2,0,0,0,2,0,0
+FLORES-200,everyday.stadium,stadium,V-LEX,استدیوم,استادیوم | ورزشگاه,no,form B is the majority in Afghan-audience news,generated,approved,2,1,1,0,0,0,2,0,0
+FLORES-200,health.alcohol,alcohol,V-LEX,الکول,الکل,no,too few uses in Afghan-audience news,generated,approved,2,0,0,0,2,0,2,0,0
+FLORES-200,law_and_just.indictment,indictment,V-TERM,صورت دعوا | صورت دعوی | صورت دعوای,کیفرخواست,no,too few uses in Afghan-audience news,generated,approved,2,0,0,0,2,0,1,0,1
+FLORES-200,month.gregorian.02,February,V-CAL,فبروری,فوریه,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,2,2,0,0,0,0,2,0,0
+FLORES-200,government_a.regional,regional,V-LEX,منطقوی,منطقه‌ای,no,form B is the majority in Afghan-audience news,generated,approved,2,0,1,0,1,0,2,0,0
+FLORES-200,every.bottle,bottle,V-LEX,بوتل,,no,no countable pair,written,approved,2,2,0,0,0,0,0,0,2
+FLORES-200,law_and_just.prison,prison,V-TERM,محبس | محابس | محبوس,زندان | زندانی,no,form B is the majority in Afghan-audience news,generated,approved,2,0,1,0,1,0,2,0,0
+FLORES-200,law_and_just.sanctions,sanctions,V-TERM,تعزیرات,تحریم | تحریم‌ها,no,form B is the majority in Afghan-audience news,generated,approved,2,0,1,0,1,0,2,0,0
+FLORES-200,every.afternoon,afternoon,V-LEX,بعد از چاشت | بعدازچاشت,بعدازظهر | بعد از ظهر,no,form B is the majority in Afghan-audience news,written,approved,2,1,1,0,0,0,2,0,0
+FLORES-200,general_form.was_held_meeting_event,"was held (meeting, event)",V-REG,دایر گردید | دایر شد,برگزار شد | برگزار گردید | برگزار شده,no,form B is the majority in Afghan-audience news,generated,approved,2,0,1,0,1,0,2,0,0
+FLORES-200,health.toilet,toilet (bathroom),V-LEX,تشناب,دستشویی,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,written,approved,2,1,0,0,1,0,0,0,2
+FLORES-200,military_and.terrorism,terrorism,V-LEX,تروریزم,تروریسم,no,divided in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+FLORES-200,everyday.cousin_mother_s_brother_s_child,cousin (mother's brother's child),V-LEX,بچه ماما | پسر ماما | دختر ماما,پسردایی | دختردایی,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+FLORES-200,admin.municipality,municipality,V-TERM,شاروالی | ښاروالی,شهرداری,no,divided in Afghan-audience news,written,approved,1,0,0,0,1,0,1,0,0
+FLORES-200,military_and.regiment,regiment,V-TERM,غند,,no,no countable pair,generated,approved,1,0,0,0,1,0,0,0,1
+FLORES-200,geo.cldr.SK,Slovakia,V-NE,سلواکیا,اسلواکی,no,too few uses in Afghan-audience news,cldr,cldr,1,0,0,0,1,0,1,0,0
+FLORES-200,time_measure.avalanche,avalanche,V-LEX,برف‌کوچ,بهمن,no,too few uses in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,geo.cldr.MY,Malaysia,V-NE,مالیزیا,مالزی,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,cldr,cldr,1,0,0,0,1,0,1,0,0
+FLORES-200,month.gregorian.12,December,V-CAL,دسمبر,دسامبر,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,1,1,0,0,0,0,1,0,0
+FLORES-200,technology.digital,digital,V-TERM,دیجیتل | دیجیتلی,دیجیتال | دیجیتالی,no,form B is the majority in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,work.commerce,commerce,V-LEX,تجارت | تجارتی,بازرگانی,no,form A is also in Iranian use,generated,approved,1,1,0,0,0,1,0,0,0
+FLORES-200,military_and.division,division,V-TERM,فرقه,لشکر,no,divided in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+FLORES-200,education.physics,physics,V-TERM,فزیک,فیزیک,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+FLORES-200,geo.cldr.PA,Panama,V-NE,پانامه,پاناما,no,form B is the majority in Afghan-audience news,cldr,cldr,1,0,0,0,1,0,1,0,0
+FLORES-200,geo.cldr.AO,Angola,V-NE,انگولا,آنگولا,no,too few uses in Afghan-audience news,cldr,cldr,1,1,0,0,0,0,1,0,0
+FLORES-200,everyday.chocolate_candy,"chocolate, candy",V-LEX,چاکلیت | چاکلت,شکلات,no,too few uses in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,work.farmer,farmer,V-LEX,دهقان | دهقانان | دهاقین,کشاورز | کشاورزان,no,divided in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+FLORES-200,government_a.strategy,strategy,V-LEX,استراتیژی | ستراتیژی,راهبرد | استراتژی,no,form B is the majority in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+FLORES-200,finance_and_.profit,profit,V-TERM,مفاد | مفاد خالص,سود | سود خالص,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+FLORES-200,geo.cldr.LT,Lithuania,V-NE,لتوانیا,لیتوانی,no,too few uses in Afghan-audience news,cldr,cldr,1,1,0,0,0,0,1,0,0
+FLORES-200,lang.cldr.no,Norwegian,V-NE,نارویژی,نروژی,no,too few uses in Afghan-audience news,cldr,cldr,1,0,0,0,1,0,1,0,0
+FLORES-200,geo.cldr.PE,Peru,V-NE,پیرو,پرو,no,divided in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,1,0,0
+FLORES-200,every.blanket,blanket,V-LEX,کمپل,پتو,no,too few uses in Afghan-audience news,written,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,geo.cldr.LV,Latvia,V-NE,لاتویا,لتونی,no,too few uses in Afghan-audience news,cldr,cldr,1,1,0,0,0,0,1,0,0
+FLORES-200,every.potato,potato,V-LEX,کچالو,سیب‌زمینی,no,kept apart on both sides,written,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,finance_and_.banknote,banknote,V-LEX,بانکنوت | بانک‌نوت,اسکناس,no,too few uses in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,administrati.governor_s_office,governor's office,V-TERM,مقام ولایت | دفتر مقام ولایت,استانداری,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+FLORES-200,mil.colonel,colonel,V-TERM,دگروال,سرهنگ,no,too few uses in Afghan-audience news,written,approved,1,0,0,0,1,0,1,0,0
+FLORES-200,lang.cldr.hr,Croatian,V-NE,کروشیایی,کروات,no,too few uses in Afghan-audience news,cldr,cldr,1,0,0,0,1,0,0,0,1
+FLORES-200,lang.cldr.is,Icelandic,V-NE,آیسلندی,ایسلندی,no,too few uses in Afghan-audience news,cldr,cldr,1,0,0,0,1,0,0,0,1
+FLORES-200,every.socks,socks,V-LEX,جراب,جوراب,no,too few uses in Afghan-audience news,written,approved,1,0,1,0,0,0,1,0,0
+FLORES-200,transport.corridor_trade_transit_air,"corridor (trade, transit, air)",V-LEX,دهلیز | دهلیزها,کریدور | راهرو | دالان,no,divided in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,finance_and_.payment_by_the_state,payment (by the state),V-TERM,تادیه | تادیات | تأدیه,پرداخت,no,form B is the majority in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+FLORES-200,edu.grade,grade (class year),V-LEX,صنف درسی | هم‌صنفی | همصنفی,,no,no countable pair,written,approved,1,1,0,0,0,0,0,0,1
+FLORES-200,health.health_worker,health worker,V-TERM,کارمند صحی | کارمندان صحی | کارکنان صحی,کارمند بهداشتی | کارکنان بهداشتی | بهورز,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,generated,approved,1,1,0,0,0,0,0,0,1
+FLORES-200,law_and_just.arrest,arrest,V-TERM,گرفتاری | گرفتار,دستگیری | دستگیر,no,divided in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+FLORES-200,technology.printer,printer,V-TERM,پرنتر,چاپگر | پرینتر,no,too few uses in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,lang.cldr.ga,Irish,V-NE,آیرلندی,ایرلندی,no,too few uses in Afghan-audience news,cldr,cldr,1,0,0,0,1,0,0,0,1
+FLORES-200,geo.cldr.SI,Slovenia,V-NE,سلونیا,اسلوونی,no,too few uses in Afghan-audience news,cldr,cldr,1,0,0,0,1,0,1,0,0
+FLORES-200,education.higher_education,higher education,V-TERM,تحصیلات عالی,آموزش عالی,no,divided in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,health.prevention,prevention,V-TERM,وقایه | وقایوی,پیشگیری | پیشگیرانه,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+FLORES-200,health.malaria,malaria,V-TERM,ملاریا,مالاریا,no,too few uses in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,education.tuition_fee,tuition fee,V-TERM,فیس,شهریه,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,lang.cldr.id,Indonesian,V-NE,اندونیزیایی,اندونزیایی,no,too few uses in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,0,0,1
+FLORES-200,everyday.courtyard_walled_house_compound,courtyard; walled house compound,V-LEX,حویلی | حولی,حیاط,no,divided in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+FLORES-200,technology.spare_part,spare part,V-LEX,پرزه‌جات | پرزه | پرزه‌ها,قطعات یدکی | لوازم یدکی | قطعه یدکی,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+FLORES-200,health.clinic,clinic,V-LEX,کلینیک,درمانگاه,no,form A is also in Iranian use,written,approved,1,1,0,0,0,1,0,0,0
+FLORES-200,technology.switch,switch,V-LEX,سویچ,سوئیچ,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+FLORES-200,immigration_.protocol,protocol,V-LEX,پروتوکول,پروتکل,no,too few uses in Afghan-audience news,generated,approved,1,1,0,0,0,0,0,0,1
+FLORES-200,titles_and_l.ceremony_official_gathering,"ceremony, official gathering",V-REG,محفل | طی محفلی | محفلی,مراسم | آیین | مراسمی | طی مراسمی,no,form B is the majority in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+FLORES-200,everyday.repair,repair,V-LEX,ترمیم,تعمیر | تعمیرات,no,form A is also in Iranian use,generated,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,geo.cldr.ID,Indonesia,V-NE,اندونیزیا,اندونزی,no,kept apart on both sides,cldr,cldr,1,0,0,0,1,0,1,0,0
+FLORES-200,admin.mayor,mayor,V-TERM,شاروال | ښاروال,شهردار,no,divided in Afghan-audience news,written,approved,1,0,1,0,0,0,1,0,0
+FLORES-200,geo.cldr.MT,Malta,V-NE,مالتا,مالت,no,too few uses in Afghan-audience news,cldr,cldr,1,1,0,0,0,0,1,0,0
+FLORES-200,education.academy,academy,V-TERM,اکادمی,آکادمی | فرهنگستان,no,form A is also in Iranian use,generated,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,finance_and_.auction,auction,V-TERM,لیلام,مزایده | حراج,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+FLORES-200,identity_and.marital_status,marital status,V-TERM,حالت مدنی,وضعیت تأهل,no,too few uses in Afghan-audience news,generated,approved,1,0,1,0,0,0,0,0,1
+FLORES-200,health.pathology,pathology,V-TERM,پتالوژی | پتولوژی,پاتولوژی,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+FLORES-200,military_and.battalion,battalion,V-TERM,کندک,,no,no countable pair,generated,approved,1,0,0,0,1,0,0,0,1
+FLORES-200,transport.mountain_pass,mountain pass,V-LEX,کوتل,گردنه,no,kept apart on both sides,generated,approved,1,0,0,0,1,0,0,0,1
+FLORES-200,geo.cldr.SO,Somalia,V-NE,سومالیه,سومالی,no,too few uses in Afghan-audience news,cldr,cldr,1,0,0,0,1,0,1,0,0
+FLORES-200,geo.cldr.KR,South Korea,V-NE,کوریای جنوبی,کرهٔ جنوبی,yes,kept apart on both sides,cldr,cldr,1,1,0,0,0,0,1,0,0
+FLORES-200,law.supreme_court,Supreme Court (of Afghanistan / of Iran),V-NE,ستره محکمه,دیوان عالی کشور | دیوان عالی,no,divided in Afghan-audience news,written,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,technology.filter,filter,V-LEX,فلتر | فلترها,فیلتر | فیلترها,no,too few uses in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+FLORES-200,time_measure.snowfall,snowfall,V-LEX,برف‌باری,بارش برف,no,divided in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+FLORES-200,geo.cldr.KP,North Korea,V-NE,کوریای شمالی,کرهٔ شمالی,no,kept apart on both sides,cldr,cldr,1,1,0,0,0,0,1,0,0
+FLORES-200,technology.technical,technical,V-TERM,تخنیکی | تخنیک,فنی,no,divided in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+FLORES-200,geo.cldr.MG,Madagascar,V-NE,مادغاسکر,ماداگاسکار,no,too few uses in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,1,0,0
+FLORES-200,every.yes,yes,V-LEX,بلی,بله,no,divided in Afghan-audience news,written,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,admin.petition,petition (written application),V-TERM,عریضه,دادخواست,no,divided in Afghan-audience news,written,approved,1,0,0,0,1,0,1,0,0
+FLORES-200,geo.cldr.BD,Bangladesh,V-NE,بنگله‌دیش | بنگلادیش,بنگلادش,no,divided in Afghan-audience news,cldr,cldr,1,1,0,0,0,0,1,0,0
+FLORES-200,health.kidney,kidney,V-TERM,گرده,کلیه,no,divided in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,geo.cldr.MZ,Mozambique,V-NE,موزمبیق,موزامبیک,no,too few uses in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,1,0,0
+FLORES-200,immigration_.consulate,consulate,V-LEX,قونسلگری | قنسلگری | جنرال قنسلگری,کنسولگری | سرکنسولگری,no,divided in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+FLORES-200,military_and.intelligence_service_activity,"intelligence (service, activity)",V-TERM,استخبارات | استخباراتی,اطلاعات | اطلاعاتی,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+FLORES-200,government_a.civilian,civilian,V-LEX,ملکی | افراد ملکی,غیرنظامی | غیرنظامیان,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+FLORES-200,every.trousers,trousers,V-LEX,پتلون,شلوار,no,too few uses in Afghan-audience news,written,approved,1,1,0,0,0,0,1,0,0
+FLORES-200,admin.form,form (document),V-LEX,فورم | فورمه,فرم,no,divided in Afghan-audience news,written,approved,1,0,0,0,1,0,0,0,1
+FLORES-200,edu.dormitory,dormitory,V-LEX,لیلیه,خوابگاه,no,too few uses in Afghan-audience news,written,approved,1,0,1,0,0,0,0,0,1
+FLORES-200,education.institute,institute,V-TERM,انستیتوت,انستیتو | پژوهشکده | مؤسسه,no,divided in Afghan-audience news,generated,approved,1,1,0,0,0,0,0,0,1
+FLORES-200,technology.asphalt_asphalting,asphalt; asphalting,V-TERM,اسفالت | قیرریزی,آسفالت | آسفالت‌ریزی | آسفالت‌کاری,no,too few uses in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+FLORES-200,everyday.cousin_father_s_brother_s_child,cousin (father's brother's child),V-LEX,بچه کاکا | پسر کاکا | دختر کاکا,پسرعمو | دخترعمو,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+FLORES-200,technology.fiber_optic,fiber optic,V-TERM,فایبر نوری,فیبر نوری,no,too few uses in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+NTREX-128,geo.america,America,V-NE,امریکا,آمریکا,yes,kept apart on both sides,written,approved,125,19,56,3,47,0,60,0,65
+NTREX-128,admin.percent,percent,V-LEX,فیصد,درصد,no,form B is the majority in Afghan-audience news,written,approved,44,10,18,0,16,0,37,0,7
+NTREX-128,admin.police,police,V-LEX,پولیس,پلیس,yes,kept apart on both sides,written,approved,42,41,0,0,1,0,42,0,0
+NTREX-128,military_and.police_arabic_term_used_by_the_de_facto_,police (Arabic term used by the de facto authorities),V-INST,شرطه | نیروهای شرطه,پلیس,no,too few uses in Afghan-audience news,generated,approved,42,0,0,0,42,0,42,0,0
+NTREX-128,law.court,court,V-TERM,محکمه | محاکم,دادگاه,no,divided in Afghan-audience news,written,approved,41,24,0,0,17,0,25,0,16
+NTREX-128,geo.cldr.ID,Indonesia,V-NE,اندونیزیا,اندونزی,no,kept apart on both sides,cldr,cldr,31,27,0,0,4,0,30,0,1
+NTREX-128,geo.cldr.KP,North Korea,V-NE,کوریای شمالی,کرهٔ شمالی,no,kept apart on both sides,cldr,cldr,27,22,2,2,1,0,27,0,0
+NTREX-128,edu.school,school,V-LEX,مکتب | مکاتب,,no,no countable pair,written,approved,25,21,0,0,4,0,0,0,25
+NTREX-128,geo.germany,Germany,V-NE,جرمنی,آلمان,no,form B is the majority in Afghan-audience news,written,approved,23,15,7,0,1,0,22,0,1
+NTREX-128,law.supreme_court,Supreme Court (of Afghanistan / of Iran),V-NE,ستره محکمه,دیوان عالی کشور | دیوان عالی,no,divided in Afghan-audience news,written,approved,23,16,0,0,7,0,12,0,11
+NTREX-128,admin.report,report,V-LEX,راپور,گزارش,no,form B is the majority in Afghan-audience news,written,approved,21,1,19,0,1,0,18,0,3
+NTREX-128,money.dollar,dollar,V-LEX,دالر,دلار,yes,kept apart on both sides,written,approved,21,5,0,0,16,0,18,0,3
+NTREX-128,geo.cldr.MX,Mexico,V-NE,مکسیکو,مکزیک,no,divided in Afghan-audience news,cldr,cldr,18,18,0,0,0,0,16,0,2
+NTREX-128,month.gregorian.06,June,V-CAL,جون,ژوئن,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,18,15,0,0,3,0,16,0,2
+NTREX-128,government_a.policy,policy,V-LEX,پالیسی | پالیسی‌ساز | پالیسی‌ها,سیاست | خط‌مشی | سیاست‌گذاری,no,form B is the majority in Afghan-audience news,generated,approved,18,13,4,0,1,0,15,0,3
+NTREX-128,tech.company,company,V-LEX,کمپنی,شرکت,no,form B is the majority in Afghan-audience news,written,approved,17,13,3,0,1,0,14,0,3
+NTREX-128,health.hospital,hospital,V-LEX,شفاخانه,بیمارستان,yes,kept apart on both sides,written,approved,17,17,0,0,0,0,16,0,1
+NTREX-128,month.gregorian.09,September,V-CAL,سپتمبر,سپتامبر,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,15,13,1,0,1,0,15,0,0
+NTREX-128,transport.restaurant,restaurant,V-LEX,رستورانت,رستوران,no,divided in Afghan-audience news,written,approved,15,12,1,0,2,0,13,0,2
+NTREX-128,education.conference_gathering,"conference, gathering",V-LEX,کنفرانس | گردهمایی,همایش,no,divided in Afghan-audience news,generated,approved,14,12,0,0,2,13,0,0,1
+NTREX-128,transport.airplane,airplane,V-LEX,طیاره,هواپیما,no,divided in Afghan-audience news,written,approved,14,2,6,0,6,0,10,0,4
+NTREX-128,everyday.matches,matches,V-LEX,گوگرد,کبریت,no,too few uses in Afghan-audience news,generated,approved,14,0,0,0,14,0,0,0,14
+NTREX-128,government_a.information,information,V-LEX,معلومات,اطلاعات,no,form B is the majority in Afghan-audience news,generated,approved,14,3,5,2,4,0,10,0,4
+NTREX-128,admin.province,province,V-TERM,ولایت | ولایات | ولایتی,استان | استانی,yes,kept apart on both sides,written,approved,14,9,0,0,5,0,8,0,6
+NTREX-128,every.oclock,o'clock,V-LEX,بجه,,no,no countable pair,written,approved,14,0,0,0,14,0,0,0,14
+NTREX-128,transport.street,street,V-LEX,سرک,خیابان,no,divided in Afghan-audience news,written,approved,14,1,0,0,13,0,11,0,3
+NTREX-128,transport.car,car,V-LEX,موتر,خودرو | اتومبیل,yes,kept apart on both sides,written,approved,14,13,0,0,1,0,11,0,3
+NTREX-128,every.shop,shop,V-LEX,دکان,مغازه,no,form A is also in Iranian use,written,approved,14,2,4,0,8,0,1,0,13
+NTREX-128,geo.cldr.BO,Bolivia,V-NE,بولیویا,بولیوی,no,too few uses in Afghan-audience news,cldr,cldr,13,13,0,0,0,0,13,0,0
+NTREX-128,elections_an.campaign,campaign,V-LEX,کمپاین | کمپاین انتخاباتی,کارزار | کمپین | پویش,no,form B is the majority in Afghan-audience news,generated,approved,13,10,0,0,3,0,7,0,6
+NTREX-128,military_and.company,company,V-TERM,تولی,گروهان,no,too few uses in Afghan-audience news,generated,approved,13,0,0,0,13,0,0,0,13
+NTREX-128,geo.un,United Nations,V-NE,,,no,no countable pair,written,approved,12,0,0,0,12,0,0,0,12
+NTREX-128,technology.online,online,V-TERM,آنلاین,برخط,no,form A is also in Iranian use,generated,approved,12,5,0,0,7,9,0,0,3
+NTREX-128,edu.university,university,V-LEX,پوهنتون,دانشگاه,no,form B is the majority in Afghan-audience news,written,approved,12,3,9,0,0,0,11,0,1
+NTREX-128,government_a.department_unit_below_a_directorate,department (unit below a directorate),V-TERM,آمریت,اداره,no,form B is the majority in Afghan-audience news,generated,approved,12,0,3,0,9,0,5,0,7
+NTREX-128,tech.technology,technology,V-LEX,تکنالوژی,فناوری | تکنولوژی | فن‌آوری,no,form B is the majority in Afghan-audience news,written,approved,12,7,4,0,1,0,11,0,1
+NTREX-128,health.treatment,treatment,V-TERM,تداوی,درمان,no,form B is the majority in Afghan-audience news,written,approved,12,0,1,0,11,0,6,0,6
+NTREX-128,health.doctor,doctor (physician; title),V-LEX,داکتر | داکتران,دکتر | پزشک | پزشکان,no,divided in Afghan-audience news,written,approved,11,2,0,0,9,0,9,0,2
+NTREX-128,lang.cldr.ko,Korean,V-NE,کوریایی,کره‌ای,no,too few uses in Afghan-audience news,cldr,cldr,11,2,0,0,9,0,0,0,11
+NTREX-128,law_and_just.sanctions,sanctions,V-TERM,تعزیرات,تحریم | تحریم‌ها,no,form B is the majority in Afghan-audience news,generated,approved,11,0,11,0,0,0,11,0,0
+NTREX-128,tech.telephone,telephone,V-LEX,تیلفون | تیلیفون | تلیفون | تلفون | تیلفونی | تلیفونی,تلفن | تلفنی,no,form B is the majority in Afghan-audience news,written,approved,10,9,0,0,1,0,5,0,5
+NTREX-128,lang.cldr.id,Indonesian,V-NE,اندونیزیایی,اندونزیایی,no,too few uses in Afghan-audience news,cldr,cldr,10,1,0,0,9,0,0,0,10
+NTREX-128,every.captain,"captain (team, ship)",V-LEX,کپتان,کاپیتان,no,form B is the majority in Afghan-audience news,written,approved,10,8,0,0,2,0,10,0,0
+NTREX-128,month.gregorian.07,July,V-CAL,جولای,ژوئیه,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,10,9,0,0,1,2,7,0,1
+NTREX-128,titles_and_l.prime_minister_of_a_foreign_government,prime minister (of a foreign government),V-TERM,صدراعظم,نخست‌وزیر,no,divided in Afghan-audience news,generated,approved,10,0,8,0,2,0,9,0,1
+NTREX-128,general_form.white_house,White House,V-NE,قصر سفید,کاخ سفید,no,divided in Afghan-audience news,generated,approved,9,8,1,0,0,0,9,0,0
+NTREX-128,health.health_noun,health (public health),V-TERM,صحت عامه | صحت,بهداشت عمومی | بهداشت | سلامت عمومی | سلامت همگانی,no,divided in Afghan-audience news,written,approved,9,2,0,0,7,0,2,0,7
+NTREX-128,admin.district,district (second-level unit),V-TERM,ولسوالی,شهرستان,yes,kept apart on both sides,written,approved,9,9,0,0,0,0,0,0,9
+NTREX-128,general_form.congress_united_states,Congress (United States),V-NE,کانگرس,کنگره,no,divided in Afghan-audience news,generated,approved,9,3,6,0,0,0,9,0,0
+NTREX-128,month.gregorian.11,November,V-CAL,نومبر,نوامبر,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,9,8,0,0,1,0,9,0,0
+NTREX-128,law_and_just.prison,prison,V-TERM,محبس | محابس | محبوس,زندان | زندانی,no,form B is the majority in Afghan-audience news,generated,approved,9,0,6,0,3,0,7,0,2
+NTREX-128,admin.responsible,responsible; official (hamza seat),V-ORTH,مسوول | مسوولان | مسوولین | مسوولیت | مسؤول | مسؤولان | مسؤولین | مسؤولیت,مسئول | مسئولان | مسئولین | مسئولیت,no,form B is the majority in Afghan-audience news,written,approved,8,3,0,0,5,0,5,0,3
+NTREX-128,edu.student_school,school student,V-LEX,متعلم,دانش‌آموز,no,form B is the majority in Afghan-audience news,written,approved,8,0,0,0,8,0,2,0,6
+NTREX-128,government_a.population,population,V-LEX,نفوس,جمعیت,no,form B is the majority in Afghan-audience news,generated,approved,8,5,2,0,1,0,6,0,2
+NTREX-128,law_and_just.arrest,arrest,V-TERM,گرفتاری | گرفتار,دستگیری | دستگیر,no,divided in Afghan-audience news,generated,approved,8,0,7,0,1,0,6,0,2
+NTREX-128,general_form.survey,survey,V-TERM,سروی | سروی‌ها,نظرسنجی | پیمایش,no,form B is the majority in Afghan-audience news,generated,approved,8,7,1,0,0,0,2,0,6
+NTREX-128,month.gregorian.10,October,V-CAL,اکتوبر,اکتبر,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,8,7,0,0,1,0,8,0,0
+NTREX-128,finance_and_.billion,billion,V-LEX,بیلیون | میلیارد,میلیارد,no,no countable pair,generated,approved,8,4,0,0,4,0,0,0,8
+NTREX-128,law.prosecutor,prosecutor,V-TERM,څارنوال | سارنوال,دادستان,no,form B is the majority in Afghan-audience news,written,approved,7,0,2,0,5,0,7,0,0
+NTREX-128,work.farmer,farmer,V-LEX,دهقان | دهقانان | دهاقین,کشاورز | کشاورزان,no,divided in Afghan-audience news,generated,approved,7,2,0,0,5,0,7,0,0
+NTREX-128,transport.hotel,hotel,V-LEX,هوتل,هتل,no,divided in Afghan-audience news,written,approved,7,6,0,0,1,0,6,0,1
+NTREX-128,transport.driver,driver,V-LEX,دریور,راننده,no,form B is the majority in Afghan-audience news,written,approved,7,0,6,0,1,0,5,0,2
+NTREX-128,geo.cldr.ES,Spain,V-NE,هسپانیه,اسپانیا,no,form B is the majority in Afghan-audience news,cldr,cldr,7,2,0,0,5,0,5,0,2
+NTREX-128,geo.cldr.CL,Chile,V-NE,چلی,شیلی,no,too few uses in Afghan-audience news,cldr,cldr,7,0,0,0,7,0,7,0,0
+NTREX-128,geo.cldr.SG,Singapore,V-NE,سینگاپور,سنگاپور,no,form B is the majority in Afghan-audience news,cldr,cldr,7,0,7,0,0,0,6,0,1
+NTREX-128,military_and.intelligence_service_activity,"intelligence (service, activity)",V-TERM,استخبارات | استخباراتی,اطلاعات | اطلاعاتی,no,form B is the majority in Afghan-audience news,generated,approved,7,2,1,0,4,0,2,0,5
+NTREX-128,health.vaccine,vaccine,V-LEX,واکسین,واکسن,yes,kept apart on both sides,written,approved,7,7,0,0,0,0,7,0,0
+NTREX-128,geo.cldr.SV,El Salvador,V-NE,السلوادور,السالوادور,no,too few uses in Afghan-audience news,cldr,cldr,6,0,0,0,6,0,6,0,0
+NTREX-128,health.patient,patient,V-LEX,مریض,بیمار,no,form B is the majority in Afghan-audience news,written,approved,6,2,0,0,4,0,3,0,3
+NTREX-128,time_measure.current_year_month_week,"current (year, month, week)",V-REG,سال روان | ماه روان | هفته روان,سال جاری | ماه جاری,no,form B is the majority in Afghan-audience news,generated,approved,6,0,0,0,6,0,0,0,6
+NTREX-128,time_measure.temperature,temperature,V-TERM,درجه حرارت | حرارت,دما | دمای,no,divided in Afghan-audience news,generated,approved,6,6,0,0,0,0,5,0,1
+NTREX-128,immigration_.diplomat_diplomatic,"diplomat, diplomatic",V-LEX,دیپلومات | دیپلوماتیک | دیپلوماسی,دیپلمات | دیپلماتیک | دیپلماسی,no,form B is the majority in Afghan-audience news,generated,approved,6,2,1,0,3,0,6,0,0
+NTREX-128,health.medical_medicine_field,medical; medicine (field),V-TERM,طبی | طب,پزشکی,no,divided in Afghan-audience news,generated,approved,6,6,0,0,0,0,5,1,0
+NTREX-128,transport.airline,airline,V-TERM,شرکت هوایی | شرکت‌های هوایی,شرکت هواپیمایی | هواپیمایی,no,divided in Afghan-audience news,generated,approved,6,5,0,0,1,0,6,0,0
+NTREX-128,every.afternoon,afternoon,V-LEX,بعد از چاشت | بعدازچاشت,بعدازظهر | بعد از ظهر,no,form B is the majority in Afghan-audience news,written,approved,6,0,5,0,1,0,4,0,2
+NTREX-128,mil.soldier,soldier,V-LEX,عسکر | عساکر,سرباز | سربازان,no,form B is the majority in Afghan-audience news,written,approved,5,0,3,0,2,0,4,0,1
+NTREX-128,tech.mobile,mobile phone,V-LEX,مبایل | تلیفون همراه,تلفن همراه | گوشی,no,form B is the majority in Afghan-audience news,written,approved,5,0,0,0,5,0,4,0,1
+NTREX-128,law.ago,attorney general and attorney general's office,V-NE,لوی څارنوالی | لوی سارنوالی | لوی څارنوال | لوی سارنوال,دادستانی کل | دادستان کل,no,form B is the majority in Afghan-audience news,written,approved,5,1,0,0,4,0,5,0,0
+NTREX-128,every.thanks_merci,thanks (French loan),V-REG,تشکر,مرسی,no,too few uses in Afghan-audience news,written,approved,5,3,0,0,2,0,0,0,5
+NTREX-128,education.professor_title,professor (title),V-LEX,پروفیسور,پروفسور,no,too few uses in Afghan-audience news,generated,approved,5,3,0,0,2,0,5,0,0
+NTREX-128,technology.website,website,V-TERM,ویب‌سایت | وب‌سایت | وبسایت | سایت,وبگاه | تارنما | وب‌سایت,no,form A is also in Iranian use,generated,approved,5,2,0,0,3,0,0,0,5
+NTREX-128,month.gregorian.03,March,V-CAL,مارچ,مارس,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,5,5,0,0,0,0,5,0,0
+NTREX-128,edu.highschool,high school,V-LEX,لیسه,دبیرستان,no,divided in Afghan-audience news,written,approved,5,2,0,0,3,0,2,0,3
+NTREX-128,everyday.cousin_mother_s_brother_s_child,cousin (mother's brother's child),V-LEX,بچه ماما | پسر ماما | دختر ماما,پسردایی | دختردایی,no,too few uses in Afghan-audience news,generated,approved,4,0,0,0,4,0,0,0,4
+NTREX-128,general_form.process,process,V-LEX,پروسه,فرایند | فرآیند,no,form B is the majority in Afghan-audience news,generated,approved,4,2,0,0,2,0,1,0,3
+NTREX-128,law_and_just.criminal_adjective,criminal (adjective),V-TERM,جزایی | جزائی,کیفری,no,form B is the majority in Afghan-audience news,generated,approved,4,0,0,0,4,0,1,0,3
+NTREX-128,elections_an.voting_polling,"voting, polling",V-TERM,رأی‌دهی | رای‌دهی | رأی دهی,رأی‌گیری | اخذ رأی,no,form B is the majority in Afghan-audience news,generated,approved,4,0,0,0,4,0,1,0,3
+NTREX-128,geo.cldr.PA,Panama,V-NE,پانامه,پاناما,no,form B is the majority in Afghan-audience news,cldr,cldr,4,4,0,0,0,0,4,0,0
+NTREX-128,government_a.strategy,strategy,V-LEX,استراتیژی | ستراتیژی,راهبرد | استراتژی,no,form B is the majority in Afghan-audience news,generated,approved,4,3,0,0,1,0,4,0,0
+NTREX-128,education.science_subject_faculty,"science (subject, faculty)",V-TERM,ساینس,علوم پایه | علوم,no,form B is the majority in Afghan-audience news,generated,approved,4,0,3,0,1,0,3,0,1
+NTREX-128,law_and_just.lawyer_defence_counsel,"lawyer, defence counsel",V-TERM,وکیل مدافع | وکلای مدافع,وکیل دادگستری | وکیل پایه یک دادگستری,no,form A is also in Iranian use,generated,approved,4,1,0,0,3,0,0,0,4
+NTREX-128,identity_and.resident_inhabitant,"resident, inhabitant",V-LEX,باشنده | باشندگان | باشنده‌گان,ساکن | ساکنان | اهالی,no,divided in Afghan-audience news,generated,approved,4,2,0,0,2,0,2,0,2
+NTREX-128,general_form.volunteer_voluntary,volunteer; voluntary,V-LEX,رضاکار | رضاکاران | رضاکارانه,داوطلبانه | داوطلب,no,form B is the majority in Afghan-audience news,generated,approved,4,1,0,0,3,0,0,0,4
+NTREX-128,transport.traffic_adjective,traffic (adjective),V-TERM,ترافیکی,رانندگی,no,divided in Afghan-audience news,generated,approved,4,0,0,0,4,0,0,0,4
+NTREX-128,titles_and_l.holding_of_a_meeting_or_event,holding (of a meeting or event),V-REG,تدویر | تدویر یافتن | دایر شدن,برگزاری | برگزار شد | برگزار,no,form B is the majority in Afghan-audience news,generated,approved,4,0,0,0,4,0,1,0,3
+NTREX-128,tech.program,program,V-LEX,پروگرام,برنامه,no,form B is the majority in Afghan-audience news,written,approved,4,0,4,0,0,0,4,0,0
+NTREX-128,transport.bicycle,bicycle,V-LEX,بایسکل,دوچرخه,no,too few uses in Afghan-audience news,written,approved,4,3,0,0,1,0,1,0,3
+NTREX-128,every.yes,yes,V-LEX,بلی,بله,no,divided in Afghan-audience news,written,approved,4,4,0,0,0,0,3,0,1
+NTREX-128,education.institute,institute,V-TERM,انستیتوت,انستیتو | پژوهشکده | مؤسسه,no,divided in Afghan-audience news,generated,approved,4,0,0,0,4,0,3,0,1
+NTREX-128,government_a.development,development,V-TERM,انکشاف | انکشافی,توسعه | توسعه‌ای,no,form B is the majority in Afghan-audience news,generated,approved,4,3,0,0,1,0,4,0,0
+NTREX-128,everyday.cousin_father_s_brother_s_child,cousin (father's brother's child),V-LEX,بچه کاکا | پسر کاکا | دختر کاکا,پسرعمو | دخترعمو,no,too few uses in Afghan-audience news,generated,approved,4,0,0,0,4,0,0,0,4
+NTREX-128,military_and.terrorism,terrorism,V-LEX,تروریزم,تروریسم,no,divided in Afghan-audience news,generated,approved,3,2,0,0,1,0,3,0,0
+NTREX-128,transport.helicopter,helicopter,V-TERM,هلیکوپتر | چرخبال | هلی‌کوپتر,بالگرد | هلی‌کوپتر,no,divided in Afghan-audience news,generated,approved,3,2,0,0,1,0,0,0,3
+NTREX-128,law_and_just.defendant_civil,defendant (civil),V-TERM,مدعی‌علیه | مدعی علیه,خوانده,no,form B is the majority in Afghan-audience news,generated,approved,3,0,0,0,3,0,0,0,3
+NTREX-128,month.gregorian.04,April,V-CAL,اپریل,آوریل,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,3,3,0,0,0,0,3,0,0
+NTREX-128,government_a.professional_adjective,professional (adjective),V-LEX,مسلکی,حرفه‌ای | تخصصی,no,form B is the majority in Afghan-audience news,generated,approved,3,2,0,0,1,0,2,0,1
+NTREX-128,work.announcement_advertisement_job,"announcement, advertisement (job)",V-LEX,اعلان | اعلانات | اعلان کاریابی,آگهی | آگهی استخدام,no,divided in Afghan-audience news,generated,approved,3,0,0,0,3,0,0,0,3
+NTREX-128,finance_and_.commercial,commercial,V-LEX,تجارتی,تجاری | بازرگانی,no,divided in Afghan-audience news,generated,approved,3,0,2,0,1,0,3,0,0
+NTREX-128,mil.army,army,V-LEX,اردوی ملی,ارتش,no,form B is the majority in Afghan-audience news,written,approved,3,0,0,0,3,0,2,0,1
+NTREX-128,health.nursing,nursing,V-TERM,نرسنگ,پرستاری,no,form B is the majority in Afghan-audience news,generated,approved,3,0,2,0,1,0,0,0,3
+NTREX-128,titles_and_l.participants,participants,V-REG,اشتراک‌کنندگان | اشتراک کنندگان | اشتراک | اشتراک‌کننده‌گان,شرکت‌کنندگان | شرکت | شرکت‌کننده‌گان,no,form B is the majority in Afghan-audience news,generated,approved,3,1,2,0,0,0,3,0,0
+NTREX-128,month.gregorian.01,January,V-CAL,جنوری,ژانویه,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,3,3,0,0,0,0,3,0,0
+NTREX-128,education.education_sector_schooling,education (sector; schooling),V-TERM,معارف | تعلیم و تربیه,آموزش و پرورش,no,form A is also in Iranian use,generated,approved,3,0,0,0,3,0,1,0,2
+NTREX-128,transport.airport,airport,V-LEX,میدان هوایی,فرودگاه,no,divided in Afghan-audience news,written,approved,3,3,0,0,0,0,3,0,0
+NTREX-128,technology.camera,camera,V-LEX,کمره | کمره‌ها,دوربین | دوربین‌ها,no,form B is the majority in Afghan-audience news,generated,approved,3,3,0,0,0,0,3,0,0
+NTREX-128,technology.switch,switch,V-LEX,سویچ,سوئیچ,no,too few uses in Afghan-audience news,generated,approved,3,0,0,0,3,0,0,0,3
+NTREX-128,health.medicine,medicine (drug),V-LEX,دوا,دارو,no,form B is the majority in Afghan-audience news,written,approved,3,1,0,0,2,0,3,0,0
+NTREX-128,geo.cldr.KR,South Korea,V-NE,کوریای جنوبی,کرهٔ جنوبی,yes,kept apart on both sides,cldr,cldr,3,2,0,1,0,0,3,0,0
+NTREX-128,education.education_field_of_study,education (field of study),V-TERM,تعلیم و تربیه,علوم تربیتی,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,generated,approved,3,0,0,0,3,0,0,0,3
+NTREX-128,month.gregorian.08,August,V-CAL,اگست,اوت,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,3,3,0,0,0,0,2,0,1
+NTREX-128,law_and_just.indictment,indictment,V-TERM,صورت دعوا | صورت دعوی | صورت دعوای,کیفرخواست,no,too few uses in Afghan-audience news,generated,approved,3,0,0,0,3,0,2,0,1
+NTREX-128,identity_and.documents_papers_for_an_application,"documents, papers (for an application)",V-TERM,اسناد | اسناد تحصیلی,مدارک | مدارک تحصیلی,no,divided in Afghan-audience news,generated,approved,3,3,0,0,0,1,1,0,1
+NTREX-128,geo.cldr.DK,Denmark,V-NE,دنمارک,دانمارک,no,divided in Afghan-audience news,cldr,cldr,3,2,0,0,1,0,3,0,0
+NTREX-128,everyday.mandarin,mandarin,V-LEX,کینو,نارنگی,no,too few uses in Afghan-audience news,generated,approved,2,0,0,0,2,0,0,0,2
+NTREX-128,health.ambulance,ambulance,V-LEX,امبولانس,آمبولانس,no,divided in Afghan-audience news,written,approved,2,2,0,0,0,0,1,0,1
+NTREX-128,government_a.natural_disasters,natural disasters,V-TERM,حوادث طبیعی | آفات طبیعی,بلایای طبیعی | حوادث غیرمترقبه,no,divided in Afghan-audience news,generated,approved,2,1,0,0,1,0,1,0,1
+NTREX-128,month.gregorian.12,December,V-CAL,دسمبر,دسامبر,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,2,2,0,0,0,0,2,0,0
+NTREX-128,tech.factory,factory,V-LEX,فابریکه,کارخانه,no,form B is the majority in Afghan-audience news,written,approved,2,2,0,0,0,0,2,0,0
+NTREX-128,every.holiday_leave,leave (time off),V-LEX,رخصتی,مرخصی | تعطیلات,no,form B is the majority in Afghan-audience news,written,approved,2,0,2,0,0,0,0,0,2
+NTREX-128,education.chemical_adjective,chemical (adjective),V-TERM,کیمیاوی | کیمیایی,شیمیایی,no,divided in Afghan-audience news,generated,approved,2,2,0,0,0,0,2,0,0
+NTREX-128,military_and.division,division,V-TERM,فرقه,لشکر,no,divided in Afghan-audience news,generated,approved,2,0,0,0,2,0,0,0,2
+NTREX-128,government_a.retirement_pension,"retirement, pension",V-TERM,تقاعد | حقوق تقاعد | تقاعدی,بازنشستگی | مستمری,no,too few uses in Afghan-audience news,generated,approved,2,1,1,0,0,0,1,0,1
+NTREX-128,finance_and_.import,import,V-TERM,تورید | توریدی,واردات,no,form B is the majority in Afghan-audience news,generated,approved,2,0,2,0,0,0,1,0,1
+NTREX-128,finance_and_.contractor,contractor,V-TERM,قراردادی | قراردادی‌ها | شرکت قراردادی | قراردادکننده,پیمانکار | پیمانکاران,no,divided in Afghan-audience news,generated,approved,2,2,0,0,0,0,1,0,1
+NTREX-128,every.shoes,shoes,V-LEX,بوت,کفش,no,divided in Afghan-audience news,written,approved,2,2,0,0,0,0,0,0,2
+NTREX-128,geo.australia,Australia,V-NE,آسترالیا,استرالیا,no,form B is the majority in Afghan-audience news,written,approved,2,2,0,0,0,0,2,0,0
+NTREX-128,geo.cldr.FM,Micronesia,V-NE,میکرونزیا,میکرونزی,no,too few uses in Afghan-audience news,cldr,cldr,2,2,0,0,0,0,2,0,0
+NTREX-128,lang.cldr.es,Spanish,V-NE,هسپانوی,اسپانیایی,no,too few uses in Afghan-audience news,cldr,cldr,2,0,0,0,2,0,0,0,2
+NTREX-128,transport.ticket,ticket,V-LEX,تکت,بلیت | بلیط,no,divided in Afghan-audience news,written,approved,2,2,0,0,0,0,2,0,0
+NTREX-128,education.curriculum,curriculum,V-TERM,نصاب تعلیمی | نصاب درسی | نصاب آموزشی | نصاب,برنامه درسی,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,generated,approved,2,1,0,0,1,0,0,0,2
+NTREX-128,geo.cldr.IE,Ireland,V-NE,آیرلند,ایرلند,no,form B is the majority in Afghan-audience news,cldr,cldr,2,0,2,0,0,0,2,0,0
+NTREX-128,transport.truck,truck,V-LEX,لاری,کامیون,no,divided in Afghan-audience news,written,approved,2,2,0,0,0,0,1,0,1
+NTREX-128,identity_and.surname,surname,V-TERM,تخلص,نام خانوادگی,no,too few uses in Afghan-audience news,generated,approved,2,2,0,0,0,0,2,0,0
+NTREX-128,everyday.grandfather,grandfather,V-LEX,پدرکلان,پدربزرگ,no,too few uses in Afghan-audience news,generated,approved,2,1,0,0,1,0,0,0,2
+NTREX-128,technology.software,software,V-TERM,سافت‌ویر | نرم‌افزار,نرم‌افزار,no,no countable pair,generated,approved,2,0,0,0,2,0,0,0,2
+NTREX-128,admin.number,number (as in ID number),V-LEX,نمبر,شماره,no,form B is the majority in Afghan-audience news,written,approved,2,0,2,0,0,0,2,0,0
+NTREX-128,education.academy,academy,V-TERM,اکادمی,آکادمی | فرهنگستان,no,form A is also in Iranian use,generated,approved,2,1,0,0,1,0,1,0,1
+NTREX-128,geo.cldr.JP,Japan,V-NE,جاپان,ژاپن,yes,kept apart on both sides,cldr,cldr,2,0,0,0,2,0,0,0,2
+NTREX-128,everyday.elevator,elevator,V-LEX,لفت,آسانسور,no,too few uses in Afghan-audience news,generated,approved,2,2,0,0,0,0,2,0,0
+NTREX-128,lang.cldr.ja,Japanese,V-NE,جاپانی,ژاپنی,no,kept apart on both sides,cldr,cldr,2,2,0,0,0,0,2,0,0
+NTREX-128,geo.cldr.AR,Argentina,V-NE,ارجنتاین,آرژانتین,no,divided in Afghan-audience news,cldr,cldr,2,0,0,0,2,0,2,0,0
+NTREX-128,everyday.stadium,stadium,V-LEX,استدیوم,استادیوم | ورزشگاه,no,form B is the majority in Afghan-audience news,generated,approved,2,1,0,0,1,0,2,0,0
+NTREX-128,education.pharmacy_field_of_study,pharmacy (field of study),V-TERM,فارمسی,داروسازی,no,too few uses in Afghan-audience news,generated,approved,2,0,0,0,2,0,0,0,2
+NTREX-128,government_a.civilian,civilian,V-LEX,ملکی | افراد ملکی,غیرنظامی | غیرنظامیان,no,form B is the majority in Afghan-audience news,generated,approved,2,2,0,0,0,0,2,0,0
+NTREX-128,tech.internet,internet,V-LEX,انترنت | انترنیت,اینترنت,no,divided in Afghan-audience news,written,approved,2,2,0,0,0,0,1,0,1
+NTREX-128,lang.cldr.it,Italian,V-NE,ایتالوی,ایتالیایی,no,form B is the majority in Afghan-audience news,cldr,cldr,2,0,1,0,1,0,2,0,0
+NTREX-128,government_a.regulation_instrument_below_a_law,regulation (instrument below a law),V-TERM,مقرره | مقرره‌ها,آیین‌نامه | آئین‌نامه,no,form B is the majority in Afghan-audience news,generated,approved,2,1,0,0,1,0,0,0,2
+NTREX-128,health.pharmacy,pharmacy,V-LEX,دواخانه,داروخانه,no,kept apart on both sides,written,approved,2,0,0,0,2,0,2,0,0
+NTREX-128,technology.cement,cement,V-TERM,سمنت,سیمان,no,kept apart on both sides,generated,approved,1,0,0,0,1,0,0,0,1
+NTREX-128,health.infected_afflicted,"infected, afflicted",V-TERM,مصاب | مصابین | مصابان,مبتلا | مبتلایان,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+NTREX-128,health.laboratory,laboratory,V-TERM,لابراتوار,آزمایشگاه,no,too few uses in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+NTREX-128,finance_and_.state_revenue,(state) revenue,V-TERM,عواید | عاید,درآمد | درآمدها,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+NTREX-128,technology.digital,digital,V-TERM,دیجیتل | دیجیتلی,دیجیتال | دیجیتالی,no,form B is the majority in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+NTREX-128,government_a.amendment,amendment,V-TERM,تعدیل | تعدیلات,اصلاح | اصلاحیه | بازنگری,no,form B is the majority in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+NTREX-128,law_and_just.court_decision,court decision,V-TERM,فیصله | فیصلهٔ محکمه,رأی | حکم | دادنامه,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+NTREX-128,military_and.logistics,logistics,V-LEX,لوژستیک | لوجستیک | لوژستیکی,لجستیک | آماد و پشتیبانی,no,divided in Afghan-audience news,generated,approved,1,1,0,0,0,0,0,0,1
+NTREX-128,finance_and_.profit,profit,V-TERM,مفاد | مفاد خالص,سود | سود خالص,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+NTREX-128,health.pregnant_pregnancy,pregnant; pregnancy,V-TERM,حامله | حامله‌دار | حاملگی,باردار | بارداری,no,form B is the majority in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+NTREX-128,law_and_just.court_of_appeal_2004_to_2021_name,court of appeal (2004 to 2021 name),V-TERM,محکمهٔ استیناف | محکمه استیناف,دادگاه تجدیدنظر,no,kept apart on both sides,generated,approved,1,0,0,0,1,0,0,0,1
+NTREX-128,geo.cldr.BE,Belgium,V-NE,بلجیم,بلژیک,no,kept apart on both sides,cldr,cldr,1,1,0,0,0,0,1,0,0
+NTREX-128,law_and_just.plaintiff_civil,plaintiff (civil),V-TERM,مدعی,خواهان,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+NTREX-128,admin.visa,visa,V-LEX,ویزه,ویزا | روادید,no,divided in Afghan-audience news,written,approved,1,1,0,0,0,0,1,0,0
+NTREX-128,every.coat,coat (jacket),V-LEX,کرتی,کت,no,too few uses in Afghan-audience news,written,approved,1,0,0,0,1,0,1,0,0
+NTREX-128,admin.implementation,implementation,V-TERM,تطبیق قانون | تطبیق پروژه,,no,no countable pair,written,approved,1,0,0,0,1,0,0,0,1
+NTREX-128,everyday.watermelon,watermelon,V-LEX,تربوز,هندوانه,no,too few uses in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+NTREX-128,tech.email_formal,email (Academy coinage),V-LEX,ایمیل,رایانامه,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,written,approved,1,1,0,0,0,1,0,0,0
+NTREX-128,tech.computer,computer,V-LEX,کمپیوتر,کامپیوتر | رایانه,no,divided in Afghan-audience news,written,approved,1,0,1,0,0,0,0,0,1
+NTREX-128,government_a.construction_of_public_works,construction (of public works),V-TERM,اعمار | اعمار مجدد,احداث | ساخت,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+NTREX-128,geo.cldr.GT,Guatemala,V-NE,گواتیمالا,گواتمالا,no,too few uses in Afghan-audience news,cldr,cldr,1,0,0,0,1,0,1,0,0
+NTREX-128,edu.phd,doctorate,V-TERM,دوکتورا | دکتورا,دکترا | دکتری,no,form B is the majority in Afghan-audience news,written,approved,1,0,1,0,0,0,1,0,0
+NTREX-128,geo.cldr.CO,Colombia,V-NE,کولمبیا,کلمبیا,no,divided in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,1,0,0
+NTREX-128,health.infectious_adjective,infectious (adjective),V-TERM,انتانی,عفونی,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+NTREX-128,military_and.commander,commander,V-LEX,قوماندان | قومندان | قوماندانی,فرمانده | فرماندهی,no,form B is the majority in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+NTREX-128,education.engineering,engineering,V-TERM,انجنیری,مهندسی,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+NTREX-128,edu.grade,grade (class year),V-LEX,صنف درسی | هم‌صنفی | همصنفی,,no,no countable pair,written,approved,1,1,0,0,0,0,0,0,1
+NTREX-128,every.chair,chair,V-LEX,چوکی,صندلی,no,divided in Afghan-audience news,written,approved,1,1,0,0,0,0,1,0,0
+NTREX-128,admin.village,village,V-LEX,قریه,روستا,no,form B is the majority in Afghan-audience news,written,approved,1,1,0,0,0,0,1,0,0
+NTREX-128,education.higher_education,higher education,V-TERM,تحصیلات عالی,آموزش عالی,no,divided in Afghan-audience news,generated,approved,1,0,0,0,1,1,0,0,0
+NTREX-128,identity_and.licence_permit,"licence, permit",V-TERM,جواز | جواز فعالیت | جوازنامه,مجوز | پروانه,no,divided in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+NTREX-128,education.biology,biology,V-TERM,بیولوژی,زیست‌شناسی,no,too few uses in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+NTREX-128,health.prevention,prevention,V-TERM,وقایه | وقایوی,پیشگیری | پیشگیرانه,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+NTREX-128,everyday.courtyard_walled_house_compound,courtyard; walled house compound,V-LEX,حویلی | حولی,حیاط,no,divided in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+NTREX-128,titles_and_l.ceremony_official_gathering,"ceremony, official gathering",V-REG,محفل | طی محفلی | محفلی,مراسم | آیین | مراسمی | طی مراسمی,no,form B is the majority in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+NTREX-128,law_and_just.power_of_attorney,power of attorney,V-TERM,وکالت‌خط | وکالت خط,وکالت‌نامه | وکالتنامه,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+NTREX-128,transport.vehicles_formal_collective,vehicles (formal collective),V-TERM,وسایط نقلیه | وسایط | واسطه نقلیه | واسطه,وسایل نقلیه | وسیله نقلیه,no,divided in Afghan-audience news,generated,approved,1,1,0,0,0,1,0,0,0
+NTREX-128,military_and.battalion,battalion,V-TERM,کندک,,no,no countable pair,generated,approved,1,0,0,0,1,0,0,0,1
+NTREX-128,health.oxygen,oxygen,V-TERM,آکسیجن | اکسیجن,اکسیژن,no,too few uses in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+NTREX-128,month.gregorian.05,May,V-CAL,می,مه,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,1,0,0,0,1,0,1,0,0
+NTREX-128,geo.cldr.SE,Sweden,V-NE,سویدن,سوئد,no,kept apart on both sides,cldr,cldr,1,0,0,0,1,0,0,0,1
+NTREX-128,everyday.ice_cream,ice cream,V-LEX,شیریخ,بستنی,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+NTREX-128,geo.cldr.NL,Netherlands,V-NE,هالند,هلند,no,kept apart on both sides,cldr,cldr,1,1,0,0,0,0,1,0,0
+NTREX-128,law_and_just.smuggler,smuggler,V-LEX,قاچاقبر | قاچاقبران,قاچاقچی | قاچاقچیان,no,divided in Afghan-audience news,generated,approved,1,1,0,0,0,0,0,0,1
+NTREX-128,mil.captain,captain (army rank),V-TERM,تورن,سروان,no,too few uses in Afghan-audience news,written,approved,1,0,0,0,1,0,0,0,1
+NTREX-128,transport.highway,highway,V-TERM,شاهراه | شاهراه‌ها,بزرگراه | آزادراه | اتوبان,yes,kept apart on both sides,generated,approved,1,1,0,0,0,0,1,0,0
+NTREX-128,technology.technical,technical,V-TERM,تخنیکی | تخنیک,فنی,no,divided in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+NTREX-128,education.educational_adjective,educational (adjective),V-LEX,تعلیمی,آموزشی,no,form B is the majority in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+NTREX-128,identity_and.fingerprint,fingerprint,V-TERM,نشان انگشت,اثر انگشت,no,too few uses in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+NTREX-128,government_a.accountability,accountability,V-TERM,حسابدهی | حساب‌دهی,پاسخگویی | پاسخ‌گویی,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+NTREX-128,admin.petition,petition (written application),V-TERM,عریضه,دادخواست,no,divided in Afghan-audience news,written,approved,1,0,1,0,0,0,0,0,1
+NTREX-128,geo.cldr.HN,Honduras,V-NE,هاندوراس,هندوراس,no,too few uses in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,1,0,0
+NTREX-128,month.gregorian.02,February,V-CAL,فبروری,فوریه,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,1,1,0,0,0,0,0,0,1
+NTREX-128,government_a.regional,regional,V-LEX,منطقوی,منطقه‌ای,no,form B is the majority in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+NTREX-128,law_and_just.court_of_appeal_name_used_by_the_de_fact,court of appeal (name used by the de facto authorities),V-TERM,محکمهٔ مرافعه | محکمه مرافعه,دادگاه تجدیدنظر,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+NTREX-128,every.bottle,bottle,V-LEX,بوتل,,no,no countable pair,written,approved,1,1,0,0,0,0,0,0,1
+NTREX-128,geo.cldr.PT,Portugal,V-NE,پرتگال,پرتغال,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,cldr,cldr,1,1,0,0,0,0,1,0,0
+NTREX-128,edu.dormitory,dormitory,V-LEX,لیلیه,خوابگاه,no,too few uses in Afghan-audience news,written,approved,1,1,0,0,0,0,1,0,0
+NTREX-128,health.toilet,toilet (bathroom),V-LEX,تشناب,دستشویی,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,written,approved,1,1,0,0,0,0,1,0,0
+NTREX-128,transport.bus,bus,V-LEX,ملی بس | بس شهری | بس‌های شهری,اتوبوس,no,divided in Afghan-audience news,written,approved,1,0,0,0,1,0,1,0,0
+TICO-19,health.health_noun,health (public health),V-TERM,صحت عامه | صحت,بهداشت عمومی | بهداشت | سلامت عمومی | سلامت همگانی,no,divided in Afghan-audience news,written,approved,196,123,0,0,73,0,90,0,106
+TICO-19,health.patient,patient,V-LEX,مریض,بیمار,no,form B is the majority in Afghan-audience news,written,approved,189,43,0,0,146,0,43,0,146
+TICO-19,month.gregorian.03,March,V-CAL,مارچ,مارس,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,178,177,0,0,1,0,172,0,6
+TICO-19,admin.percent,percent,V-LEX,فیصد,درصد,no,form B is the majority in Afghan-audience news,written,approved,162,51,1,0,110,0,44,0,118
+TICO-19,geo.america,America,V-NE,امریکا,آمریکا,yes,kept apart on both sides,written,approved,139,4,43,0,92,1,31,0,107
+TICO-19,edu.school,school,V-LEX,مکتب | مکاتب,,no,no countable pair,written,approved,103,92,0,0,11,0,0,0,103
+TICO-19,health.vaccine,vaccine,V-LEX,واکسین,واکسن,yes,kept apart on both sides,written,approved,103,92,1,0,10,0,91,0,12
+TICO-19,health.infected_afflicted,"infected, afflicted",V-TERM,مصاب | مصابین | مصابان,مبتلا | مبتلایان,no,form B is the majority in Afghan-audience news,generated,approved,90,19,1,0,70,0,31,0,59
+TICO-19,health.treatment,treatment,V-TERM,تداوی,درمان,no,form B is the majority in Afghan-audience news,written,approved,82,68,0,0,14,0,72,0,10
+TICO-19,month.gregorian.02,February,V-CAL,فبروری,فوریه,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,73,72,1,0,0,0,72,0,1
+TICO-19,health.medical_medicine_field,medical; medicine (field),V-TERM,طبی | طب,پزشکی,no,divided in Afghan-audience news,generated,approved,66,58,0,0,8,1,59,0,6
+TICO-19,month.gregorian.04,April,V-CAL,اپریل,آوریل,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,64,64,0,0,0,0,63,0,1
+TICO-19,month.gregorian.01,January,V-CAL,جنوری,ژانویه,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,61,61,0,0,0,0,61,0,0
+TICO-19,government_a.population,population,V-LEX,نفوس,جمعیت,no,form B is the majority in Afghan-audience news,generated,approved,55,12,26,0,17,0,40,0,15
+TICO-19,edu.university,university,V-LEX,پوهنتون,دانشگاه,no,form B is the majority in Afghan-audience news,written,approved,53,51,0,0,2,0,51,0,2
+TICO-19,health.pneumonia,pneumonia,V-TERM,سینه‌بغل,ذات‌الریه | سینه‌پهلو,no,too few uses in Afghan-audience news,generated,approved,49,0,0,0,49,0,46,0,3
+TICO-19,health.hospital,hospital,V-LEX,شفاخانه,بیمارستان,yes,kept apart on both sides,written,approved,46,45,0,0,1,0,41,0,5
+TICO-19,government_a.development,development,V-TERM,انکشاف | انکشافی,توسعه | توسعه‌ای,no,form B is the majority in Afghan-audience news,generated,approved,45,2,16,0,27,0,34,0,11
+TICO-19,admin.report,report,V-LEX,راپور,گزارش,no,form B is the majority in Afghan-audience news,written,approved,44,0,35,0,9,0,39,0,5
+TICO-19,health.quarantine,quarantine,V-TERM,قرنطین,قرنطینه,no,too few uses in Afghan-audience news,generated,approved,40,38,0,0,2,0,39,0,1
+TICO-19,health.prevention,prevention,V-TERM,وقایه | وقایوی,پیشگیری | پیشگیرانه,no,form B is the majority in Afghan-audience news,generated,approved,35,34,0,0,1,0,26,0,9
+TICO-19,health.doctor,doctor (physician; title),V-LEX,داکتر | داکتران,دکتر | پزشک | پزشکان,no,divided in Afghan-audience news,written,approved,35,32,2,0,1,0,35,0,0
+TICO-19,health.infectious_adjective,infectious (adjective),V-TERM,انتانی,عفونی,no,form B is the majority in Afghan-audience news,generated,approved,33,15,4,0,14,0,26,0,7
+TICO-19,government_a.information,information,V-LEX,معلومات,اطلاعات,no,form B is the majority in Afghan-audience news,generated,approved,32,29,0,0,3,0,29,0,3
+TICO-19,time_measure.current_year_month_week,"current (year, month, week)",V-REG,سال روان | ماه روان | هفته روان,سال جاری | ماه جاری,no,form B is the majority in Afghan-audience news,generated,approved,29,0,0,0,29,0,0,0,29
+TICO-19,health.laboratory,laboratory,V-TERM,لابراتوار,آزمایشگاه,no,too few uses in Afghan-audience news,generated,approved,28,7,0,0,21,0,9,0,19
+TICO-19,month.gregorian.12,December,V-CAL,دسمبر,دسامبر,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,28,28,0,0,0,0,28,0,0
+TICO-19,geo.germany,Germany,V-NE,جرمنی,آلمان,no,form B is the majority in Afghan-audience news,written,approved,27,27,0,0,0,0,27,0,0
+TICO-19,geo.cldr.KR,South Korea,V-NE,کوریای جنوبی,کرهٔ جنوبی,yes,kept apart on both sides,cldr,cldr,27,27,0,0,0,0,27,0,0
+TICO-19,admin.implementation,implementation,V-TERM,تطبیق قانون | تطبیق پروژه,,no,no countable pair,written,approved,26,0,0,0,26,0,0,0,26
+TICO-19,education.education_sector_schooling,education (sector; schooling),V-TERM,معارف | تعلیم و تربیه,آموزش و پرورش,no,form A is also in Iranian use,generated,approved,25,1,0,0,24,0,0,0,25
+TICO-19,education.education_field_of_study,education (field of study),V-TERM,تعلیم و تربیه,علوم تربیتی,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,generated,approved,25,0,0,0,25,0,0,0,25
+TICO-19,health.hygiene_sanitation,"hygiene, sanitation",V-TERM,حفظ‌الصحه,بهداشت محیط | بهداشت فردی,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,generated,approved,24,12,0,0,12,0,1,0,23
+TICO-19,immigration_.protocol,protocol,V-LEX,پروتوکول,پروتکل,no,too few uses in Afghan-audience news,generated,approved,23,20,1,0,2,0,22,0,1
+TICO-19,tech.program,program,V-LEX,پروگرام,برنامه,no,form B is the majority in Afghan-audience news,written,approved,23,22,0,0,1,0,22,0,1
+TICO-19,general_form.process,process,V-LEX,پروسه,فرایند | فرآیند,no,form B is the majority in Afghan-audience news,generated,approved,22,7,7,1,7,0,17,0,5
+TICO-19,technology.online,online,V-TERM,آنلاین,برخط,no,form A is also in Iranian use,generated,approved,21,20,0,0,1,21,0,0,0
+TICO-19,health.alcohol,alcohol,V-LEX,الکول,الکل,no,too few uses in Afghan-audience news,generated,approved,21,17,0,1,3,0,20,0,1
+TICO-19,admin.province,province,V-TERM,ولایت | ولایات | ولایتی,استان | استانی,yes,kept apart on both sides,written,approved,20,19,0,0,1,0,20,0,0
+TICO-19,health.toilet,toilet (bathroom),V-LEX,تشناب,دستشویی,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,written,approved,20,16,0,2,2,0,3,0,17
+TICO-19,geo.australia,Australia,V-NE,آسترالیا,استرالیا,no,form B is the majority in Afghan-audience news,written,approved,19,0,17,0,2,0,18,0,1
+TICO-19,health.cold,common cold,V-LEX,زکام,سرماخوردگی,no,too few uses in Afghan-audience news,written,approved,19,0,2,0,17,0,19,0,0
+TICO-19,tech.technology,technology,V-LEX,تکنالوژی,فناوری | تکنولوژی | فن‌آوری,no,form B is the majority in Afghan-audience news,written,approved,19,10,2,0,7,0,18,0,1
+TICO-19,government_a.procedure_operating_instruction,"procedure, operating instruction",V-TERM,طرزالعمل | طرز العمل,دستورالعمل | شیوه‌نامه,no,form B is the majority in Afghan-audience news,generated,approved,18,1,1,0,16,0,1,0,17
+TICO-19,money.dollar,dollar,V-LEX,دالر,دلار,yes,kept apart on both sides,written,approved,18,16,0,0,2,0,16,0,2
+TICO-19,geo.cldr.HK,Hong Kong SAR China,V-NE,هانگ کانگ، ناحیهٔ ویژهٔ حکومتی چین,هنگ‌کنگ، منطقهٔ ویژهٔ اداری چین,no,too few uses in Afghan-audience news,cldr,cldr,18,0,0,0,18,0,0,0,18
+TICO-19,health.diabetes,diabetes,V-TERM,مرض شکر | شکر,دیابت | مرض قند | بیماری قند,no,too few uses in Afghan-audience news,generated,approved,17,0,17,0,0,0,17,0,0
+TICO-19,every.shop,shop,V-LEX,دکان,مغازه,no,form A is also in Iranian use,written,approved,17,0,3,0,14,0,2,0,15
+TICO-19,tech.company,company,V-LEX,کمپنی,شرکت,no,form B is the majority in Afghan-audience news,written,approved,16,0,14,0,2,0,16,0,0
+TICO-19,lang.cldr.it,Italian,V-NE,ایتالوی,ایتالیایی,no,form B is the majority in Afghan-audience news,cldr,cldr,16,0,3,0,13,0,3,0,13
+TICO-19,everyday.cleaning,cleaning,V-LEX,پاک‌کاری | تنظیف,نظافت | تمیزکاری,no,divided in Afghan-audience news,generated,approved,15,0,5,0,10,0,1,0,14
+TICO-19,geo.cldr.JP,Japan,V-NE,جاپان,ژاپن,yes,kept apart on both sides,cldr,cldr,15,14,0,0,1,0,15,0,0
+TICO-19,government_a.department_unit_below_a_directorate,department (unit below a directorate),V-TERM,آمریت,اداره,no,form B is the majority in Afghan-audience news,generated,approved,14,0,3,0,11,0,4,0,10
+TICO-19,geo.cldr.SG,Singapore,V-NE,سینگاپور,سنگاپور,no,form B is the majority in Afghan-audience news,cldr,cldr,14,12,2,0,0,0,13,0,1
+TICO-19,education.institute,institute,V-TERM,انستیتوت,انستیتو | پژوهشکده | مؤسسه,no,divided in Afghan-audience news,generated,approved,14,0,5,0,9,0,7,0,7
+TICO-19,every.holiday_leave,leave (time off),V-LEX,رخصتی,مرخصی | تعطیلات,no,form B is the majority in Afghan-audience news,written,approved,13,10,1,0,2,0,11,0,2
+TICO-19,health.pregnant_pregnancy,pregnant; pregnancy,V-TERM,حامله | حامله‌دار | حاملگی,باردار | بارداری,no,form B is the majority in Afghan-audience news,generated,approved,13,4,8,0,1,0,11,0,2
+TICO-19,government_a.policy,policy,V-LEX,پالیسی | پالیسی‌ساز | پالیسی‌ها,سیاست | خط‌مشی | سیاست‌گذاری,no,form B is the majority in Afghan-audience news,generated,approved,13,3,8,0,2,0,11,0,2
+TICO-19,technology.digital,digital,V-TERM,دیجیتل | دیجیتلی,دیجیتال | دیجیتالی,no,form B is the majority in Afghan-audience news,generated,approved,12,0,12,0,0,0,12,0,0
+TICO-19,transport.airplane,airplane,V-LEX,طیاره,هواپیما,no,divided in Afghan-audience news,written,approved,12,11,0,0,1,0,4,0,8
+TICO-19,transport.transport_word,transport (word),V-TERM,ترانسپورت,ترابری | حمل‌ونقل,no,form B is the majority in Afghan-audience news,generated,approved,11,3,0,0,8,0,1,0,10
+TICO-19,geo.cldr.ES,Spain,V-NE,هسپانیه,اسپانیا,no,form B is the majority in Afghan-audience news,cldr,cldr,11,0,10,0,1,0,10,0,1
+TICO-19,government_a.strategy,strategy,V-LEX,استراتیژی | ستراتیژی,راهبرد | استراتژی,no,form B is the majority in Afghan-audience news,generated,approved,10,9,0,0,1,0,10,0,0
+TICO-19,identity_and.resident_inhabitant,"resident, inhabitant",V-LEX,باشنده | باشندگان | باشنده‌گان,ساکن | ساکنان | اهالی,no,divided in Afghan-audience news,generated,approved,10,4,0,0,6,0,7,0,3
+TICO-19,finance_and_.billion,billion,V-LEX,بیلیون | میلیارد,میلیارد,no,no countable pair,generated,approved,10,0,0,0,10,0,0,0,10
+TICO-19,health.medicine,medicine (drug),V-LEX,دوا,دارو,no,form B is the majority in Afghan-audience news,written,approved,10,2,0,0,8,0,7,0,3
+TICO-19,government_a.regional,regional,V-LEX,منطقوی,منطقه‌ای,no,form B is the majority in Afghan-audience news,generated,approved,10,8,0,0,2,0,9,0,1
+TICO-19,tech.telephone,telephone,V-LEX,تیلفون | تیلیفون | تلیفون | تلفون | تیلفونی | تلیفونی,تلفن | تلفنی,no,form B is the majority in Afghan-audience news,written,approved,9,5,0,0,4,0,5,0,4
+TICO-19,general_form.mechanism,mechanism,V-LEX,میکانیزم | میکانیزم‌ها,مکانیسم | سازوکار | مکانیزم,no,form B is the majority in Afghan-audience news,generated,approved,9,0,8,0,1,0,7,0,2
+TICO-19,time_measure.temperature,temperature,V-TERM,درجه حرارت | حرارت,دما | دمای,no,divided in Afghan-audience news,generated,approved,9,2,7,0,0,0,8,0,1
+TICO-19,education.educational_adjective,educational (adjective),V-LEX,تعلیمی,آموزشی,no,form B is the majority in Afghan-audience news,generated,approved,9,1,7,0,1,0,8,0,1
+TICO-19,tech.internet,internet,V-LEX,انترنت | انترنیت,اینترنت,no,divided in Afghan-audience news,written,approved,9,7,0,0,2,0,6,0,3
+TICO-19,transport.restaurant,restaurant,V-LEX,رستورانت,رستوران,no,divided in Afghan-audience news,written,approved,9,9,0,0,0,0,9,0,0
+TICO-19,government_a.professional_adjective,professional (adjective),V-LEX,مسلکی,حرفه‌ای | تخصصی,no,form B is the majority in Afghan-audience news,generated,approved,8,0,2,0,6,0,4,0,4
+TICO-19,education.engineering,engineering,V-TERM,انجنیری,مهندسی,no,form B is the majority in Afghan-audience news,generated,approved,8,0,1,0,7,0,8,0,0
+TICO-19,health.oxygen,oxygen,V-TERM,آکسیجن | اکسیجن,اکسیژن,no,too few uses in Afghan-audience news,generated,approved,8,8,0,0,0,0,8,0,0
+TICO-19,titles_and_l.prime_minister_of_a_foreign_government,prime minister (of a foreign government),V-TERM,صدراعظم,نخست‌وزیر,no,divided in Afghan-audience news,generated,approved,8,0,8,0,0,0,8,0,0
+TICO-19,education.chemical_adjective,chemical (adjective),V-TERM,کیمیاوی | کیمیایی,شیمیایی,no,divided in Afghan-audience news,generated,approved,7,7,0,0,0,0,7,0,0
+TICO-19,tech.mobile,mobile phone,V-LEX,مبایل | تلیفون همراه,تلفن همراه | گوشی,no,form B is the majority in Afghan-audience news,written,approved,7,3,1,0,3,0,5,0,2
+TICO-19,transport.ticket,ticket,V-LEX,تکت,بلیت | بلیط,no,divided in Afghan-audience news,written,approved,7,7,0,0,0,0,7,0,0
+TICO-19,government_a.statistics,statistics,V-TERM,احصائیه | احصاییه | احصائیه‌ها,آمار,no,form B is the majority in Afghan-audience news,generated,approved,7,0,6,0,1,0,6,0,1
+TICO-19,geo.cldr.NL,Netherlands,V-NE,هالند,هلند,no,kept apart on both sides,cldr,cldr,7,7,0,0,0,0,7,0,0
+TICO-19,health.intensive_care_unit,intensive care unit,V-TERM,مراقبت‌های جدی | مراقبت جدی,مراقبت‌های ویژه | مراقبت ویژه,no,too few uses in Afghan-audience news,generated,approved,7,0,7,0,0,0,7,0,0
+TICO-19,immigration_.consulate,consulate,V-LEX,قونسلگری | قنسلگری | جنرال قنسلگری,کنسولگری | سرکنسولگری,no,divided in Afghan-audience news,generated,approved,7,0,7,0,0,0,7,0,0
+TICO-19,lang.cldr.ko,Korean,V-NE,کوریایی,کره‌ای,no,too few uses in Afghan-audience news,cldr,cldr,7,0,0,0,7,0,0,0,7
+TICO-19,transport.airline,airline,V-TERM,شرکت هوایی | شرکت‌های هوایی,شرکت هواپیمایی | هواپیمایی,no,divided in Afghan-audience news,generated,approved,7,0,0,0,7,0,0,0,7
+TICO-19,titles_and_l.instruction_directive_from_a_superior,"instruction, directive from a superior",V-REG,هدایت | هدایت دادن,دستور | دستور دادن,no,form B is the majority in Afghan-audience news,generated,approved,6,0,0,0,6,0,0,0,6
+TICO-19,education.conference_gathering,"conference, gathering",V-LEX,کنفرانس | گردهمایی,همایش,no,divided in Afghan-audience news,generated,approved,6,6,0,0,0,4,2,0,0
+TICO-19,law_and_just.search_of_persons_houses_vehicles,"search (of persons, houses, vehicles)",V-TERM,تلاشی,بازرسی | تفتیش,no,divided in Afghan-audience news,generated,approved,6,0,0,0,6,0,0,0,6
+TICO-19,every.oclock,o'clock,V-LEX,بجه,,no,no countable pair,written,approved,6,0,0,0,6,0,0,0,6
+TICO-19,military_and.company,company,V-TERM,تولی,گروهان,no,too few uses in Afghan-audience news,generated,approved,6,0,0,0,6,0,0,0,6
+TICO-19,mil.soldier,soldier,V-LEX,عسکر | عساکر,سرباز | سربازان,no,form B is the majority in Afghan-audience news,written,approved,5,0,1,0,4,0,5,0,0
+TICO-19,admin.responsible,responsible; official (hamza seat),V-ORTH,مسوول | مسوولان | مسوولین | مسوولیت | مسؤول | مسؤولان | مسؤولین | مسؤولیت,مسئول | مسئولان | مسئولین | مسئولیت,no,form B is the majority in Afghan-audience news,written,approved,5,0,1,0,4,0,2,0,3
+TICO-19,mil.general,general (rank),V-TERM,جنرال,ژنرال,no,form A is also in Iranian use,written,approved,5,0,0,0,5,0,0,0,5
+TICO-19,geo.un,United Nations,V-NE,,,no,no countable pair,written,approved,5,0,0,0,5,0,0,0,5
+TICO-19,elections_an.campaign,campaign,V-LEX,کمپاین | کمپاین انتخاباتی,کارزار | کمپین | پویش,no,form B is the majority in Afghan-audience news,generated,approved,5,4,1,0,0,0,3,0,2
+TICO-19,every.window,window,V-LEX,کلکین,پنجره,no,form B is the majority in Afghan-audience news,written,approved,5,4,0,0,1,0,4,0,1
+TICO-19,finance_and_.commercial,commercial,V-LEX,تجارتی,تجاری | بازرگانی,no,divided in Afghan-audience news,generated,approved,5,4,1,0,0,0,4,0,1
+TICO-19,general_form.survey,survey,V-TERM,سروی | سروی‌ها,نظرسنجی | پیمایش,no,form B is the majority in Afghan-audience news,generated,approved,5,1,0,0,4,0,2,0,3
+TICO-19,health.medicines_plural,medicines (plural),V-TERM,ادویه‌جات,داروها,no,form B is the majority in Afghan-audience news,generated,approved,5,0,0,0,5,0,1,0,4
+TICO-19,month.gregorian.05,May,V-CAL,می,مه,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,5,0,2,0,3,0,1,0,4
+TICO-19,technology.website,website,V-TERM,ویب‌سایت | وب‌سایت | وبسایت | سایت,وبگاه | تارنما | وب‌سایت,no,form A is also in Iranian use,generated,approved,5,3,0,0,2,0,0,0,5
+TICO-19,geo.cldr.BR,Brazil,V-NE,برازیل,برزیل,no,divided in Afghan-audience news,cldr,cldr,5,5,0,0,0,0,5,0,0
+TICO-19,geo.cldr.BD,Bangladesh,V-NE,بنگله‌دیش | بنگلادیش,بنگلادش,no,divided in Afghan-audience news,cldr,cldr,5,5,0,0,0,0,5,0,0
+TICO-19,health.kidney,kidney,V-TERM,گرده,کلیه,no,divided in Afghan-audience news,generated,approved,5,5,0,0,0,0,4,0,1
+TICO-19,law_and_just.sanctions,sanctions,V-TERM,تعزیرات,تحریم | تحریم‌ها,no,form B is the majority in Afghan-audience news,generated,approved,5,0,4,0,1,0,5,0,0
+TICO-19,geo.cldr.NZ,New Zealand,V-NE,زیلاند جدید,نیوزیلند,no,too few uses in Afghan-audience news,cldr,cldr,5,0,3,0,2,0,4,0,1
+TICO-19,tech.email_formal,email (Academy coinage),V-LEX,ایمیل,رایانامه,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,written,approved,4,4,0,0,0,4,0,0,0
+TICO-19,work.announcement_advertisement_job,"announcement, advertisement (job)",V-LEX,اعلان | اعلانات | اعلان کاریابی,آگهی | آگهی استخدام,no,divided in Afghan-audience news,generated,approved,4,0,0,0,4,0,0,0,4
+TICO-19,health.nurse,nurse,V-LEX,نرس,پرستار,no,divided in Afghan-audience news,written,approved,4,4,0,0,0,0,0,0,4
+TICO-19,transport.hotel,hotel,V-LEX,هوتل,هتل,no,divided in Afghan-audience news,written,approved,4,4,0,0,0,0,3,0,1
+TICO-19,admin.police,police,V-LEX,پولیس,پلیس,yes,kept apart on both sides,written,approved,4,4,0,0,0,0,4,0,0
+TICO-19,education.diploma_document,diploma (document),V-INST,دیپلوم,دیپلم | دانشنامه,no,too few uses in Afghan-audience news,generated,approved,4,0,3,0,1,0,3,0,1
+TICO-19,general_form.volunteer_voluntary,volunteer; voluntary,V-LEX,رضاکار | رضاکاران | رضاکارانه,داوطلبانه | داوطلب,no,form B is the majority in Afghan-audience news,generated,approved,4,0,0,0,4,0,0,0,4
+TICO-19,military_and.police_arabic_term_used_by_the_de_facto_,police (Arabic term used by the de facto authorities),V-INST,شرطه | نیروهای شرطه,پلیس,no,too few uses in Afghan-audience news,generated,approved,4,0,0,0,4,0,4,0,0
+TICO-19,education.higher_education,higher education,V-TERM,تحصیلات عالی,آموزش عالی,no,divided in Afghan-audience news,generated,approved,4,0,3,0,1,0,4,0,0
+TICO-19,health.mental_health,mental health,V-TERM,صحت روانی,سلامت روان | بهداشت روان,no,form B is the majority in Afghan-audience news,generated,approved,4,2,0,0,2,0,1,0,3
+TICO-19,health.malaria,malaria,V-TERM,ملاریا,مالاریا,no,too few uses in Afghan-audience news,generated,approved,4,4,0,0,0,0,4,0,0
+TICO-19,month.gregorian.06,June,V-CAL,جون,ژوئن,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,4,2,1,0,1,0,3,0,1
+TICO-19,edu.certificate,certificate (diploma),V-TERM,شهادت‌نامه | شهادتنامه | تصدیق‌نامه | تصدیقنامه,گواهی‌نامه | گواهینامه,no,too few uses in Afghan-audience news,written,approved,4,0,1,0,3,0,2,0,2
+TICO-19,month.gregorian.07,July,V-CAL,جولای,ژوئیه,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,4,2,1,0,1,3,0,0,1
+TICO-19,edu.highschool,high school,V-LEX,لیسه,دبیرستان,no,divided in Afghan-audience news,written,approved,4,1,0,0,3,0,1,0,3
+TICO-19,every.yes,yes,V-LEX,بلی,بله,no,divided in Afghan-audience news,written,approved,4,0,3,0,1,0,3,0,1
+TICO-19,admin.petition,petition (written application),V-TERM,عریضه,دادخواست,no,divided in Afghan-audience news,written,approved,4,0,0,0,4,0,2,0,2
+TICO-19,health.pharmacy,pharmacy,V-LEX,دواخانه,داروخانه,no,kept apart on both sides,written,approved,4,0,0,0,4,0,3,0,1
+TICO-19,geo.cldr.MY,Malaysia,V-NE,مالیزیا,مالزی,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,cldr,cldr,3,3,0,0,0,0,3,0,0
+TICO-19,admin.salary,salary,V-LEX,معاش | معاشات,حقوق ماهانه | حقوق و دستمزد | دستمزد,no,divided in Afghan-audience news,written,approved,3,0,0,0,3,0,2,0,1
+TICO-19,geo.cldr.PL,Poland,V-NE,پولند,لهستان,yes,kept apart on both sides,cldr,cldr,3,2,0,0,1,0,2,0,1
+TICO-19,education.science_subject_faculty,"science (subject, faculty)",V-TERM,ساینس,علوم پایه | علوم,no,form B is the majority in Afghan-audience news,generated,approved,3,1,1,0,1,0,2,0,1
+TICO-19,admin.visa,visa,V-LEX,ویزه,ویزا | روادید,no,divided in Afghan-audience news,written,approved,3,0,3,0,0,0,3,0,0
+TICO-19,technology.theatre,theatre,V-LEX,تیاتر,تئاتر | تآتر,no,too few uses in Afghan-audience news,generated,approved,3,0,1,0,2,0,3,0,0
+TICO-19,admin.village,village,V-LEX,قریه,روستا,no,form B is the majority in Afghan-audience news,written,approved,3,1,1,0,1,0,1,0,2
+TICO-19,health.nursing,nursing,V-TERM,نرسنگ,پرستاری,no,form B is the majority in Afghan-audience news,generated,approved,3,0,0,0,3,0,3,0,0
+TICO-19,health.clinic,clinic,V-LEX,کلینیک,درمانگاه,no,form A is also in Iranian use,written,approved,3,2,0,0,1,2,1,0,0
+TICO-19,technology.switch,switch,V-LEX,سویچ,سوئیچ,no,too few uses in Afghan-audience news,generated,approved,3,0,0,0,3,0,0,0,3
+TICO-19,edu.student_univ,university student,V-LEX,محصل,دانشجو,no,form B is the majority in Afghan-audience news,written,approved,3,0,0,0,3,0,0,0,3
+TICO-19,month.gregorian.11,November,V-CAL,نومبر,نوامبر,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,3,2,1,0,0,0,3,0,0
+TICO-19,health.pathology,pathology,V-TERM,پتالوژی | پتولوژی,پاتولوژی,no,too few uses in Afghan-audience news,generated,approved,3,0,3,0,0,0,1,0,2
+TICO-19,government_a.registration_of_a_firm_a_vehicle_a_perso,"registration (of a firm, a vehicle, a person)",V-LEX,راجستر | ثبت و راجستر,ثبت | ثبت‌نام,no,form B is the majority in Afghan-audience news,generated,approved,3,2,1,0,0,0,2,0,1
+TICO-19,titles_and_l.as_follows,as follows,V-REG,قرار ذیل | ذیل,به شرح زیر | به شرح ذیل,no,too few uses in Afghan-audience news,generated,approved,3,0,2,0,1,0,3,0,0
+TICO-19,military_and.intelligence_service_activity,"intelligence (service, activity)",V-TERM,استخبارات | استخباراتی,اطلاعات | اطلاعاتی,no,form B is the majority in Afghan-audience news,generated,approved,3,0,0,0,3,0,1,0,2
+TICO-19,government_a.regulation_instrument_below_a_law,regulation (instrument below a law),V-TERM,مقرره | مقرره‌ها,آیین‌نامه | آئین‌نامه,no,form B is the majority in Afghan-audience news,generated,approved,3,0,1,0,2,0,0,0,3
+TICO-19,transport.bus,bus,V-LEX,ملی بس | بس شهری | بس‌های شهری,اتوبوس,no,divided in Afghan-audience news,written,approved,3,0,3,0,0,0,3,0,0
+TICO-19,admin.municipality,municipality,V-TERM,شاروالی | ښاروالی,شهرداری,no,divided in Afghan-audience news,written,approved,2,0,0,0,2,0,1,0,1
+TICO-19,geo.cldr.SK,Slovakia,V-NE,سلواکیا,اسلواکی,no,too few uses in Afghan-audience news,cldr,cldr,2,0,0,0,2,0,1,0,1
+TICO-19,finance_and_.state_revenue,(state) revenue,V-TERM,عواید | عاید,درآمد | درآمدها,no,form B is the majority in Afghan-audience news,generated,approved,2,0,2,0,0,0,2,0,0
+TICO-19,tech.factory,factory,V-LEX,فابریکه,کارخانه,no,form B is the majority in Afghan-audience news,written,approved,2,0,2,0,0,0,1,0,1
+TICO-19,technology.database,database,V-TERM,دیتابیس,پایگاه داده | بانک اطلاعاتی | پایگاه اطلاعاتی,no,too few uses in Afghan-audience news,generated,approved,2,1,1,0,0,0,2,0,0
+TICO-19,geo.cldr.PA,Panama,V-NE,پانامه,پاناما,no,form B is the majority in Afghan-audience news,cldr,cldr,2,0,2,0,0,0,2,0,0
+TICO-19,admin.passport,passport,V-LEX,پاسپورت,گذرنامه,no,divided in Afghan-audience news,written,approved,2,2,0,0,0,0,2,0,0
+TICO-19,general_form.white_house,White House,V-NE,قصر سفید,کاخ سفید,no,divided in Afghan-audience news,generated,approved,2,0,2,0,0,0,2,0,0
+TICO-19,edu.primary,primary school,V-LEX,مکتب ابتدائیه | مکتب ابتدایی,دبستان,no,too few uses in Afghan-audience news,written,approved,2,0,0,0,2,0,1,0,1
+TICO-19,state_instit.central_bank,central bank,V-NE,د افغانستان بانک | بانک مرکزی افغانستان,بانک مرکزی جمهوری اسلامی ایران | بانک مرکزی,no,form B is the majority in Afghan-audience news,generated,approved,2,0,0,0,2,0,0,0,2
+TICO-19,finance_and_.contractor,contractor,V-TERM,قراردادی | قراردادی‌ها | شرکت قراردادی | قراردادکننده,پیمانکار | پیمانکاران,no,divided in Afghan-audience news,generated,approved,2,0,2,0,0,0,1,1,0
+TICO-19,admin.district,district (second-level unit),V-TERM,ولسوالی,شهرستان,yes,kept apart on both sides,written,approved,2,0,0,0,2,0,0,0,2
+TICO-19,tech.computer,computer,V-LEX,کمپیوتر,کامپیوتر | رایانه,no,divided in Afghan-audience news,written,approved,2,1,1,0,0,0,1,0,1
+TICO-19,government_a.construction_of_public_works,construction (of public works),V-TERM,اعمار | اعمار مجدد,احداث | ساخت,no,form B is the majority in Afghan-audience news,generated,approved,2,0,1,0,1,0,1,0,1
+TICO-19,lang.cldr.es,Spanish,V-NE,هسپانوی,اسپانیایی,no,too few uses in Afghan-audience news,cldr,cldr,2,0,1,0,1,0,1,0,1
+TICO-19,geo.cldr.CH,Switzerland,V-NE,سویس,سوئیس,no,divided in Afghan-audience news,cldr,cldr,2,2,0,0,0,0,2,0,0
+TICO-19,mil.army,army,V-LEX,اردوی ملی,ارتش,no,form B is the majority in Afghan-audience news,written,approved,2,0,2,0,0,0,2,0,0
+TICO-19,health.health_worker,health worker,V-TERM,کارمند صحی | کارمندان صحی | کارکنان صحی,کارمند بهداشتی | کارکنان بهداشتی | بهورز,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,generated,approved,2,1,0,0,1,0,0,0,2
+TICO-19,geo.cldr.IE,Ireland,V-NE,آیرلند,ایرلند,no,form B is the majority in Afghan-audience news,cldr,cldr,2,0,2,0,0,0,2,0,0
+TICO-19,month.gregorian.09,September,V-CAL,سپتمبر,سپتامبر,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,2,1,1,0,0,0,2,0,0
+TICO-19,titles_and_l.participants,participants,V-REG,اشتراک‌کنندگان | اشتراک کنندگان | اشتراک | اشتراک‌کننده‌گان,شرکت‌کنندگان | شرکت | شرکت‌کننده‌گان,no,form B is the majority in Afghan-audience news,generated,approved,2,2,0,0,0,0,2,0,0
+TICO-19,transport.petrol,gasoline,V-LEX,پطرول | پترول,بنزین,no,divided in Afghan-audience news,written,approved,2,0,0,0,2,0,0,0,2
+TICO-19,admin.number,number (as in ID number),V-LEX,نمبر,شماره,no,form B is the majority in Afghan-audience news,written,approved,2,1,0,0,1,0,1,0,1
+TICO-19,transport.traffic_adjective,traffic (adjective),V-TERM,ترافیکی,رانندگی,no,divided in Afghan-audience news,generated,approved,2,0,0,0,2,0,0,0,2
+TICO-19,admin.mayor,mayor,V-TERM,شاروال | ښاروال,شهردار,no,divided in Afghan-audience news,written,approved,2,1,0,0,1,0,2,0,0
+TICO-19,every.thanks_merci,thanks (French loan),V-REG,تشکر,مرسی,no,too few uses in Afghan-audience news,written,approved,2,0,0,0,2,1,0,0,1
+TICO-19,every.lunch,lunch,V-LEX,نان چاشت | چاشت,ناهار | نهار,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,written,approved,2,0,2,0,0,0,2,0,0
+TICO-19,technology.filter,filter,V-LEX,فلتر | فلترها,فیلتر | فیلترها,no,too few uses in Afghan-audience news,generated,approved,2,1,1,0,0,0,2,0,0
+TICO-19,geo.cldr.CU,Cuba,V-NE,کیوبا,کوبا,no,form B is the majority in Afghan-audience news,cldr,cldr,2,0,2,0,0,0,2,0,0
+TICO-19,immigration_.commissioner,commissioner,V-LEX,کمیشنر | کمیشنران,کمیسر,no,divided in Afghan-audience news,generated,approved,2,0,0,0,2,0,0,0,2
+TICO-19,everyday.stadium,stadium,V-LEX,استدیوم,استادیوم | ورزشگاه,no,form B is the majority in Afghan-audience news,generated,approved,2,0,2,0,0,0,2,0,0
+TICO-19,transport.car,car,V-LEX,موتر,خودرو | اتومبیل,yes,kept apart on both sides,written,approved,2,1,0,0,1,0,1,0,1
+TICO-19,geo.cldr.PT,Portugal,V-NE,پرتگال,پرتغال,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,cldr,cldr,2,2,0,0,0,0,2,0,0
+TICO-19,geo.cldr.DK,Denmark,V-NE,دنمارک,دانمارک,no,divided in Afghan-audience news,cldr,cldr,2,1,1,0,0,0,2,0,0
+TICO-19,law_and_just.prison,prison,V-TERM,محبس | محابس | محبوس,زندان | زندانی,no,form B is the majority in Afghan-audience news,generated,approved,2,0,2,0,0,0,2,0,0
+TICO-19,health.emergency,urgent; emergency,V-TERM,بخش عاجل | خدمات عاجل,اورژانس,no,divided in Afghan-audience news,written,approved,2,0,0,0,2,0,2,0,0
+TICO-19,health.paracetamol,paracetamol,V-TERM,پاراستامول | پاراسیتامول | پارستامول,استامینوفن,no,too few uses in Afghan-audience news,generated,approved,2,1,0,1,0,0,0,2,0
+TICO-19,military_and.terrorism,terrorism,V-LEX,تروریزم,تروریسم,no,divided in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,everyday.mandarin,mandarin,V-LEX,کینو,نارنگی,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+TICO-19,health.ambulance,ambulance,V-LEX,امبولانس,آمبولانس,no,divided in Afghan-audience news,written,approved,1,0,1,0,0,0,1,0,0
+TICO-19,geo.cldr.KH,Cambodia,V-NE,کمپوچیا,کامبوج,no,too few uses in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,0,0,1
+TICO-19,geo.cldr.ET,Ethiopia,V-NE,ایتوپیا,اتیوپی,no,too few uses in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,1,0,0
+TICO-19,finance_and_.expenditure_expenses,"expenditure, expenses",V-TERM,مصارف | مصرف,هزینه | هزینه‌ها,no,form B is the majority in Afghan-audience news,generated,approved,1,0,1,0,0,0,0,0,1
+TICO-19,finance_and_.financing_funding,"financing, funding",V-TERM,تمویل | تمویل‌کننده,تأمین مالی,no,divided in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,work.commerce,commerce,V-LEX,تجارت | تجارتی,بازرگانی,no,form A is also in Iranian use,generated,approved,1,1,0,0,0,0,0,0,1
+TICO-19,state_instit.national_security_council,national security council,V-NE,شورای امنیت ملی | مشاور امنیت ملی,شورای عالی امنیت ملی | دبیر شورای عالی امنیت ملی,no,divided in Afghan-audience news,generated,approved,1,1,0,0,0,1,0,0,0
+TICO-19,work.livestock_animals,livestock (animals),V-LEX,مواشی,دام | دام‌ها | احشام,no,divided in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+TICO-19,education.kindergarten_preschool,"kindergarten, preschool",V-INST,کودکستان,مهد کودک | پیش‌دبستانی,no,too few uses in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,health.hospital_bed_capacity_unit,hospital bed (capacity unit),V-TERM,بستر,تختخوابی | تخت‌خوابی | تخت,no,divided in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+TICO-19,tech.sms,text message,V-LEX,پیام کوتاه | مسیج,پیامک,no,too few uses in Afghan-audience news,written,approved,1,0,0,0,1,0,0,0,1
+TICO-19,education.symposium,symposium,V-LEX,سمپوزیم,سمپوزیوم,no,too few uses in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,health.cholera,cholera,V-TERM,کولرا,وبا,no,too few uses in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,work.technician,technician,V-TERM,تکنیشن | تخنیکر,تکنسین,no,too few uses in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,immigration_.consular,consular,V-LEX,قونسلی | قنسلی,کنسولی,no,form B is the majority in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,health.chlorine,chlorine,V-TERM,کلورین,کلر | کلرزنی,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+TICO-19,geo.cldr.BE,Belgium,V-NE,بلجیم,بلژیک,no,kept apart on both sides,cldr,cldr,1,0,1,0,0,0,1,0,0
+TICO-19,education.workshop_training_event,workshop (training event),V-LEX,ورکشاپ,کارگاه آموزشی | کارگاه,no,form B is the majority in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,health.tuberculosis,tuberculosis,V-TERM,توبرکلوز,سل,no,too few uses in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+TICO-19,law_and_just.life_imprisonment,life imprisonment,V-TERM,حبس دوام | حبس دوام درجهٔ یک,حبس ابد,no,too few uses in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,geo.cldr.NG,Nigeria,V-NE,نیجریا,نیجریه,no,too few uses in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,1,0,0
+TICO-19,geo.cldr.AQ,Antarctica,V-NE,انترکتیکا,جنوبگان,no,too few uses in Afghan-audience news,cldr,cldr,1,0,0,0,1,0,0,0,1
+TICO-19,geo.cldr.IS,Iceland,V-NE,آیسلند,ایسلند,no,too few uses in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,1,0,0
+TICO-19,administrati.governor_s_office,governor's office,V-TERM,مقام ولایت | دفتر مقام ولایت,استانداری,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+TICO-19,state_instit.ministry_of_education,Ministry of Education,V-NE,وزارت معارف,وزارت آموزش و پرورش,no,kept apart on both sides,generated,approved,1,0,0,0,1,0,1,0,0
+TICO-19,geo.cldr.CO,Colombia,V-NE,کولمبیا,کلمبیا,no,divided in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,1,0,0
+TICO-19,time_measure.kilogram,kilogram,V-TERM,کیلوگرام,کیلوگرم,no,divided in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,finance_and_.payment_by_the_state,payment (by the state),V-TERM,تادیه | تادیات | تأدیه,پرداخت,no,form B is the majority in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,geo.cldr.MX,Mexico,V-NE,مکسیکو,مکزیک,no,divided in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,1,0,0
+TICO-19,government_a.secretary_general,secretary-general,V-TERM,سرمنشی | منشی عمومی,دبیرکل | دبیر کل,no,form B is the majority in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,transport.truck,truck,V-LEX,لاری,کامیون,no,divided in Afghan-audience news,written,approved,1,1,0,0,0,0,1,0,0
+TICO-19,everyday.matches,matches,V-LEX,گوگرد,کبریت,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+TICO-19,law_and_just.arrest,arrest,V-TERM,گرفتاری | گرفتار,دستگیری | دستگیر,no,divided in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+TICO-19,education.graduation,graduation,V-TERM,فراغت,فارغ‌التحصیلی | دانش‌آموختگی,no,divided in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+TICO-19,transport.airport,airport,V-LEX,میدان هوایی,فرودگاه,no,divided in Afghan-audience news,written,approved,1,0,0,0,1,0,1,0,0
+TICO-19,technology.software,software,V-TERM,سافت‌ویر | نرم‌افزار,نرم‌افزار,no,no countable pair,generated,approved,1,0,0,0,1,0,0,0,1
+TICO-19,health.psychiatric_ward_hospital,"psychiatric (ward, hospital)",V-TERM,عقلی و عصبی | عقلی عصبی,اعصاب و روان | روان‌پزشکی,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+TICO-19,geo.cldr.RO,Romania,V-NE,رومانیا,رومانی,no,too few uses in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,1,0,0
+TICO-19,geo.cldr.EE,Estonia,V-NE,استونیا,استونی,no,too few uses in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,1,0,0
+TICO-19,geo.cldr.GH,Ghana,V-NE,گانا,غنا,no,too few uses in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,1,0,0
+TICO-19,geo.cldr.ID,Indonesia,V-NE,اندونیزیا,اندونزی,no,kept apart on both sides,cldr,cldr,1,1,0,0,0,0,1,0,0
+TICO-19,education.academy,academy,V-TERM,اکادمی,آکادمی | فرهنگستان,no,form A is also in Iranian use,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,edu.bachelor,bachelor's degree,V-TERM,لیسانس,مدرک کارشناسی | دوره کارشناسی,no,divided in Afghan-audience news,written,approved,1,1,0,0,0,1,0,0,0
+TICO-19,finance_and_.auction,auction,V-TERM,لیلام,مزایده | حراج,no,form B is the majority in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,transport.vehicles_formal_collective,vehicles (formal collective),V-TERM,وسایط نقلیه | وسایط | واسطه نقلیه | واسطه,وسایل نقلیه | وسیله نقلیه,no,divided in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+TICO-19,everyday.elevator,elevator,V-LEX,لفت,آسانسور,no,too few uses in Afghan-audience news,generated,approved,1,1,0,0,0,0,0,0,1
+TICO-19,education.professor_title,professor (title),V-LEX,پروفیسور,پروفسور,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+TICO-19,military_and.command_headquarters,"command, headquarters",V-LEX,قوماندانی | قومندانی,فرماندهی,no,form B is the majority in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+TICO-19,geo.cldr.SE,Sweden,V-NE,سویدن,سوئد,no,kept apart on both sides,cldr,cldr,1,1,0,0,0,0,1,0,0
+TICO-19,geo.cldr.LK,Sri Lanka,V-NE,سریلانکا,سری‌لانکا,no,kept apart in Afghan-audience news; too few uses in Iranian-audience news,cldr,cldr,1,0,0,0,1,1,0,0,0
+TICO-19,state_instit.council_of_ministers,council of ministers,V-NE,شورای وزیران | کابینه,هیئت وزیران | هیئت دولت,no,form A is also in Iranian use,generated,approved,1,1,0,0,0,0,1,0,0
+TICO-19,month.gregorian.08,August,V-CAL,اگست,اوت,no,divided in Afghan-audience news (the twelve Gregorian month names pooled),cldr,cldr,1,1,0,0,0,0,0,0,1
+TICO-19,education.chemistry,chemistry,V-TERM,کیمیا,شیمی,no,too few uses in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,geo.cldr.AR,Argentina,V-NE,ارجنتاین,آرژانتین,no,divided in Afghan-audience news,cldr,cldr,1,1,0,0,0,0,1,0,0
+TICO-19,technology.concrete,concrete,V-TERM,کانکریت | کانکریتی | کانکریت‌ریزی,بتن | بتنی | بتن‌ریزی,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+TICO-19,finance_and_.tender_bidding,"tender, bidding",V-TERM,داوطلبی | اعلان داوطلبی | داوطلب,مناقصه,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+TICO-19,geo.cldr.KP,North Korea,V-NE,کوریای شمالی,کرهٔ شمالی,no,kept apart on both sides,cldr,cldr,1,1,0,0,0,0,1,0,0
+TICO-19,general_form.tourism,tourism,V-LEX,توریزم,توریسم | گردشگری,no,form B is the majority in Afghan-audience news,generated,approved,1,0,1,0,0,0,1,0,0
+TICO-19,technology.technical,technical,V-TERM,تخنیکی | تخنیک,فنی,no,divided in Afghan-audience news,generated,approved,1,1,0,0,0,0,0,0,1
+TICO-19,geo.cldr.VE,Venezuela,V-NE,ونزویلا,ونزوئلا,no,divided in Afghan-audience news,cldr,cldr,1,0,1,0,0,0,1,0,0
+TICO-19,health.surgical_operation,surgical operation,V-TERM,عملیات جراحی | عملیات,عمل جراحی | عمل,no,divided in Afghan-audience news,generated,approved,1,1,0,0,0,0,1,0,0
+TICO-19,education.pharmacy_field_of_study,pharmacy (field of study),V-TERM,فارمسی,داروسازی,no,too few uses in Afghan-audience news,generated,approved,1,0,0,0,1,0,1,0,0
+TICO-19,education.graduate_person,graduate (person),V-TERM,فارغ | فارغان | فارغ‌التحصیل | فارغ‌التحصیلان,دانش‌آموخته | دانش‌آموختگان,no,divided in Afghan-audience news,generated,approved,1,0,0,0,1,0,0,0,1
+TICO-19,every.bottle,bottle,V-LEX,بوتل,,no,no countable pair,written,approved,1,1,0,0,0,0,0,0,1
