@@ -1,6 +1,6 @@
 # Afghan Dari variety: checker, contrast lexicon and analysis code
 
-Code and data released with the design note "Evaluating Afghan Dari Beyond Iranian Persian Defaults: Design note, preregistration and initial measurements for testing machine translation and LLM output" (Ariana Nexus, research report ANR-2026-003, version 0.1). DOI: https://doi.org/10.5281/zenodo.25772003
+Code and data released with the design note "Evaluating Afghan Dari Beyond Iranian Persian Defaults: Design note, preregistration and initial measurements for testing machine translation and LLM output" (Ariana Nexus, research report ANR-2026-003, version 0.1). DOI: https://doi.org/10.5281/zenodo.25772003. Full text on the web: https://ariananexus.com/research/afghan-dari-iranian-persian-evaluation-design-note
 
 Afghan Dari (ISO 639-3 `prs`) and Iranian Persian (`pes`) are standard varieties within the Persian macrolanguage. A system asked for Dari can answer with Iranian vocabulary, month names, institutions and spelling. This repository holds the tools the note uses to measure that.
 
@@ -35,7 +35,7 @@ Each form carries a strength set from counts in news of known audience. A form i
 
 ## Cite
 
-Ukasha, H., Haqbani, Z., & Ghaznawi, T (2026). Evaluating Afghan Dari Beyond Iranian Persian Defaults: Design note, preregistration and initial measurements for testing machine translation and LLM output (Version 0.1; Research Report ANR-2026-003). Ariana Nexus. https://doi.org/10.5281/zenodo.25772003
+Ukasha, H., Haqbani, Z., & Ghaznawi, T. (2026). Evaluating Afghan Dari Beyond Iranian Persian Defaults: Design note, preregistration and initial measurements for testing machine translation and LLM output (Version 0.1; Research Report ANR-2026-003). Ariana Nexus. https://doi.org/10.5281/zenodo.25772003
 
 ## Disclosure
 
