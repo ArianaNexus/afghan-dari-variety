@@ -1,0 +1,10 @@
+# the checker itself needs nothing beyond Python 3.9
+# the analysis scripts need:
+sacrebleu==2.6.0
+tiktoken
+tokenizers
+huggingface_hub
+sentencepiece
+beautifulsoup4
+lxml
+pytest

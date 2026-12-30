@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the report below."
+title: "Dari Variety Checker and Afghan Dari Contrast Lexicon"
+version: "0.1.0"
+license: Apache-2.0
+authors:
+  - family-names: Ukasha
+    given-names: Hassan
+    orcid: "https://orcid.org/0009-0006-7484-3192"
+    affiliation: "Ariana Nexus"
+  - family-names: Haqbani
+    given-names: Zeba
+    affiliation: "Ariana Nexus"
+  - family-names: Ghaznawi
+    given-names: Tamana
+    affiliation: "Ariana Nexus"
+preferred-citation:
+  type: report
+  title: "Evaluating Afghan Dari Beyond Iranian Persian Defaults: Design note, preregistration and initial measurements for testing machine translation and LLM output"
+  authors:
+    - family-names: Ukasha
+      given-names: Hassan
+      orcid: "https://orcid.org/0009-0006-7484-3192"
+    - family-names: Haqbani
+      given-names: Zeba
+    - family-names: Ghaznawi
+      given-names: Tamana
+  institution:
+    name: "Ariana Nexus"
+  number: "ANR-2026-003"
+  year: 2026
+  version: "0.1"
+  doi: "10.5281/zenodo.25772003"
+  url: "https://ariananexus.com/research/afghan-dari-iranian-persian-evaluation-design-note"
+  license: CC-BY-4.0
