@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dari-variety-checker"
+version = "0.1.0"
+description = "Rule-based variety risk flags for Afghan Dari text: contrast lexicon, calendar and code-point checks. Flags are for human review."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Ariana Nexus" }]
+keywords = ["Dari", "Afghan Dari", "Persian", "language varieties", "machine translation", "evaluation"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: Apache Software License",
+  "Topic :: Text Processing :: Linguistic",
+  "Natural Language :: Persian",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://ariananexus.com/research/afghan-dari-iranian-persian-evaluation-design-note"
+
+[project.scripts]
+dari-variety-checker = "dari_variety_checker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dari_variety_checker = ["data/*.json"]
