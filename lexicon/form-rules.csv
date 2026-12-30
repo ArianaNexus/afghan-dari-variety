@@ -1,0 +1,52 @@
+form,action,reason
+در,drop,function word (preposition); cannot be matched as 'door'
+بر,drop,function word
+از,drop,function word
+به,drop,function word
+با,drop,function word
+که,drop,function word
+را,drop,function word
+تا,drop,function word
+یا,drop,function word
+هم,drop,function word
+این,drop,function word
+آن,drop,function word
+یک,drop,function word
+هر,drop,function word
+خود,drop,function word
+است,drop,function word
+بود,drop,function word
+شد,drop,function word
+امضا,lock,shared word for a signature; the contrast holds only for presidential assent
+اصل,lock,ordinary word; the contrast holds only in a citation of a constitution
+اقدامات,lock,shared word
+فرزند,lock,shared word; the contrast holds only in identity documents
+جناب,lock,ordinary word; the contrast holds only next to a title
+صاحب,lock,ordinary word; the contrast holds only next to a title
+ارز,lock,short word with other everyday senses
+بهره,lock,word with other everyday senses
+تیپ,lock,word with other everyday senses
+گردان,lock,word with other everyday senses
+هنگ,lock,word with other everyday senses
+مین,lock,word with other everyday senses
+یگان,lock,word with other everyday senses
+حقوق,lock,mostly 'rights' in news; not a reliable form for 'salary'
+سلامت,lock,shared word
+مدرسه,lock,religious school in Afghan usage
+کلاس,lock,shared word
+صنف,lock,'guild' in Iranian usage
+ریزش,lock,fall or collapse in both standards
+اردو,lock,'camp' in Iranian usage; also the Urdu language
+سرویس,lock,'service' in both standards
+ادویه,lock,'medicines' in Afghan usage and 'spices' in Iran
+تطبیق,lock,'matching' in Iranian usage
+اجرا,lock,shared word
+کارشناسی,lock,also 'expert-level' in Afghan-audience news
+عاجل,lock,'urgent' in general; occurs in set phrases in Iran
+موبایل,lock,shared word
+ماما,lock,maternal uncle in Afghan Dari; 'mum' or 'midwife' in Iranian usage
+بطری,lock,false friend: battery in Afghan Dari and bottle in Iran
+گیلاس,lock,false friend: drinking glass in Afghan Dari and cherry in Iran
+تیل,lock,awaiting native ruling
+ملل متحد,lock,short form inside the shared full name of the United Nations
+سازمان ملل,lock,short form inside the shared full name of the United Nations
