@@ -1,0 +1,2526 @@
+{
+ "tokenizers": {
+  "openai-cl100k_base": {
+   "source": "cl100k_base",
+   "note": "OpenAI GPT-4 and GPT-3.5 family",
+   "resources": {
+    "FLORES-200": {
+     "sentences": 2009,
+     "en": {
+      "tokens": 52983,
+      "tokens_per_sentence": 26.37,
+      "chars_per_token": 4.854,
+      "tokens_per_word": 1.236
+     },
+     "prs": {
+      "tokens": 166961,
+      "tokens_per_sentence": 83.11,
+      "chars_per_token": 1.413,
+      "tokens_per_word": 3.521
+     },
+     "pes": {
+      "tokens": 173324,
+      "tokens_per_sentence": 86.27,
+      "chars_per_token": 1.401,
+      "tokens_per_word": 3.771
+     },
+     "pus": {
+      "tokens": 201987,
+      "tokens_per_sentence": 100.54,
+      "chars_per_token": 1.212,
+      "tokens_per_word": 3.792
+     },
+     "prs_over_pes": {
+      "ratio": 0.9633,
+      "ci95": [
+       0.9577,
+       0.9689
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 3.1512,
+      "ci95": [
+       3.1266,
+       3.1758
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 3.2713,
+      "ci95": [
+       3.2447,
+       3.299
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 3.8123,
+      "ci95": [
+       3.7825,
+       3.8426
+      ],
+      "sentences": 2009
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 0.9827,
+      "ci95": [
+       0.9773,
+       0.9882
+      ]
+     }
+    },
+    "NTREX-128": {
+     "sentences": 1997,
+     "en": {
+      "tokens": 52250,
+      "tokens_per_sentence": 26.16,
+      "chars_per_token": 4.741,
+      "tokens_per_word": 1.243
+     },
+     "prs": {
+      "tokens": 171549,
+      "tokens_per_sentence": 85.9,
+      "chars_per_token": 1.414,
+      "tokens_per_word": 3.494
+     },
+     "pes": {
+      "tokens": 169582,
+      "tokens_per_sentence": 84.92,
+      "chars_per_token": 1.435,
+      "tokens_per_word": 3.537
+     },
+     "pus": {
+      "tokens": 206058,
+      "tokens_per_sentence": 103.18,
+      "chars_per_token": 1.177,
+      "tokens_per_word": 3.816
+     },
+     "prs_over_pes": {
+      "ratio": 1.0116,
+      "ci95": [
+       1.0039,
+       1.0187
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 3.2832,
+      "ci95": [
+       3.2573,
+       3.309
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 3.2456,
+      "ci95": [
+       3.2188,
+       3.2719
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 3.9437,
+      "ci95": [
+       3.905,
+       3.9827
+      ],
+      "sentences": 1997
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.023,
+      "ci95": [
+       1.0152,
+       1.0301
+      ]
+     }
+    },
+    "TICO-19": {
+     "sentences": 3071,
+     "en": {
+      "tokens": 93095,
+      "tokens_per_sentence": 30.31,
+      "chars_per_token": 4.885,
+      "tokens_per_word": 1.319
+     },
+     "prs": {
+      "tokens": 302799,
+      "tokens_per_sentence": 98.6,
+      "chars_per_token": 1.397,
+      "tokens_per_word": 3.639
+     },
+     "pes": {
+      "tokens": 298702,
+      "tokens_per_sentence": 97.27,
+      "chars_per_token": 1.425,
+      "tokens_per_word": 3.734
+     },
+     "pus": {
+      "tokens": 357295,
+      "tokens_per_sentence": 116.34,
+      "chars_per_token": 1.214,
+      "tokens_per_word": 3.961
+     },
+     "prs_over_pes": {
+      "ratio": 1.0137,
+      "ci95": [
+       1.0087,
+       1.0191
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 3.2526,
+      "ci95": [
+       3.2302,
+       3.2749
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 3.2086,
+      "ci95": [
+       3.1837,
+       3.2334
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 3.838,
+      "ci95": [
+       3.8052,
+       3.8712
+      ],
+      "sentences": 3071
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0288,
+      "ci95": [
+       1.0237,
+       1.0343
+      ]
+     }
+    }
+   },
+   "lexicon_pairs": {
+    "pairs": 222,
+    "mean_tokens_afghan_form": 5.464,
+    "mean_tokens_iranian_form": 5.676,
+    "mean_difference": -0.212,
+    "mean_difference_ci95": [
+     -0.491,
+     0.072
+    ],
+    "afghan_form_costs_more": 74,
+    "equal": 62,
+    "iranian_form_costs_more": 86
+   }
+  },
+  "openai-o200k_base": {
+   "source": "o200k_base",
+   "note": "OpenAI GPT-4o family and later",
+   "resources": {
+    "FLORES-200": {
+     "sentences": 2009,
+     "en": {
+      "tokens": 52409,
+      "tokens_per_sentence": 26.09,
+      "chars_per_token": 4.907,
+      "tokens_per_word": 1.223
+     },
+     "prs": {
+      "tokens": 77266,
+      "tokens_per_sentence": 38.46,
+      "chars_per_token": 3.054,
+      "tokens_per_word": 1.629
+     },
+     "pes": {
+      "tokens": 80389,
+      "tokens_per_sentence": 40.01,
+      "chars_per_token": 3.021,
+      "tokens_per_word": 1.749
+     },
+     "pus": {
+      "tokens": 91363,
+      "tokens_per_sentence": 45.48,
+      "chars_per_token": 2.678,
+      "tokens_per_word": 1.715
+     },
+     "prs_over_pes": {
+      "ratio": 0.9612,
+      "ci95": [
+       0.9553,
+       0.9669
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.4743,
+      "ci95": [
+       1.4638,
+       1.4842
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.5339,
+      "ci95": [
+       1.5228,
+       1.5453
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.7433,
+      "ci95": [
+       1.7307,
+       1.7562
+      ],
+      "sentences": 2009
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 0.9759,
+      "ci95": [
+       0.9703,
+       0.9817
+      ]
+     }
+    },
+    "NTREX-128": {
+     "sentences": 1997,
+     "en": {
+      "tokens": 51860,
+      "tokens_per_sentence": 25.97,
+      "chars_per_token": 4.777,
+      "tokens_per_word": 1.234
+     },
+     "prs": {
+      "tokens": 80829,
+      "tokens_per_sentence": 40.48,
+      "chars_per_token": 3.001,
+      "tokens_per_word": 1.646
+     },
+     "pes": {
+      "tokens": 78449,
+      "tokens_per_sentence": 39.28,
+      "chars_per_token": 3.102,
+      "tokens_per_word": 1.636
+     },
+     "pus": {
+      "tokens": 91593,
+      "tokens_per_sentence": 45.87,
+      "chars_per_token": 2.649,
+      "tokens_per_word": 1.696
+     },
+     "prs_over_pes": {
+      "ratio": 1.0303,
+      "ci95": [
+       1.0236,
+       1.0375
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.5586,
+      "ci95": [
+       1.5475,
+       1.5696
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.5127,
+      "ci95": [
+       1.5015,
+       1.5239
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.7662,
+      "ci95": [
+       1.7513,
+       1.7822
+      ],
+      "sentences": 1997
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0403,
+      "ci95": [
+       1.0335,
+       1.0473
+      ]
+     }
+    },
+    "TICO-19": {
+     "sentences": 3071,
+     "en": {
+      "tokens": 91390,
+      "tokens_per_sentence": 29.76,
+      "chars_per_token": 4.976,
+      "tokens_per_word": 1.295
+     },
+     "prs": {
+      "tokens": 142138,
+      "tokens_per_sentence": 46.28,
+      "chars_per_token": 2.976,
+      "tokens_per_word": 1.708
+     },
+     "pes": {
+      "tokens": 138102,
+      "tokens_per_sentence": 44.97,
+      "chars_per_token": 3.082,
+      "tokens_per_word": 1.727
+     },
+     "pus": {
+      "tokens": 164124,
+      "tokens_per_sentence": 53.44,
+      "chars_per_token": 2.643,
+      "tokens_per_word": 1.819
+     },
+     "prs_over_pes": {
+      "ratio": 1.0292,
+      "ci95": [
+       1.0244,
+       1.0343
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.5553,
+      "ci95": [
+       1.5465,
+       1.5639
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.5111,
+      "ci95": [
+       1.5023,
+       1.5196
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.7959,
+      "ci95": [
+       1.7836,
+       1.8083
+      ],
+      "sentences": 3071
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0387,
+      "ci95": [
+       1.0338,
+       1.0437
+      ]
+     }
+    }
+   },
+   "lexicon_pairs": {
+    "pairs": 222,
+    "mean_tokens_afghan_form": 3.0,
+    "mean_tokens_iranian_form": 3.153,
+    "mean_difference": -0.153,
+    "mean_difference_ci95": [
+     -0.324,
+     0.018
+    ],
+    "afghan_form_costs_more": 61,
+    "equal": 87,
+    "iranian_form_costs_more": 74
+   }
+  },
+  "xlm-roberta": {
+   "source": "FacebookAI/xlm-roberta-base",
+   "note": "XLM-RoBERTa; also the encoder under COMET-22",
+   "resources": {
+    "FLORES-200": {
+     "sentences": 2009,
+     "en": {
+      "tokens": 59656,
+      "tokens_per_sentence": 29.69,
+      "chars_per_token": 4.311,
+      "tokens_per_word": 1.392
+     },
+     "prs": {
+      "tokens": 64923,
+      "tokens_per_sentence": 32.32,
+      "chars_per_token": 3.634,
+      "tokens_per_word": 1.369
+     },
+     "pes": {
+      "tokens": 65918,
+      "tokens_per_sentence": 32.81,
+      "chars_per_token": 3.684,
+      "tokens_per_word": 1.434
+     },
+     "pus": {
+      "tokens": 82222,
+      "tokens_per_sentence": 40.93,
+      "chars_per_token": 2.976,
+      "tokens_per_word": 1.544
+     },
+     "prs_over_pes": {
+      "ratio": 0.9849,
+      "ci95": [
+       0.9788,
+       0.9909
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.0883,
+      "ci95": [
+       1.0811,
+       1.095
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.105,
+      "ci95": [
+       1.0975,
+       1.1124
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.3783,
+      "ci95": [
+       1.3682,
+       1.3887
+      ],
+      "sentences": 2009
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 0.9888,
+      "ci95": [
+       0.9827,
+       0.9949
+      ]
+     }
+    },
+    "NTREX-128": {
+     "sentences": 1997,
+     "en": {
+      "tokens": 59156,
+      "tokens_per_sentence": 29.62,
+      "chars_per_token": 4.188,
+      "tokens_per_word": 1.407
+     },
+     "prs": {
+      "tokens": 68163,
+      "tokens_per_sentence": 34.13,
+      "chars_per_token": 3.558,
+      "tokens_per_word": 1.388
+     },
+     "pes": {
+      "tokens": 65692,
+      "tokens_per_sentence": 32.9,
+      "chars_per_token": 3.704,
+      "tokens_per_word": 1.37
+     },
+     "pus": {
+      "tokens": 79841,
+      "tokens_per_sentence": 39.98,
+      "chars_per_token": 3.039,
+      "tokens_per_word": 1.478
+     },
+     "prs_over_pes": {
+      "ratio": 1.0376,
+      "ci95": [
+       1.0302,
+       1.0447
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.1523,
+      "ci95": [
+       1.1438,
+       1.16
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.1105,
+      "ci95": [
+       1.1021,
+       1.1187
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.3497,
+      "ci95": [
+       1.3369,
+       1.3617
+      ],
+      "sentences": 1997
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0391,
+      "ci95": [
+       1.0317,
+       1.0463
+      ]
+     }
+    },
+    "TICO-19": {
+     "sentences": 3071,
+     "en": {
+      "tokens": 105917,
+      "tokens_per_sentence": 34.49,
+      "chars_per_token": 4.293,
+      "tokens_per_word": 1.501
+     },
+     "prs": {
+      "tokens": 123274,
+      "tokens_per_sentence": 40.14,
+      "chars_per_token": 3.431,
+      "tokens_per_word": 1.482
+     },
+     "pes": {
+      "tokens": 115719,
+      "tokens_per_sentence": 37.68,
+      "chars_per_token": 3.678,
+      "tokens_per_word": 1.447
+     },
+     "pus": {
+      "tokens": 145694,
+      "tokens_per_sentence": 47.44,
+      "chars_per_token": 2.977,
+      "tokens_per_word": 1.615
+     },
+     "prs_over_pes": {
+      "ratio": 1.0653,
+      "ci95": [
+       1.06,
+       1.0709
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.1639,
+      "ci95": [
+       1.1578,
+       1.1706
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.0925,
+      "ci95": [
+       1.087,
+       1.0979
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.3755,
+      "ci95": [
+       1.3668,
+       1.3837
+      ],
+      "sentences": 3071
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0693,
+      "ci95": [
+       1.0639,
+       1.0751
+      ]
+     }
+    }
+   },
+   "lexicon_pairs": {
+    "pairs": 222,
+    "mean_tokens_afghan_form": 2.158,
+    "mean_tokens_iranian_form": 1.703,
+    "mean_difference": 0.455,
+    "mean_difference_ci95": [
+     0.315,
+     0.604
+    ],
+    "afghan_form_costs_more": 101,
+    "equal": 94,
+    "iranian_form_costs_more": 27
+   }
+  },
+  "mbert": {
+   "source": "google-bert/bert-base-multilingual-cased",
+   "note": "Multilingual BERT",
+   "resources": {
+    "FLORES-200": {
+     "sentences": 2009,
+     "en": {
+      "tokens": 56292,
+      "tokens_per_sentence": 28.02,
+      "chars_per_token": 4.568,
+      "tokens_per_word": 1.314
+     },
+     "prs": {
+      "tokens": 78742,
+      "tokens_per_sentence": 39.19,
+      "chars_per_token": 2.997,
+      "tokens_per_word": 1.66
+     },
+     "pes": {
+      "tokens": 78277,
+      "tokens_per_sentence": 38.96,
+      "chars_per_token": 3.102,
+      "tokens_per_word": 1.703
+     },
+     "pus": {
+      "tokens": 91714,
+      "tokens_per_sentence": 45.65,
+      "chars_per_token": 2.668,
+      "tokens_per_word": 1.722
+     },
+     "prs_over_pes": {
+      "ratio": 1.0059,
+      "ci95": [
+       1.0001,
+       1.0126
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.3988,
+      "ci95": [
+       1.3892,
+       1.4084
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.3906,
+      "ci95": [
+       1.3808,
+       1.401
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.6293,
+      "ci95": [
+       1.616,
+       1.643
+      ],
+      "sentences": 2009
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0059,
+      "ci95": [
+       1.0001,
+       1.0126
+      ]
+     }
+    },
+    "NTREX-128": {
+     "sentences": 1997,
+     "en": {
+      "tokens": 56711,
+      "tokens_per_sentence": 28.4,
+      "chars_per_token": 4.368,
+      "tokens_per_word": 1.349
+     },
+     "prs": {
+      "tokens": 84045,
+      "tokens_per_sentence": 42.09,
+      "chars_per_token": 2.886,
+      "tokens_per_word": 1.712
+     },
+     "pes": {
+      "tokens": 79073,
+      "tokens_per_sentence": 39.6,
+      "chars_per_token": 3.077,
+      "tokens_per_word": 1.649
+     },
+     "pus": {
+      "tokens": 90842,
+      "tokens_per_sentence": 45.49,
+      "chars_per_token": 2.671,
+      "tokens_per_word": 1.682
+     },
+     "prs_over_pes": {
+      "ratio": 1.0629,
+      "ci95": [
+       1.0552,
+       1.0701
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.482,
+      "ci95": [
+       1.4704,
+       1.4928
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.3943,
+      "ci95": [
+       1.383,
+       1.4053
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.6018,
+      "ci95": [
+       1.5869,
+       1.6181
+      ],
+      "sentences": 1997
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0629,
+      "ci95": [
+       1.0552,
+       1.0701
+      ]
+     }
+    },
+    "TICO-19": {
+     "sentences": 3071,
+     "en": {
+      "tokens": 103532,
+      "tokens_per_sentence": 33.71,
+      "chars_per_token": 4.392,
+      "tokens_per_word": 1.467
+     },
+     "prs": {
+      "tokens": 148364,
+      "tokens_per_sentence": 48.31,
+      "chars_per_token": 2.851,
+      "tokens_per_word": 1.783
+     },
+     "pes": {
+      "tokens": 139026,
+      "tokens_per_sentence": 45.27,
+      "chars_per_token": 3.061,
+      "tokens_per_word": 1.738
+     },
+     "pus": {
+      "tokens": 164497,
+      "tokens_per_sentence": 53.56,
+      "chars_per_token": 2.637,
+      "tokens_per_word": 1.823
+     },
+     "prs_over_pes": {
+      "ratio": 1.0672,
+      "ci95": [
+       1.0618,
+       1.0727
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.433,
+      "ci95": [
+       1.4243,
+       1.4416
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.3428,
+      "ci95": [
+       1.3346,
+       1.3514
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.5889,
+      "ci95": [
+       1.577,
+       1.6004
+      ],
+      "sentences": 3071
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0672,
+      "ci95": [
+       1.0618,
+       1.0727
+      ]
+     }
+    }
+   },
+   "lexicon_pairs": {
+    "pairs": 222,
+    "mean_tokens_afghan_form": 2.946,
+    "mean_tokens_iranian_form": 2.554,
+    "mean_difference": 0.392,
+    "mean_difference_ci95": [
+     0.216,
+     0.563
+    ],
+    "afghan_form_costs_more": 95,
+    "equal": 80,
+    "iranian_form_costs_more": 47
+   }
+  },
+  "nllb-200": {
+   "source": "facebook/nllb-200-distilled-600M",
+   "note": "NLLB-200",
+   "resources": {
+    "FLORES-200": {
+     "sentences": 2009,
+     "en": {
+      "tokens": 59547,
+      "tokens_per_sentence": 29.64,
+      "chars_per_token": 4.319,
+      "tokens_per_word": 1.389
+     },
+     "prs": {
+      "tokens": 66077,
+      "tokens_per_sentence": 32.89,
+      "chars_per_token": 3.571,
+      "tokens_per_word": 1.393
+     },
+     "pes": {
+      "tokens": 67556,
+      "tokens_per_sentence": 33.63,
+      "chars_per_token": 3.595,
+      "tokens_per_word": 1.47
+     },
+     "pus": {
+      "tokens": 86634,
+      "tokens_per_sentence": 43.12,
+      "chars_per_token": 2.825,
+      "tokens_per_word": 1.626
+     },
+     "prs_over_pes": {
+      "ratio": 0.9781,
+      "ci95": [
+       0.9722,
+       0.9841
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.1097,
+      "ci95": [
+       1.1022,
+       1.117
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.1345,
+      "ci95": [
+       1.1269,
+       1.1427
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.4549,
+      "ci95": [
+       1.444,
+       1.4656
+      ],
+      "sentences": 2009
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 0.9668,
+      "ci95": [
+       0.9609,
+       0.9727
+      ]
+     }
+    },
+    "NTREX-128": {
+     "sentences": 1997,
+     "en": {
+      "tokens": 59362,
+      "tokens_per_sentence": 29.73,
+      "chars_per_token": 4.173,
+      "tokens_per_word": 1.412
+     },
+     "prs": {
+      "tokens": 69919,
+      "tokens_per_sentence": 35.01,
+      "chars_per_token": 3.469,
+      "tokens_per_word": 1.424
+     },
+     "pes": {
+      "tokens": 67809,
+      "tokens_per_sentence": 33.96,
+      "chars_per_token": 3.589,
+      "tokens_per_word": 1.414
+     },
+     "pus": {
+      "tokens": 86910,
+      "tokens_per_sentence": 43.52,
+      "chars_per_token": 2.792,
+      "tokens_per_word": 1.609
+     },
+     "prs_over_pes": {
+      "ratio": 1.0311,
+      "ci95": [
+       1.0236,
+       1.0385
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.1778,
+      "ci95": [
+       1.1692,
+       1.1865
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.1423,
+      "ci95": [
+       1.1336,
+       1.151
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.4641,
+      "ci95": [
+       1.4503,
+       1.4773
+      ],
+      "sentences": 1997
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0256,
+      "ci95": [
+       1.0183,
+       1.0327
+      ]
+     }
+    },
+    "TICO-19": {
+     "sentences": 3071,
+     "en": {
+      "tokens": 103009,
+      "tokens_per_sentence": 33.54,
+      "chars_per_token": 4.414,
+      "tokens_per_word": 1.46
+     },
+     "prs": {
+      "tokens": 123926,
+      "tokens_per_sentence": 40.35,
+      "chars_per_token": 3.413,
+      "tokens_per_word": 1.489
+     },
+     "pes": {
+      "tokens": 115592,
+      "tokens_per_sentence": 37.64,
+      "chars_per_token": 3.682,
+      "tokens_per_word": 1.445
+     },
+     "pus": {
+      "tokens": 153319,
+      "tokens_per_sentence": 49.92,
+      "chars_per_token": 2.829,
+      "tokens_per_word": 1.7
+     },
+     "prs_over_pes": {
+      "ratio": 1.0721,
+      "ci95": [
+       1.0666,
+       1.0779
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.2031,
+      "ci95": [
+       1.1961,
+       1.2104
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.1222,
+      "ci95": [
+       1.1161,
+       1.1279
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.4884,
+      "ci95": [
+       1.4788,
+       1.4977
+      ],
+      "sentences": 3071
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0626,
+      "ci95": [
+       1.0571,
+       1.0683
+      ]
+     }
+    }
+   },
+   "lexicon_pairs": {
+    "pairs": 222,
+    "mean_tokens_afghan_form": 2.324,
+    "mean_tokens_iranian_form": 2.041,
+    "mean_difference": 0.284,
+    "mean_difference_ci95": [
+     0.131,
+     0.441
+    ],
+    "afghan_form_costs_more": 88,
+    "equal": 90,
+    "iranian_form_costs_more": 44
+   }
+  },
+  "mt5": {
+   "source": "google/mt5-base",
+   "note": "mT5; also the base of MetricX",
+   "resources": {
+    "FLORES-200": {
+     "sentences": 2009,
+     "en": {
+      "tokens": 65728,
+      "tokens_per_sentence": 32.72,
+      "chars_per_token": 3.912,
+      "tokens_per_word": 1.534
+     },
+     "prs": {
+      "tokens": 86219,
+      "tokens_per_sentence": 42.92,
+      "chars_per_token": 2.737,
+      "tokens_per_word": 1.818
+     },
+     "pes": {
+      "tokens": 88202,
+      "tokens_per_sentence": 43.9,
+      "chars_per_token": 2.753,
+      "tokens_per_word": 1.919
+     },
+     "pus": {
+      "tokens": 107479,
+      "tokens_per_sentence": 53.5,
+      "chars_per_token": 2.277,
+      "tokens_per_word": 2.018
+     },
+     "prs_over_pes": {
+      "ratio": 0.9775,
+      "ci95": [
+       0.9719,
+       0.9831
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.3118,
+      "ci95": [
+       1.3035,
+       1.3198
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.3419,
+      "ci95": [
+       1.3332,
+       1.3508
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.6352,
+      "ci95": [
+       1.6233,
+       1.6475
+      ],
+      "sentences": 2009
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 0.9827,
+      "ci95": [
+       0.9771,
+       0.9882
+      ]
+     }
+    },
+    "NTREX-128": {
+     "sentences": 1997,
+     "en": {
+      "tokens": 64982,
+      "tokens_per_sentence": 32.54,
+      "chars_per_token": 3.812,
+      "tokens_per_word": 1.546
+     },
+     "prs": {
+      "tokens": 89140,
+      "tokens_per_sentence": 44.64,
+      "chars_per_token": 2.721,
+      "tokens_per_word": 1.815
+     },
+     "pes": {
+      "tokens": 87945,
+      "tokens_per_sentence": 44.04,
+      "chars_per_token": 2.767,
+      "tokens_per_word": 1.834
+     },
+     "pus": {
+      "tokens": 107636,
+      "tokens_per_sentence": 53.9,
+      "chars_per_token": 2.254,
+      "tokens_per_word": 1.993
+     },
+     "prs_over_pes": {
+      "ratio": 1.0136,
+      "ci95": [
+       1.0066,
+       1.0203
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.3718,
+      "ci95": [
+       1.3628,
+       1.3809
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.3534,
+      "ci95": [
+       1.3438,
+       1.3633
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.6564,
+      "ci95": [
+       1.6404,
+       1.6716
+      ],
+      "sentences": 1997
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0174,
+      "ci95": [
+       1.0103,
+       1.0241
+      ]
+     }
+    },
+    "TICO-19": {
+     "sentences": 3071,
+     "en": {
+      "tokens": 113620,
+      "tokens_per_sentence": 37.0,
+      "chars_per_token": 4.002,
+      "tokens_per_word": 1.61
+     },
+     "prs": {
+      "tokens": 158459,
+      "tokens_per_sentence": 51.6,
+      "chars_per_token": 2.669,
+      "tokens_per_word": 1.904
+     },
+     "pes": {
+      "tokens": 155043,
+      "tokens_per_sentence": 50.49,
+      "chars_per_token": 2.745,
+      "tokens_per_word": 1.938
+     },
+     "pus": {
+      "tokens": 191111,
+      "tokens_per_sentence": 62.23,
+      "chars_per_token": 2.269,
+      "tokens_per_word": 2.118
+     },
+     "prs_over_pes": {
+      "ratio": 1.022,
+      "ci95": [
+       1.0174,
+       1.0271
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.3946,
+      "ci95": [
+       1.3875,
+       1.4022
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.3646,
+      "ci95": [
+       1.3574,
+       1.3716
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.682,
+      "ci95": [
+       1.6713,
+       1.6927
+      ],
+      "sentences": 3071
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0257,
+      "ci95": [
+       1.021,
+       1.0309
+      ]
+     }
+    }
+   },
+   "lexicon_pairs": {
+    "pairs": 222,
+    "mean_tokens_afghan_form": 2.815,
+    "mean_tokens_iranian_form": 2.689,
+    "mean_difference": 0.126,
+    "mean_difference_ci95": [
+     -0.014,
+     0.266
+    ],
+    "afghan_form_costs_more": 72,
+    "equal": 102,
+    "iranian_form_costs_more": 48
+   }
+  },
+  "bloom": {
+   "source": "bigscience/bloom",
+   "note": "BLOOM",
+   "resources": {
+    "FLORES-200": {
+     "sentences": 2009,
+     "en": {
+      "tokens": 53388,
+      "tokens_per_sentence": 26.57,
+      "chars_per_token": 4.817,
+      "tokens_per_word": 1.246
+     },
+     "prs": {
+      "tokens": 87814,
+      "tokens_per_sentence": 43.71,
+      "chars_per_token": 2.687,
+      "tokens_per_word": 1.852
+     },
+     "pes": {
+      "tokens": 94718,
+      "tokens_per_sentence": 47.15,
+      "chars_per_token": 2.564,
+      "tokens_per_word": 2.061
+     },
+     "pus": {
+      "tokens": 135438,
+      "tokens_per_sentence": 67.42,
+      "chars_per_token": 1.807,
+      "tokens_per_word": 2.543
+     },
+     "prs_over_pes": {
+      "ratio": 0.9271,
+      "ci95": [
+       0.9211,
+       0.9331
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.6448,
+      "ci95": [
+       1.633,
+       1.6567
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.7741,
+      "ci95": [
+       1.7597,
+       1.7885
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 2.5369,
+      "ci95": [
+       2.5151,
+       2.5588
+      ],
+      "sentences": 2009
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 0.9649,
+      "ci95": [
+       0.9589,
+       0.9709
+      ]
+     }
+    },
+    "NTREX-128": {
+     "sentences": 1997,
+     "en": {
+      "tokens": 53122,
+      "tokens_per_sentence": 26.6,
+      "chars_per_token": 4.663,
+      "tokens_per_word": 1.264
+     },
+     "prs": {
+      "tokens": 91087,
+      "tokens_per_sentence": 45.61,
+      "chars_per_token": 2.663,
+      "tokens_per_word": 1.855
+     },
+     "pes": {
+      "tokens": 92761,
+      "tokens_per_sentence": 46.45,
+      "chars_per_token": 2.623,
+      "tokens_per_word": 1.935
+     },
+     "pus": {
+      "tokens": 141529,
+      "tokens_per_sentence": 70.87,
+      "chars_per_token": 1.714,
+      "tokens_per_word": 2.621
+     },
+     "prs_over_pes": {
+      "ratio": 0.982,
+      "ci95": [
+       0.9747,
+       0.9892
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.7147,
+      "ci95": [
+       1.7018,
+       1.7272
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.7462,
+      "ci95": [
+       1.7317,
+       1.7602
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 2.6642,
+      "ci95": [
+       2.6368,
+       2.6915
+      ],
+      "sentences": 1997
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0039,
+      "ci95": [
+       0.9965,
+       1.0112
+      ]
+     }
+    },
+    "TICO-19": {
+     "sentences": 3071,
+     "en": {
+      "tokens": 89975,
+      "tokens_per_sentence": 29.3,
+      "chars_per_token": 5.054,
+      "tokens_per_word": 1.275
+     },
+     "prs": {
+      "tokens": 160507,
+      "tokens_per_sentence": 52.27,
+      "chars_per_token": 2.635,
+      "tokens_per_word": 1.929
+     },
+     "pes": {
+      "tokens": 163269,
+      "tokens_per_sentence": 53.16,
+      "chars_per_token": 2.607,
+      "tokens_per_word": 2.041
+     },
+     "pus": {
+      "tokens": 241892,
+      "tokens_per_sentence": 78.77,
+      "chars_per_token": 1.793,
+      "tokens_per_word": 2.681
+     },
+     "prs_over_pes": {
+      "ratio": 0.9831,
+      "ci95": [
+       0.9778,
+       0.9886
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.7839,
+      "ci95": [
+       1.7733,
+       1.7951
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.8146,
+      "ci95": [
+       1.8031,
+       1.8263
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 2.6884,
+      "ci95": [
+       2.6669,
+       2.7103
+      ],
+      "sentences": 3071
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0126,
+      "ci95": [
+       1.0071,
+       1.0182
+      ]
+     }
+    }
+   },
+   "lexicon_pairs": {
+    "pairs": 222,
+    "mean_tokens_afghan_form": 2.941,
+    "mean_tokens_iranian_form": 3.149,
+    "mean_difference": -0.207,
+    "mean_difference_ci95": [
+     -0.383,
+     -0.023
+    ],
+    "afghan_form_costs_more": 60,
+    "equal": 86,
+    "iranian_form_costs_more": 76
+   }
+  },
+  "qwen3": {
+   "source": "Qwen/Qwen3-0.6B",
+   "note": "Alibaba Qwen3 family",
+   "resources": {
+    "FLORES-200": {
+     "sentences": 2009,
+     "en": {
+      "tokens": 53876,
+      "tokens_per_sentence": 26.82,
+      "chars_per_token": 4.773,
+      "tokens_per_word": 1.257
+     },
+     "prs": {
+      "tokens": 133951,
+      "tokens_per_sentence": 66.68,
+      "chars_per_token": 1.761,
+      "tokens_per_word": 2.825
+     },
+     "pes": {
+      "tokens": 139309,
+      "tokens_per_sentence": 69.34,
+      "chars_per_token": 1.743,
+      "tokens_per_word": 3.031
+     },
+     "pus": {
+      "tokens": 153634,
+      "tokens_per_sentence": 76.47,
+      "chars_per_token": 1.593,
+      "tokens_per_word": 2.884
+     },
+     "prs_over_pes": {
+      "ratio": 0.9615,
+      "ci95": [
+       0.9559,
+       0.9672
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 2.4863,
+      "ci95": [
+       2.4662,
+       2.5063
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 2.5857,
+      "ci95": [
+       2.5635,
+       2.6087
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 2.8516,
+      "ci95": [
+       2.8288,
+       2.8746
+      ],
+      "sentences": 2009
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 0.9876,
+      "ci95": [
+       0.982,
+       0.9932
+      ]
+     }
+    },
+    "NTREX-128": {
+     "sentences": 1997,
+     "en": {
+      "tokens": 53052,
+      "tokens_per_sentence": 26.57,
+      "chars_per_token": 4.669,
+      "tokens_per_word": 1.262
+     },
+     "prs": {
+      "tokens": 138893,
+      "tokens_per_sentence": 69.55,
+      "chars_per_token": 1.746,
+      "tokens_per_word": 2.829
+     },
+     "pes": {
+      "tokens": 136811,
+      "tokens_per_sentence": 68.51,
+      "chars_per_token": 1.779,
+      "tokens_per_word": 2.854
+     },
+     "pus": {
+      "tokens": 157421,
+      "tokens_per_sentence": 78.83,
+      "chars_per_token": 1.541,
+      "tokens_per_word": 2.915
+     },
+     "prs_over_pes": {
+      "ratio": 1.0152,
+      "ci95": [
+       1.0078,
+       1.0223
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 2.6181,
+      "ci95": [
+       2.5972,
+       2.6383
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 2.5788,
+      "ci95": [
+       2.5569,
+       2.5999
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 2.9673,
+      "ci95": [
+       2.9388,
+       2.9969
+      ],
+      "sentences": 1997
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0302,
+      "ci95": [
+       1.0227,
+       1.0373
+      ]
+     }
+    },
+    "TICO-19": {
+     "sentences": 3071,
+     "en": {
+      "tokens": 95943,
+      "tokens_per_sentence": 31.24,
+      "chars_per_token": 4.74,
+      "tokens_per_word": 1.36
+     },
+     "prs": {
+      "tokens": 243900,
+      "tokens_per_sentence": 79.42,
+      "chars_per_token": 1.734,
+      "tokens_per_word": 2.931
+     },
+     "pes": {
+      "tokens": 243069,
+      "tokens_per_sentence": 79.15,
+      "chars_per_token": 1.751,
+      "tokens_per_word": 3.039
+     },
+     "pus": {
+      "tokens": 272778,
+      "tokens_per_sentence": 88.82,
+      "chars_per_token": 1.59,
+      "tokens_per_word": 3.024
+     },
+     "prs_over_pes": {
+      "ratio": 1.0034,
+      "ci95": [
+       0.9984,
+       1.0088
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 2.5421,
+      "ci95": [
+       2.525,
+       2.5596
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 2.5335,
+      "ci95": [
+       2.514,
+       2.5533
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 2.8431,
+      "ci95": [
+       2.8183,
+       2.8676
+      ],
+      "sentences": 3071
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0236,
+      "ci95": [
+       1.0185,
+       1.0292
+      ]
+     }
+    }
+   },
+   "lexicon_pairs": {
+    "pairs": 222,
+    "mean_tokens_afghan_form": 3.991,
+    "mean_tokens_iranian_form": 4.059,
+    "mean_difference": -0.068,
+    "mean_difference_ci95": [
+     -0.315,
+     0.189
+    ],
+    "afghan_form_costs_more": 76,
+    "equal": 75,
+    "iranian_form_costs_more": 71
+   }
+  },
+  "deepseek-v3": {
+   "source": "deepseek-ai/DeepSeek-V3",
+   "note": "DeepSeek V3",
+   "resources": {
+    "FLORES-200": {
+     "sentences": 2009,
+     "en": {
+      "tokens": 52736,
+      "tokens_per_sentence": 26.25,
+      "chars_per_token": 4.876,
+      "tokens_per_word": 1.231
+     },
+     "prs": {
+      "tokens": 85541,
+      "tokens_per_sentence": 42.58,
+      "chars_per_token": 2.758,
+      "tokens_per_word": 1.804
+     },
+     "pes": {
+      "tokens": 94682,
+      "tokens_per_sentence": 47.13,
+      "chars_per_token": 2.565,
+      "tokens_per_word": 2.06
+     },
+     "pus": {
+      "tokens": 134509,
+      "tokens_per_sentence": 66.95,
+      "chars_per_token": 1.819,
+      "tokens_per_word": 2.525
+     },
+     "prs_over_pes": {
+      "ratio": 0.9035,
+      "ci95": [
+       0.8971,
+       0.9099
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.6221,
+      "ci95": [
+       1.6108,
+       1.6328
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.7954,
+      "ci95": [
+       1.7803,
+       1.8108
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 2.5506,
+      "ci95": [
+       2.5309,
+       2.5708
+      ],
+      "sentences": 2009
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 0.9862,
+      "ci95": [
+       0.9805,
+       0.992
+      ]
+     }
+    },
+    "NTREX-128": {
+     "sentences": 1997,
+     "en": {
+      "tokens": 52498,
+      "tokens_per_sentence": 26.29,
+      "chars_per_token": 4.719,
+      "tokens_per_word": 1.249
+     },
+     "prs": {
+      "tokens": 90891,
+      "tokens_per_sentence": 45.51,
+      "chars_per_token": 2.668,
+      "tokens_per_word": 1.851
+     },
+     "pes": {
+      "tokens": 90929,
+      "tokens_per_sentence": 45.53,
+      "chars_per_token": 2.676,
+      "tokens_per_word": 1.897
+     },
+     "pus": {
+      "tokens": 141780,
+      "tokens_per_sentence": 71.0,
+      "chars_per_token": 1.711,
+      "tokens_per_word": 2.625
+     },
+     "prs_over_pes": {
+      "ratio": 0.9996,
+      "ci95": [
+       0.9922,
+       1.0067
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.7313,
+      "ci95": [
+       1.7185,
+       1.7436
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.732,
+      "ci95": [
+       1.7179,
+       1.7457
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 2.7007,
+      "ci95": [
+       2.6747,
+       2.7273
+      ],
+      "sentences": 1997
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0493,
+      "ci95": [
+       1.0422,
+       1.056
+      ]
+     }
+    },
+    "TICO-19": {
+     "sentences": 3071,
+     "en": {
+      "tokens": 90780,
+      "tokens_per_sentence": 29.56,
+      "chars_per_token": 5.009,
+      "tokens_per_word": 1.286
+     },
+     "prs": {
+      "tokens": 156745,
+      "tokens_per_sentence": 51.04,
+      "chars_per_token": 2.698,
+      "tokens_per_word": 1.884
+     },
+     "pes": {
+      "tokens": 156585,
+      "tokens_per_sentence": 50.99,
+      "chars_per_token": 2.718,
+      "tokens_per_word": 1.958
+     },
+     "pus": {
+      "tokens": 242923,
+      "tokens_per_sentence": 79.1,
+      "chars_per_token": 1.785,
+      "tokens_per_word": 2.693
+     },
+     "prs_over_pes": {
+      "ratio": 1.001,
+      "ci95": [
+       0.9955,
+       1.0066
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.7266,
+      "ci95": [
+       1.7167,
+       1.7365
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.7249,
+      "ci95": [
+       1.7138,
+       1.7362
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 2.676,
+      "ci95": [
+       2.6552,
+       2.6969
+      ],
+      "sentences": 3071
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.07,
+      "ci95": [
+       1.0645,
+       1.0757
+      ]
+     }
+    }
+   },
+   "lexicon_pairs": {
+    "pairs": 222,
+    "mean_tokens_afghan_form": 3.378,
+    "mean_tokens_iranian_form": 3.41,
+    "mean_difference": -0.032,
+    "mean_difference_ci95": [
+     -0.225,
+     0.167
+    ],
+    "afghan_form_costs_more": 73,
+    "equal": 78,
+    "iranian_form_costs_more": 71
+   }
+  },
+  "phi-4": {
+   "source": "microsoft/phi-4",
+   "note": "Microsoft Phi-4",
+   "resources": {
+    "FLORES-200": {
+     "sentences": 2009,
+     "en": {
+      "tokens": 52983,
+      "tokens_per_sentence": 26.37,
+      "chars_per_token": 4.854,
+      "tokens_per_word": 1.236
+     },
+     "prs": {
+      "tokens": 166961,
+      "tokens_per_sentence": 83.11,
+      "chars_per_token": 1.413,
+      "tokens_per_word": 3.521
+     },
+     "pes": {
+      "tokens": 173324,
+      "tokens_per_sentence": 86.27,
+      "chars_per_token": 1.401,
+      "tokens_per_word": 3.771
+     },
+     "pus": {
+      "tokens": 201987,
+      "tokens_per_sentence": 100.54,
+      "chars_per_token": 1.212,
+      "tokens_per_word": 3.792
+     },
+     "prs_over_pes": {
+      "ratio": 0.9633,
+      "ci95": [
+       0.9577,
+       0.9689
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 3.1512,
+      "ci95": [
+       3.1266,
+       3.1758
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 3.2713,
+      "ci95": [
+       3.2447,
+       3.299
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 3.8123,
+      "ci95": [
+       3.7825,
+       3.8426
+      ],
+      "sentences": 2009
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 0.9827,
+      "ci95": [
+       0.9773,
+       0.9882
+      ]
+     }
+    },
+    "NTREX-128": {
+     "sentences": 1997,
+     "en": {
+      "tokens": 52250,
+      "tokens_per_sentence": 26.16,
+      "chars_per_token": 4.741,
+      "tokens_per_word": 1.243
+     },
+     "prs": {
+      "tokens": 171549,
+      "tokens_per_sentence": 85.9,
+      "chars_per_token": 1.414,
+      "tokens_per_word": 3.494
+     },
+     "pes": {
+      "tokens": 169582,
+      "tokens_per_sentence": 84.92,
+      "chars_per_token": 1.435,
+      "tokens_per_word": 3.537
+     },
+     "pus": {
+      "tokens": 206058,
+      "tokens_per_sentence": 103.18,
+      "chars_per_token": 1.177,
+      "tokens_per_word": 3.816
+     },
+     "prs_over_pes": {
+      "ratio": 1.0116,
+      "ci95": [
+       1.0039,
+       1.0187
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 3.2832,
+      "ci95": [
+       3.2573,
+       3.309
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 3.2456,
+      "ci95": [
+       3.2188,
+       3.2719
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 3.9437,
+      "ci95": [
+       3.905,
+       3.9827
+      ],
+      "sentences": 1997
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.023,
+      "ci95": [
+       1.0152,
+       1.0301
+      ]
+     }
+    },
+    "TICO-19": {
+     "sentences": 3071,
+     "en": {
+      "tokens": 93095,
+      "tokens_per_sentence": 30.31,
+      "chars_per_token": 4.885,
+      "tokens_per_word": 1.319
+     },
+     "prs": {
+      "tokens": 302799,
+      "tokens_per_sentence": 98.6,
+      "chars_per_token": 1.397,
+      "tokens_per_word": 3.639
+     },
+     "pes": {
+      "tokens": 298702,
+      "tokens_per_sentence": 97.27,
+      "chars_per_token": 1.425,
+      "tokens_per_word": 3.734
+     },
+     "pus": {
+      "tokens": 357295,
+      "tokens_per_sentence": 116.34,
+      "chars_per_token": 1.214,
+      "tokens_per_word": 3.961
+     },
+     "prs_over_pes": {
+      "ratio": 1.0137,
+      "ci95": [
+       1.0087,
+       1.0191
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 3.2526,
+      "ci95": [
+       3.2302,
+       3.2749
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 3.2086,
+      "ci95": [
+       3.1837,
+       3.2334
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 3.838,
+      "ci95": [
+       3.8052,
+       3.8712
+      ],
+      "sentences": 3071
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0288,
+      "ci95": [
+       1.0237,
+       1.0343
+      ]
+     }
+    }
+   },
+   "lexicon_pairs": {
+    "pairs": 222,
+    "mean_tokens_afghan_form": 5.464,
+    "mean_tokens_iranian_form": 5.676,
+    "mean_difference": -0.212,
+    "mean_difference_ci95": [
+     -0.491,
+     0.072
+    ],
+    "afghan_form_costs_more": 74,
+    "equal": 62,
+    "iranian_form_costs_more": 86
+   }
+  },
+  "gpt-oss": {
+   "source": "openai/gpt-oss-20b",
+   "note": "OpenAI gpt-oss (o200k_harmony)",
+   "resources": {
+    "FLORES-200": {
+     "sentences": 2009,
+     "en": {
+      "tokens": 52409,
+      "tokens_per_sentence": 26.09,
+      "chars_per_token": 4.907,
+      "tokens_per_word": 1.223
+     },
+     "prs": {
+      "tokens": 77266,
+      "tokens_per_sentence": 38.46,
+      "chars_per_token": 3.054,
+      "tokens_per_word": 1.629
+     },
+     "pes": {
+      "tokens": 80389,
+      "tokens_per_sentence": 40.01,
+      "chars_per_token": 3.021,
+      "tokens_per_word": 1.749
+     },
+     "pus": {
+      "tokens": 91363,
+      "tokens_per_sentence": 45.48,
+      "chars_per_token": 2.678,
+      "tokens_per_word": 1.715
+     },
+     "prs_over_pes": {
+      "ratio": 0.9612,
+      "ci95": [
+       0.9553,
+       0.9669
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.4743,
+      "ci95": [
+       1.4638,
+       1.4842
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.5339,
+      "ci95": [
+       1.5228,
+       1.5453
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.7433,
+      "ci95": [
+       1.7307,
+       1.7562
+      ],
+      "sentences": 2009
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 0.9759,
+      "ci95": [
+       0.9703,
+       0.9817
+      ]
+     }
+    },
+    "NTREX-128": {
+     "sentences": 1997,
+     "en": {
+      "tokens": 51860,
+      "tokens_per_sentence": 25.97,
+      "chars_per_token": 4.777,
+      "tokens_per_word": 1.234
+     },
+     "prs": {
+      "tokens": 80829,
+      "tokens_per_sentence": 40.48,
+      "chars_per_token": 3.001,
+      "tokens_per_word": 1.646
+     },
+     "pes": {
+      "tokens": 78449,
+      "tokens_per_sentence": 39.28,
+      "chars_per_token": 3.102,
+      "tokens_per_word": 1.636
+     },
+     "pus": {
+      "tokens": 91593,
+      "tokens_per_sentence": 45.87,
+      "chars_per_token": 2.649,
+      "tokens_per_word": 1.696
+     },
+     "prs_over_pes": {
+      "ratio": 1.0303,
+      "ci95": [
+       1.0236,
+       1.0375
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.5586,
+      "ci95": [
+       1.5475,
+       1.5696
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.5127,
+      "ci95": [
+       1.5015,
+       1.5239
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.7662,
+      "ci95": [
+       1.7513,
+       1.7822
+      ],
+      "sentences": 1997
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0403,
+      "ci95": [
+       1.0335,
+       1.0473
+      ]
+     }
+    },
+    "TICO-19": {
+     "sentences": 3071,
+     "en": {
+      "tokens": 91390,
+      "tokens_per_sentence": 29.76,
+      "chars_per_token": 4.976,
+      "tokens_per_word": 1.295
+     },
+     "prs": {
+      "tokens": 142138,
+      "tokens_per_sentence": 46.28,
+      "chars_per_token": 2.976,
+      "tokens_per_word": 1.708
+     },
+     "pes": {
+      "tokens": 138102,
+      "tokens_per_sentence": 44.97,
+      "chars_per_token": 3.082,
+      "tokens_per_word": 1.727
+     },
+     "pus": {
+      "tokens": 164124,
+      "tokens_per_sentence": 53.44,
+      "chars_per_token": 2.643,
+      "tokens_per_word": 1.819
+     },
+     "prs_over_pes": {
+      "ratio": 1.0292,
+      "ci95": [
+       1.0244,
+       1.0343
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.5553,
+      "ci95": [
+       1.5465,
+       1.5639
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.5111,
+      "ci95": [
+       1.5023,
+       1.5196
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 1.7959,
+      "ci95": [
+       1.7836,
+       1.8083
+      ],
+      "sentences": 3071
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0387,
+      "ci95": [
+       1.0338,
+       1.0437
+      ]
+     }
+    }
+   },
+   "lexicon_pairs": {
+    "pairs": 222,
+    "mean_tokens_afghan_form": 3.0,
+    "mean_tokens_iranian_form": 3.153,
+    "mean_difference": -0.153,
+    "mean_difference_ci95": [
+     -0.324,
+     0.018
+    ],
+    "afghan_form_costs_more": 61,
+    "equal": 87,
+    "iranian_form_costs_more": 74
+   }
+  },
+  "mistral-nemo": {
+   "source": "mistralai/Mistral-Nemo-Instruct-2407",
+   "note": "Mistral Nemo, Tekken tokenizer (gated; skipped if not accessible)",
+   "resources": {
+    "FLORES-200": {
+     "sentences": 2009,
+     "en": {
+      "tokens": 54305,
+      "tokens_per_sentence": 27.03,
+      "chars_per_token": 4.735,
+      "tokens_per_word": 1.267
+     },
+     "prs": {
+      "tokens": 77130,
+      "tokens_per_sentence": 38.39,
+      "chars_per_token": 3.059,
+      "tokens_per_word": 1.626
+     },
+     "pes": {
+      "tokens": 78371,
+      "tokens_per_sentence": 39.01,
+      "chars_per_token": 3.099,
+      "tokens_per_word": 1.705
+     },
+     "pus": {
+      "tokens": 108680,
+      "tokens_per_sentence": 54.1,
+      "chars_per_token": 2.252,
+      "tokens_per_word": 2.04
+     },
+     "prs_over_pes": {
+      "ratio": 0.9842,
+      "ci95": [
+       0.9782,
+       0.9901
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.4203,
+      "ci95": [
+       1.4102,
+       1.4301
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.4432,
+      "ci95": [
+       1.4323,
+       1.4537
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 2.0013,
+      "ci95": [
+       1.9864,
+       2.0166
+      ],
+      "sentences": 2009
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 0.982,
+      "ci95": [
+       0.9761,
+       0.9879
+      ]
+     }
+    },
+    "NTREX-128": {
+     "sentences": 1997,
+     "en": {
+      "tokens": 53975,
+      "tokens_per_sentence": 27.03,
+      "chars_per_token": 4.59,
+      "tokens_per_word": 1.284
+     },
+     "prs": {
+      "tokens": 81484,
+      "tokens_per_sentence": 40.8,
+      "chars_per_token": 2.976,
+      "tokens_per_word": 1.659
+     },
+     "pes": {
+      "tokens": 77097,
+      "tokens_per_sentence": 38.61,
+      "chars_per_token": 3.156,
+      "tokens_per_word": 1.608
+     },
+     "pus": {
+      "tokens": 112251,
+      "tokens_per_sentence": 56.21,
+      "chars_per_token": 2.162,
+      "tokens_per_word": 2.079
+     },
+     "prs_over_pes": {
+      "ratio": 1.0569,
+      "ci95": [
+       1.0497,
+       1.0639
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.5097,
+      "ci95": [
+       1.4986,
+       1.5207
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.4284,
+      "ci95": [
+       1.4179,
+       1.4392
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 2.0797,
+      "ci95": [
+       2.0601,
+       2.0998
+      ],
+      "sentences": 1997
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0546,
+      "ci95": [
+       1.0474,
+       1.0616
+      ]
+     }
+    },
+    "TICO-19": {
+     "sentences": 3071,
+     "en": {
+      "tokens": 94970,
+      "tokens_per_sentence": 30.92,
+      "chars_per_token": 4.788,
+      "tokens_per_word": 1.346
+     },
+     "prs": {
+      "tokens": 143399,
+      "tokens_per_sentence": 46.69,
+      "chars_per_token": 2.95,
+      "tokens_per_word": 1.723
+     },
+     "pes": {
+      "tokens": 137289,
+      "tokens_per_sentence": 44.7,
+      "chars_per_token": 3.1,
+      "tokens_per_word": 1.716
+     },
+     "pus": {
+      "tokens": 200656,
+      "tokens_per_sentence": 65.34,
+      "chars_per_token": 2.161,
+      "tokens_per_word": 2.224
+     },
+     "prs_over_pes": {
+      "ratio": 1.0445,
+      "ci95": [
+       1.0395,
+       1.0495
+      ]
+     },
+     "prs_over_en": {
+      "ratio": 1.5099,
+      "ci95": [
+       1.501,
+       1.5187
+      ]
+     },
+     "pes_over_en": {
+      "ratio": 1.4456,
+      "ci95": [
+       1.437,
+       1.4541
+      ]
+     },
+     "pus_over_en": {
+      "ratio": 2.1128,
+      "ci95": [
+       2.097,
+       2.1286
+      ],
+      "sentences": 3071
+     },
+     "prs_over_pes_without_zwnj": {
+      "ratio": 1.0425,
+      "ci95": [
+       1.0375,
+       1.0474
+      ]
+     }
+    }
+   },
+   "lexicon_pairs": {
+    "pairs": 222,
+    "mean_tokens_afghan_form": 3.036,
+    "mean_tokens_iranian_form": 3.108,
+    "mean_difference": -0.072,
+    "mean_difference_ci95": [
+     -0.23,
+     0.104
+    ],
+    "afghan_form_costs_more": 61,
+    "equal": 93,
+    "iranian_form_costs_more": 68
+   }
+  }
+ },
+ "skipped": [
+  {
+   "tokenizer": "gemma-3",
+   "source": "google/gemma-3-1b-it",
+   "reason": "LocalEntryNotFoundError: An error happened while trying to locate the file on the Hub and we cannot find the requested files in the local cache. Please check your co"
+  },
+  {
+   "tokenizer": "llama-3",
+   "source": "meta-llama/Llama-3.2-1B-Instruct",
+   "reason": "LocalEntryNotFoundError: An error happened while trying to locate the file on the Hub and we cannot find the requested files in the local cache. Please check your co"
+  },
+  {
+   "tokenizer": "aya-expanse",
+   "source": "CohereLabs/aya-expanse-8b",
+   "reason": "LocalEntryNotFoundError: An error happened while trying to locate the file on the Hub and we cannot find the requested files in the local cache. Please check your co"
+  }
+ ],
+ "resources": {
+  "FLORES-200": 2009,
+  "NTREX-128": 1997,
+  "TICO-19": 3071
+ },
+ "lexicon_pairs": 222,
+ "lexicon_hash": "e5c803216b8f3675",
+ "lexicon_entries": 830,
+ "pair_rule": "pairs with at least 10 uses of each side's form in its own audience's news; the most used form on each side"
+}
